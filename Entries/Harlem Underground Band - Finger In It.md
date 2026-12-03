@@ -8,15 +8,22 @@ label: Paul Winley Records
 year: 1976
 track length: 5m 42s
 genre:
+  - Deep Funk
 region:
   - US - New York
-listening mission:
-status: research-review
+listening mission: "Listen to the bass solo that opens the track. Can you hear echoes of Paul Winley's roots in the music of the 1950s and 1960s? What does it lead you to expect: soul, doo-wop or funk?"
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
-Let the day float on this one
+Paul Winley began as a doo-wop songwriter in Washington, D.C., in the 1950s. He moved to Harlem and in 1956 started Winley Records on 125th Street. By the mid-1970s, he had turned his focus to funk. Today's song, "Finger In It," comes from the label's 1976 album *Harlem Underground*.
+
+Paul and his wife, Ann, wrote the song, and Ann sang the lead female vocal. Their daughters, Tanya and Paulette, later recorded early rap records for the family's label.
+
+The Harlem Underground Band was Winley's studio house band, backing the singers who recorded there. *Harlem Underground* is the first of two records they released under their own name. The second album, *Erotic Moods*, gave bigger credit to their breakout guitar player, George Benson. The band later backed Winley's pioneering early hip-hop releases.
+
+
 
 ---
 ## Research Notes

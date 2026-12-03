@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 08-08
 artist: The Honey Drippers
 track: Impeach the President
 album:
@@ -11,11 +11,18 @@ genre:
   - Deep Funk
 region:
   - US - New York
-listening mission:
-status: research-review
+listening mission: This record was made by teenagers led by a man who thought the drummer wasn't very good. Listen for moments that sound loose or unpolished. Do they work for or against the song's message?
+status: review
 writing theme:
 funk.day code: gbtf
 ---
+The Senate Watergate hearings began in May 1973. The following month, the Honey Drippers released "Impeach the President." On August 5th, 1974, tapes were released that proved Nixon knew about the White House's role in the cover-up. Facing certain impeachment, Nixon went on TV at 9pm on August 8, 1974, to announce that he would be the first U.S. president to resign.
+
+The Honey Drippers were a loose group of students from Jamaica, Queens, working under musician, songwriter and producer Roy Charles Hammond, better known as Roy C. Mercury Records passed on the song, worried about offending Nixon supporters, so Roy C released a small pressing on his own Alaga label.
+
+Before you hear any of the song's politics, you hear that eerily familiar drum intro. Roy C told Wax Poetics that he "worked hard with the drummer because he wasn't as good a drummer as I would have liked." The work paid off.
+
+"Impeach the President" wasn't a big seller, but its intro found a later life in hip-hop. Marley Marl used the opening drums for MC Shan's "The Bridge" in 1985, and countless producers followed, making it one of the most sampled drum breaks in hip-hop. A record that didn't make a commercial blip became the rhythmic foundation for a generation.
 
 ---
 ## Research Notes
