@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 03-05
 artist: Jimmie & Vella
 track: Chica Boom
 album: Jimmie & Vella
@@ -8,14 +8,20 @@ label: Atlantic
 year: 1972
 track length: 3m 16s
 genre:
+  - Deep Funk
 region:
   - US - California
-listening mission:
-status: research-review
+listening mission: The Camerons play acoustic and electric guitar and sing. The only other credited musician is Dave Palmer on drums and percussion. Listen to how just six hands come together to make this groove. Does it sound sparse or full to you?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Jimmie & Vella Cameron were a brother-and-sister duo from Chattanooga, Tennessee. They moved to Los Angeles as teenagers, where actress Nichelle Nichols, Lt. Uhura on *Star Trek*, discovered them. Signed to a record deal while still in their teens, they had formidable support, including writer James Baldwin, producer Bobby Womack and manager Michael Jeffery, who also managed Jimi Hendrix and the Animals.
+
+Their second album arrived on Atlantic in 1972. It's a blend of folk, gospel and soul, but the funky track opening side two really makes you sit up and take notice. Today's song, "Chica Boom," was written by the siblings, recorded at Jimi Hendrix's Electric Lady Studios in New York and released as the A-side of a single.
+
+On March 5, 1973, Michael Jeffery died in a midair collision over Nantes, France. All 68 people aboard his plane were killed. The other aircraft made an emergency landing. Losing their manager upended the Camerons' career. Vella later found modest success singing with other groups and backing Barry White. The duo attempted a comeback with a poorly received disco album in the early 1980s, just as disco was wearing out its welcome.
 
 ---
 ## Research Notes

@@ -8,6 +8,7 @@ label: Musidisc
 year: 1973
 track length: 6m 50s
 genre:
+  - Afrobeat
 region:
 listening mission:
 status: research-review

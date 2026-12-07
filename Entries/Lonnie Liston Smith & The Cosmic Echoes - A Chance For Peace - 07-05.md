@@ -8,6 +8,7 @@ label: Flying Dutchman
 year: 1975
 track length: 5m 18s
 genre:
+  - Jazz-Funk
 region:
   - US - New York
 listening mission: Play the intro before the vocals a few times. The drums are surprisingly straight ahead. Listen closely to the percussion and bass. How do they create the funk?

@@ -8,6 +8,7 @@ label: King Records
 year: 1969
 track length: 3m 05s
 genre:
+  - Classic Funk
 region:
   - US - Southeast
 listening mission:

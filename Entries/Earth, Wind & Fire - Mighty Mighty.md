@@ -10,7 +10,7 @@ track length: 3m 1s
 genre:
   - Classic Funk
 region: US - California
-listening mission:
+listening mission: Listen for Earth, Wind & Fire's signature sound in "Mighty Mighty." What do you hear that points toward later hits like "Shining Star" and "September"?
 status: review
 writing theme:
 funk.day code: 2rvr
