@@ -12,9 +12,10 @@ genre:
 region:
   - US - Ohio
 listening mission: “24-Carat Black (Theme)” is the most commercial track on the record, but at seven minutes it was never going to get much radio play. Where would you cut it to make a four-minute single?
-status: complete
+status: verified
 writing theme:
 funk.day code: 2sqe
+cover: 2sqe.jpg
 ---
 Zach Schonfeld wrote a book about *Ghetto: Misfortune’s Wealth* and called it "an album that nobody has heard _of_, but everybody has heard." Released on Stax’s Enterprise subsidiary in late 1973, *Ghetto* arrived as Stax was sliding toward bankruptcy. The album sold poorly, and the band had little label support and worse finances. The final blow came when most of the group spent time in jail over an unpaid hotel bill.
 
@@ -119,18 +120,97 @@ The current value is `US - Southeast`, which I changed to `US - Ohio`. Rationale
 
 ### Streaming & Purchase Links
 
-- **Spotify (track):** https://open.spotify.com/track/5OTfkTpOtfJcNaUWlmHxmo
-- **Spotify (album):** https://open.spotify.com/album/0v4BWrBj5t5GC9jBt3HYSg
-- **Apple Music (album):** https://music.apple.com/us/album/ghetto-misfortunes-wealth/1440937058
-- **YouTube (track, official-style upload):** https://www.youtube.com/watch?v=PtFUbE0C6lE
-- **YouTube (full album):** https://www.youtube.com/watch?v=-kwhMI-juZo
-- **Bandcamp (album):** https://24-caratblack.bandcamp.com/album/ghetto-misfortunes-wealth
-- **SoundCloud (artist):** https://soundcloud.com/24-carat-black
-- **Amazon Music / Tidal / Qobuz / Deezer / Audiomack:** Could not locate direct deep links via web search; the album appears to be in wide distribution via Concord/Craft, so it is likely present on these platforms but unconfirmed.
-- **Buy Album on Discogs (Master release):** https://www.discogs.com/master/126265-The-24-Carat-Black-Ghetto-Misfortunes-Wealth
-- **Buy Album on Discogs (2018 180g Memphis Pressing):** https://www.discogs.com/release/11602985-The-24-Carat-Black-Ghetto-Misfortunes-Wealth
-- **Buy on Amazon (180g vinyl reissue):** https://www.amazon.com/Ghetto-Misfortunes-Wealth-Gram-Vinyl/dp/B00G5AT988
-- **Buy Single on Discogs:** Not applicable — "24-Carat Black (Theme)" was never issued as a single. No 45 exists for this track.
+**Streaming:**
+
+- **Spotify:** https://open.spotify.com/track/5OTfkTpOtfJcNaUWlmHxmo
+- **Apple Music:** https://music.apple.com/us/album/24-carat-black-theme/1440937058?i=1440937393
+- **YouTube Music:** https://music.youtube.com/watch?v=SBI3oZhK_SE
+- **YouTube:** https://www.youtube.com/watch?v=PtFUbE0C6lE
+- **Amazon Music:** https://music.amazon.com/tracks/B079SZD79P
+- **Tidal:** https://tidal.com/browse/track/85050560
+- **Qobuz:** https://www.qobuz.com/us-en/album/ghetto-misfortunes-wealth-the-24-carat-black/mkxofosxpnpdb
+- **SoundCloud:** https://soundcloud.com/the24-caratblack/24-carat-black-theme
+- **Deezer:** https://www.deezer.com/track/462930922
+
+**Purchase:**
+
+- **Buy on Discogs:** https://www.discogs.com/master/126265-The-24-Carat-Black-Ghetto-Misfortunes-Wealth
+- **Buy on Amazon (Album):** https://www.amazon.com/Ghetto-Misfortunes-Wealth-24-Carat-Black/dp/B0741DYM3R
+- **Buy on Amazon (Book):** https://www.amazon.com/24-Carat-Blacks-Ghetto-Misfortunes-Wealth/dp/1501355503
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/5OTfkTpOtfJcNaUWlmHxmo" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/24-carat-black-theme/1440937058?i=1440937393" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=SBI3oZhK_SE" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=PtFUbE0C6lE" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B079SZD79P" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/85050560" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/ghetto-misfortunes-wealth-the-24-carat-black/mkxofosxpnpdb" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/the24-caratblack/24-carat-black-theme" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/462930922" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "url": "https://www.discogs.com/master/126265-The-24-Carat-Black-Ghetto-Misfortunes-Wealth" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "Album", "url": "https://www.amazon.com/Ghetto-Misfortunes-Wealth-24-Carat-Black/dp/B0741DYM3R" },
+      { "label": "Book", "url": "https://www.amazon.com/24-Carat-Blacks-Ghetto-Misfortunes-Wealth/dp/1501355503" }
+    ]
+  }
+]
+```
 
 ### Sources
 

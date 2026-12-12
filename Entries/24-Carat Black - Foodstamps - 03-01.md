@@ -12,15 +12,18 @@ genre:
 region:
   - US - Ohio
 listening mission: Listen for the brass arrangement punching through the rhythm section (drums, bass and keys). Composer Dale Warren was a conservatory-trained violinist. Can you hear his orchestrator's instincts in the way the horns and rhythm section work together?
-status: review
+status: verified
 writing theme:
 funk.day code: rp5f
+cover: rp5f.jpg
 ---
-24-Carat Black’s concept album, *Ghetto: Misfortune’s Wealth*, is a funk opera about Black poverty, told through spoken word and song. But "Foodstamps" is a tight, brassy, and very funky instrumental, and it tells its part of the story without words.
+24-Carat Black's concept album, *Ghetto: Misfortune’s Wealth*, is a funk opera about Black poverty, told through spoken word and song. But today's track, "Foodstamps," is a tight, brassy, funky instrumental that tells its part of the story without words.
 
-Like the rest of the album, "Foodstamps" would have remained obscure were it not for its rediscovery by sampling DJs and rappers. The song opens with a stop-start drum solo by percussionist Tyrone Steels. Digable Planets used the break as the bridge in "Rebirth of Slick (Cool Like Dat)," which won Best Rap Performance by a Duo or Group at the 36th Grammy Awards on March 1, 1994.
+"Foodstamps" opens with a stop-start drum solo by percussionist Tyrone Steels. Steels started drumming with the Ditalians at Sawyer Junior High School in 1965, in the group that would eventually become 24-Carat Black. The band broke up after the release of *Ghetto* and the disastrous tour that followed, but Steels went on to form Shotgun with several other 24-Carat Black alumni and score a number of R&B hits.
 
-Steels started drumming with the Ditalians at Sawyer Junior High School in 1965, in the group that would eventually become 24-Carat Black. The band broke up after the release of *Ghetto* and the disastrous tour that followed, but Steels went on to form Shotgun with several other 24-Carat Black alumni and score a number of R&B hits. His "Foodstamps" break found another life two decades later, powering a signature moment 1990s jazz-rap.
+Like the rest of the album, "Foodstamps" remained obscure until sampling DJs and rappers rediscovered it. The opening drum break found another life two decades later in the bridge to Digable Planets' "Rebirth of Slick (Cool Like Dat)," which won Best Rap Performance by a Duo or Group at the 36th Grammy Awards on March 1, 1994.
+
+
 
 ---
 ## Research Notes
@@ -121,22 +124,97 @@ The current value was empty; set to `US - Ohio`.
 
 ### Streaming & Purchase Links
 
-- **Spotify (track):** https://open.spotify.com/track/7zL6Co353zOAGrFHKGtJg3
-- **Spotify (album):** https://open.spotify.com/album/0v4BWrBj5t5GC9jBt3HYSg
-- **Apple Music (track):** https://music.apple.com/us/song/foodstamps/1440937270
-- **Apple Music (album):** https://music.apple.com/us/album/ghetto-misfortunes-wealth/1440937058
-- **YouTube (track):** https://www.youtube.com/watch?v=PXVpNZK9EKY
-- **YouTube (alt upload):** https://www.youtube.com/watch?v=5e9LRwHVX38
-- **YouTube (drum break loop, useful for the listening mission):** https://www.youtube.com/watch?v=ERHAIz5GZ8c
-- **Bandcamp (album):** https://24-caratblack.bandcamp.com/album/ghetto-misfortunes-wealth
-- **Deezer (track):** https://www.deezer.com/en/track/462930902
-- **SoundCloud (artist):** https://soundcloud.com/24-carat-black
-- **Amazon Music (album, vinyl reissue listing):** https://www.amazon.com/Foodstamps/dp/B079SWPLTV
-- **Tidal / Qobuz / Audiomack:** Could not locate direct deep links via web search. The album is widely distributed via Concord/Craft, so presence on these platforms is likely but unconfirmed.
-- **Buy Album on Discogs (Master):** https://www.discogs.com/master/126265-The-24-Carat-Black-Ghetto-Misfortunes-Wealth
-- **Buy Album on Discogs (Sonic Press 1973 pressing):** https://www.discogs.com/release/1038329-The-24-Carat-Black-Ghetto-Misfortunes-Wealth
-- **Buy on Amazon (180g vinyl reissue):** https://www.amazon.com/Ghetto-Misfortunes-Wealth-Gram-Vinyl/dp/B00G5AT988
-- **Buy Single on Discogs:** Not applicable — "Foodstamps" was never issued as a single. No 45 exists.
+**Streaming:**
+
+- **Spotify:** https://open.spotify.com/track/7zL6Co353zOAGrFHKGtJg3
+- **Apple Music:** https://music.apple.com/us/album/foodstamps/1440937058?i=1440937270
+- **YouTube Music:** https://music.youtube.com/watch?v=J6gRtGWS8XU
+- **YouTube:** https://www.youtube.com/watch?v=PXVpNZK9EKY
+- **Amazon Music:** https://music.amazon.com/tracks/B079SWPLTV
+- **Tidal:** https://tidal.com/browse/track/85050558
+- **Qobuz:** https://www.qobuz.com/us-en/album/ghetto-misfortunes-wealth-the-24-carat-black/mkxofosxpnpdb
+- **SoundCloud:** https://soundcloud.com/the24-caratblack/foodstamps
+- **Deezer:** https://www.deezer.com/track/462930902
+
+**Purchase:**
+
+- **Buy on Discogs:** https://www.discogs.com/master/126265-The-24-Carat-Black-Ghetto-Misfortunes-Wealth
+- **Buy on Amazon (Album):** https://www.amazon.com/Ghetto-Misfortunes-Wealth-24-Carat-Black/dp/B0741DYM3R
+- **Buy on Amazon (Book):** https://www.amazon.com/24-Carat-Blacks-Ghetto-Misfortunes-Wealth/dp/1501355503
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/7zL6Co353zOAGrFHKGtJg3" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/foodstamps/1440937058?i=1440937270" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=J6gRtGWS8XU" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=PXVpNZK9EKY" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B079SWPLTV" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/85050558" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/ghetto-misfortunes-wealth-the-24-carat-black/mkxofosxpnpdb" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/the24-caratblack/foodstamps" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/462930902" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "url": "https://www.discogs.com/master/126265-The-24-Carat-Black-Ghetto-Misfortunes-Wealth" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "Album", "url": "https://www.amazon.com/Ghetto-Misfortunes-Wealth-24-Carat-Black/dp/B0741DYM3R" },
+      { "label": "Book", "url": "https://www.amazon.com/24-Carat-Blacks-Ghetto-Misfortunes-Wealth/dp/1501355503" }
+    ]
+  }
+]
+```
 
 ### Sources
 

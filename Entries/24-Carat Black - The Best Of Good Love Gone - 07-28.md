@@ -12,11 +12,11 @@ genre:
 region:
   - US - Ohio
 listening mission: First, listen for the wood blocks and percussion that quietly open the track. More than five minutes later, listen for how they remain at the end. There's a tremendous amount of craft in Dale Warren's arrangement of this funky love song.
-status: review
+status: complete
 writing theme:
 funk.day code: thjx
 ---
-*Gone: The Promises of Yesterday* by 24-Carat Black was released on July 28, 2009, by Numero Group. That simple statement grossly undersells the journey of this album; it's a bit like saying Neil Armstrong took a short stroll in the summer of 1969.
+*Gone: The Promises of Yesterday* by 24-Carat Black was released on July 28, 2009, by Numero Group. That sentence grossly undersells the journey of this album; it's a bit like saying Neil Armstrong took a short stroll in the summer of 1969.
 
 The band recorded more than 20 songs at Universal Studios in Chicago in late 1974, but no album resulted from the session. The band's keyboardist, Bruce Thompson, held onto the tape reels for 35 years in his Chicago basement until members of Numero Group happened upon them while searching for unrelated material by the band Chocolate Sunday.
 

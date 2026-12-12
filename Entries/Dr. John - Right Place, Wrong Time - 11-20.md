@@ -4,7 +4,7 @@ day: 11-20
 artist: Dr. John
 track: Right Place, Wrong Time
 album: In the Right Place
-label: Atco Records
+label: ATCO Records
 year: 1973
 track length: 2m 50s
 genre:

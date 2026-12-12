@@ -1,20 +1,28 @@
 ---
 fileClass: funk-entry
-day:
+day: 03-08
 artist: Johnny Jenkins
 track: I Walk On Guilded Splinters
 album: Ton-Ton Macoute!
-label: ATCO (Capricorn Records Series)
+label: ATCO Records
 year: 1970
 track length: 5m 50s
 genre:
+  - Deep Funk
 region: US - Southeast
-listening mission:
-status: research-review
+listening mission: The first 15 seconds are just Butch Trucks' drums, then John Lee Johnson's timbales enter. Once you hear Beck's "Loser" in that groove, can you unhear it?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Johnny Jenkins' album *Ton-Ton Macoute!* arrived in April 1970, but its biggest audience may have come decades later. Beck sampled the opening drums of today's song, "I Walk on Gilded Splinters," for "Loser," which reached #10 on the Billboard Hot 100. The Cure, the Beastie Boys, the Geto Boys, Oasis and the Wu-Tang Clan also sampled the track.
+
+Before it became a source of samples, it was a cover. Malcolm Rebennack introduced "I Walk on Gilded Splinters" on his 1968 debut, *Gris-Gris*, the album that unveiled his Dr. John, the Night Tripper persona.
+
+*Ton-Ton Macoute!* reportedly began as a Duane Allman solo project before the Allman Brothers Band formed. When the project passed to Jenkins, he added vocals to the existing recordings.
+
+Jenkins had led the Pinetoppers in the early 1960s, with Otis Redding hired on as their singer and driver. Jenkins didn't have a driver's license. Management shifted its attention to the budding star, Redding, whose career soared before his death in 1967. After *Ton-Ton Macoute!*, Jenkins largely stepped away from the music business for two decades, citing a fear of flying and a love of his hometown, Macon, Georgia.
 
 ---
 ## Research Notes

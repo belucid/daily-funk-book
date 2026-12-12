@@ -220,69 +220,48 @@ The canonical data is a JSON **array of service objects**, pretty-printed inside
 
 ---
 
-# The process: Odesli first, per-service fallback
+# The process: per-service, agent-first, human for the walled services
 
-Finding the same recording on a dozen services by hand is slow. **Odesli
-(song.link) is the shortcut — try it first for everything.** It maps one link you
-already have to the same song on many other platforms, so the agent generates
-candidates in bulk and the human just **verifies** (glance at opened tabs) instead
-of searching service by service.
+There is no cross-service matcher. (Odesli/song.link retired its keyless public
+API in July 2026: every call now returns `401 PUBLIC_API_ACCESS_DEPRECATED`. Do
+not call it.) Every service is found and verified with its own method from the
+per-service playbook below.
 
-## Step 1 — Establish anchors (easy, agent-verifiable)
+## Step 1 — Agent finds and verifies what it can, in one batch
 
-Find the links the agent can both *find* and *verify* on its own, for each version
-(e.g. Live and Studio):
+Run these without waiting on the human, sending independent lookups together:
 
 - **Spotify** — search + oEmbed (§1).
-- **Apple Music** — iTunes search/lookup API (§2).
+- **Apple Music** — iTunes search/lookup API (§2). Also yields the cover (see
+  Cover art).
+- **YouTube** — `WebSearch` + oEmbed (§4). Check any `/research` suggestions too.
+- **SoundCloud** — oEmbed on `/research` suggestions, or probe the likely slug on
+  the artist's account (§8).
+- **Deezer** — public API search (§9).
+- **Qobuz** — `WebSearch` for the album page, then fetch the tracklist (§7).
+- **Discogs** — Discogs API master lookup (§10).
 
-These become the Odesli anchors.
+Confirm each candidate's recording by **album + duration** against the entry,
+never by title alone (see Link selection rules).
 
-## Step 2 — Fan out through Odesli
+## Step 2 — `open` everything for the human in one pass
 
-For **each anchor URL** (each version), `WebFetch`:
+In a single Bash call, `open`:
 
-```
-https://api.song.link/v1-alpha.1/links?url=<anchor url>
-```
+- every agent-verified candidate from Step 1, and
+- the **search pages** for the services the agent cannot search: YouTube Music
+  (§3), Amazon Music (§5), Tidal (§6), and the Amazon store (§11).
 
-Read `linksByPlatform`. Collect the urls for platforms in our 13-service list:
-`spotify`, `appleMusic` (`itunes`), `youtube`, `youtubeMusic`, `amazonMusic`
-(`amazonStore`), `tidal`, `deezer`, `soundcloud`. (Ignore platforms not in our
-list — pandora, napster, boomplay, anghami, etc.)
+Then present one table of candidates with their proof, and a list of what the
+human needs to supply (YT Music, Amazon Music, Tidal links; Amazon buy
+confirmation; cover approval).
 
-**Union multiple anchors.** Coverage is anchor-dependent — Spotify and Apple
-anchors return *different* sets (on `zk89`, the Spotify anchor gave Tidal+Deezer
-but no Apple; the Apple anchor gave Apple but no Deezer). Run Odesli on every
-anchor and merge.
+## Step 3 — Verify the human's links, write as each service is confirmed
 
-**Normalize Odesli's urls** to our canonical forms (Odesli adds affiliate/region
-cruft): Tidal `listen.tidal.com/track/{id}` → `tidal.com/browse/track/{id}`; Apple
-`geo.music.apple.com/...?at=...&ct=...` → the clean `music.apple.com/...?i={trackId}`
-(prefer the iTunes-API url from §2); Amazon → `music.amazon.com/tracks/{trackAsin}`;
-strip `?si=`, `?ref=`, `&at=`, `&ct=`, `marketplaceId`, etc.
-
-## Step 3 — Verify every candidate, then `open` for the human
-
-Odesli is a *matcher*, not an oracle — its match can be the wrong version or
-pressing (on `zk89` it produced **three different Tidal ids** for the live cut).
-So for every candidate it returns:
-
-1. Verify with the service's own method from the playbook below (Spotify oEmbed,
-   iTunes API, YouTube oEmbed, Tidal page title, …) where one exists.
-2. `open` it in the human's browser. The human confirms it is the right recording
-   and the right version (live/studio) — **never write on Odesli's say-so alone.**
-
-## Step 4 — Manual fallback for gaps
-
-For any target service Odesli did not return (commonly **YouTube, YouTube Music,
-Amazon Music, SoundCloud, Qobuz** — and the JS-walled ones
-in general), fall back to that service's **per-service playbook** below to find
-the link by hand, then verify + `open` as usual.
-
-> The per-service playbook that follows is therefore dual-purpose: it is both the
-> **verification method** for any candidate (Odesli's or manual) and the
-> **manual finder** for services Odesli misses.
+For each link the human supplies, clean it to the canonical form and run the
+service's verification method where one exists (YouTube oEmbed for YT Music, page
+title for Tidal). Write each service into the Structured block as soon as the
+human confirms it (see Keep the prose lists in sync).
 
 ---
 
@@ -608,21 +587,34 @@ verified-absent.
 ## 6. Tidal (`tidal`, stream)
 
 **Supports track-level links — prefer them.** Canonical form:
-`tidal.com/browse/track/{id}`. (Share links use `tidal.com/track/{id}/u` and
-Odesli returns `listen.tidal.com/track/{id}` — normalize all to
-`tidal.com/browse/track/{id}`; strip the `/u` suffix.)
+`tidal.com/browse/track/{id}`. (Share links use `tidal.com/track/{id}/u` or
+`tidal.com/album/{albumId}/track/{id}`, and `listen.tidal.com/track/{id}` also
+appears — normalize all to `tidal.com/browse/track/{id}`; strip the `/u` suffix.)
 
-**Verification method — Open Graph via WebFetch (no auth).** Unlike Amazon Music,
-Tidal is **not** a JS wall for verification: `WebFetch` on a track or album URL
-returns the page title `"{Track} by {Artist} on TIDAL"`, enough to confirm
-artist + track. (Tidal also has an `oembed.tidal.com` endpoint, but it returns
-only embed dimensions — use the page title instead.)
+**Verification method — page title via fetch (no auth).** Unlike Amazon Music,
+Tidal is **not** a JS wall for verification: fetching a track URL returns the
+page title `"{Track} by {Artist} on TIDAL"`. (Tidal also has an
+`oembed.tidal.com` endpoint, but it returns only embed dimensions — use the page
+title instead.)
+
+**The `{Track}` in the title must be this entry's track.** A track page's title
+names the *track*, not the album. If the title shows a different name, the link
+is the wrong track, even when that name matches the album. (Burned on `2sqe`: the
+human's link `85050559` titled "Ghetto: Misfortune's Wealth" was misread as the
+album name; it was the album's title track, track 7. The Theme was `85050560`.)
+
+**Album-neighbor check.** Track ids on a Tidal album are usually sequential after
+the album id (album `85050552` → tracks `85050553`…`85050560` in tracklist
+order). When a link's title doesn't match, fetch the neighboring ids' titles to
+find the right one, then `open` it for the human to confirm. The same map also
+gives candidates for other entries from that album.
 
 **Finding:** the *tracklist* on an album page is JS-loaded (not in the fetched
 HTML), and search does not index track pages, so the agent generally **cannot
-find** the track id itself. Get it from **Odesli** (primary) or have the **human**
-grab it from Tidal (fallback). Either way, the agent **verifies** the resulting
-URL via the page title.
+find** the track id itself. The agent **MUST `open`**
+`https://tidal.com/search?q={url-encoded artist track}` for the human, who
+copies the track link from Tidal. The agent then **verifies** it via the page
+title as above.
 
 **Version caveat:** the title does not mark live vs studio, and the same recording
 exists under multiple Tidal pressings (for `zk89` we saw track ids `16214014`,
@@ -652,7 +644,12 @@ durations**. So you can confirm both that it's the right album *and* that the
 target track is on it (matching duration). Strong verification — better than a
 title-only check.
 
-**Finding:** `WebSearch` surfaces `qobuz.com/.../album/...` pages (or use Odesli).
+**If the fetch is blocked (HTTP 403),** which happens intermittently, the agent
+cannot read the tracklist: `open` the page and the human confirms the album and
+that the track is on it.
+
+**Finding:** `WebSearch` surfaces `qobuz.com/.../album/...` pages, often under a
+non-US locale; swap in `us-en` and keep the album id.
 Beware multiple editions/remasters (for `zk89`: `0603497931194` plus
 `0603497933518` and `0603497933501` "Edition Studio Masters" variants) — pick the
 canonical standard album and confirm by tracklist.
@@ -734,9 +731,9 @@ verified-absent.
 
 **Worked example (entry `zk89`):** search by artist+track returned Live
 `id 39057231` (album "Live", 815s) and, with an `album:` filter, Studio
-`id 7358658` (album "Everything Is Everything", 205s). (Note Odesli had offered a
-*different* live id `5596452` — a different pressing; the API-found `39057231` is
-verified by album + duration.)
+`id 7358658` (album "Everything Is Everything", 205s). (A different live id,
+`5596452`, also exists for another pressing; the API-found `39057231` is verified
+by album + duration.)
 
 ```json
   {

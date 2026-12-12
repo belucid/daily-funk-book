@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 01-16
 artist: Gene Harris
 track: Losalamitoslatinfunklovesong
 album: Astral Signal
@@ -8,13 +8,19 @@ label: Blue Note
 year: 1974
 track length: 3m 6s
 genre:
+  - Jazz-Funk
 region: US - California
-listening mission:
-status: research-review
+listening mission: Don't adjust your volume... the opening really is that quiet. Listen to how the track builds from near silence. What effect does it have, and why do you think Harris chose to begin this way?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Gene Harris learned to play piano by ear as a kid. After playing in an Army band, he led a successful soul-jazz trio through the 1960s. By 1974, he was exploring headier territory. *Astral Signal* opens with a nearly two-minute prelude of synthesizers and a heavily manipulated voice welcoming listeners to "a universe of love, beauty, and other funky things." It's worth a quick listen to get into the album's mood.
+
+ *Astral Signal* was a modest seller, but today's song, "Losalamitoslatinfunklovesong," found new admirers over the following decades. It appeared on the 1994 *Capitol Rare* compilation, circulated in London's rare-groove scene, and supplied samples for hip-hop tracks in the 1990s and 2000s.
+ 
+Harris died of kidney failure on January 16, 2000, in Boise, Idaho. Boise State honors him through its Gene Harris Jazz Program, offering learning and performing opportunities to promising jazz students.
 
 ---
 ## Research Notes

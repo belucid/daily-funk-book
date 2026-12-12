@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 04-13
 artist: Gary Bartz
 track: Music Is My Sanctuary
 album: Music Is My Sanctuary
@@ -8,14 +8,24 @@ label: Capitol Records
 year: 1977
 track length: 6m 22s
 genre:
+  - Jazz-Funk
 region:
   - US - California
-listening mission:
-status: research-review
+listening mission: Listen to how Syreeta Wright and the backing vocalists sing the title line. Can you imagine a London dance floor full of people chanting along?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Saxophonist Gary Bartz says he originally wanted to call today’s song “Music Is My Religion,” until someone suggested “Sanctuary.” He still calls music “the only religion” and describes himself as “a born-again musician.”
+
+Speaking of religion, up to this point in the book we’ve largely explored funk’s afterlife through sampling by hip-hop artists and producers. But funk enjoyed another afterlife across the pond in the UK, as part of a scene known as “rare groove.” The rediscovery process was much the same: crate-diggers hunting down long-forgotten records in the dusty used bins of record stores. The intended use, however, was different.
+
+Rather than extracting funky passages to build new music, rare groove DJs brought the original tracks into a new setting: the dance clubs of London. The more obscure, hard to find, and, yes, funky the record, the more prestige it earned the DJ who unearthed it.
+
+Syreeta Wright, the female vocalist on today’s track, was astonished to learn that “Music Is My Sanctuary” had become a stone-cold classic in the clubs of London. The album of the same name had peaked at #26 on the US jazz albums chart before largely fading from memory. Across the Atlantic, it found a second life.
+
+Bartz went on to enjoy a storied career in jazz. He is a professor of jazz saxophone at Oberlin and was honored as an NEA Jazz Master at the Kennedy Center on April 13, 2024.
 
 ---
 ## Research Notes
