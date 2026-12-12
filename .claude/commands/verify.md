@@ -1,6 +1,6 @@
 ---
 description: Verify and structure the streaming & purchase links for complete entries, then mark them verified for the funk.day website.
-allowed-tools: Glob, Grep, Read, Edit, WebSearch, WebFetch, Bash(open *)
+allowed-tools: Glob, Grep, Read, Edit, WebSearch, WebFetch, Bash(open *), Bash(/Users/sean/Source/funk-a-day/build), Bash(git -C /Users/sean/Source/funk-a-day *), Bash(curl -s -o /dev/null -w "%{http_code}" https://funk.day/*)
 ---
 # Funk Entry Link Verification Assistant
 
@@ -262,6 +262,41 @@ For each link the human supplies, clean it to the canonical form and run the
 service's verification method where one exists (YouTube oEmbed for YT Music, page
 title for Tidal). Write each service into the Structured block as soon as the
 human confirms it (see Keep the prose lists in sync).
+
+## Step 4 — Remind the human to build and publish the site
+
+Setting `status: verified` does not put the page online. The funk.day site is
+generated into the separate `funk-a-day` repo and only changes when that repo is
+rebuilt and pushed. After you advance an entry to `verified`, end the run by
+telling the human its `funk.day/<code>` link will 404 until these steps are done:
+
+1. Run `./build` in `/Users/sean/Source/funk-a-day` (this regenerates
+   `docs/<code>.html` and the book PDF).
+2. Commit everything in `funk-a-day`, including the new `docs/<code>.html` and
+   `docs/assets/covers/<code>.<ext>` if a cover was approved.
+3. Push to GitHub. Pages serves the link a minute or two later.
+
+Then **ask the human whether they want you to do the build, commit, and push
+for them**, or whether they will do it themselves. Do not run any of these
+steps until the human says yes. If they say yes:
+
+- Run `/Users/sean/Source/funk-a-day/build` with no arguments, by that absolute
+  path (it takes no flags; anything like `--help` runs the full build).
+- Run `git -C /Users/sean/Source/funk-a-day status --short` and show the human
+  what changed before committing.
+- Commit everything with `git -C /Users/sean/Source/funk-a-day add -A` and
+  `git -C /Users/sean/Source/funk-a-day commit -m "..."`, using a short message
+  ending in a period (e.g. `Web pages for zk89.`), then
+  `git -C /Users/sean/Source/funk-a-day push`. Always use these `git -C` forms
+  (not `cd`) so they match the pre-approved tools.
+- The build can also write new `funk.day code:` values into other vault entries.
+  Tell the human which vault files it changed; commit the vault only if they ask.
+- After the push, check the link with
+  `curl -s -o /dev/null -w "%{http_code}" https://funk.day/<code>` until it
+  returns 200 (allow a few minutes) and report the result.
+
+If several entries are verified in a row, one build and push at the end covers
+them all, but always give the reminder and ask.
 
 ---
 
