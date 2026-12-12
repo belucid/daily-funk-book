@@ -14,7 +14,7 @@ region:
 listening mission: Listen to Bobby Byrd's vocal delivery. Where do you hear James Brown in his timing, phrasing and shouts? What sounds like Byrd's own style?
 status: complete
 writing theme:
-funk.day code:
+funk.day code: 25k5
 cover:
 ---
 James Brown sang some of his best-known songs with a social message himself, including "Say It Loud - I'm Black and I'm Proud" (1968) and "Get Up, Get Into It, Get Involved" (1970). He also wrote and produced others for singers in his circle. For today's song, "Hang Ups We Don't Need (The Hungry We Got To Feed)," he gave the lead to friend and longtime collaborator Bobby Byrd.
