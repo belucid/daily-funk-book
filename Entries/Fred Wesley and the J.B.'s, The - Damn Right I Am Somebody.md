@@ -1,7 +1,7 @@
 ---
 fileClass: funk-entry
 day:
-artist: The J.B.'s
+artist: Fred Wesley and the J.B.'s
 track: Damn Right I Am Somebody
 album: Damn Right I Am Somebody
 label: People Records
@@ -11,11 +11,16 @@ genre:
   - Classic Funk
 region:
   - US - Southeast
-listening mission:
-status: research-review
+listening mission: Just before the music starts, James Brown gives bandleader Fred Wesley a nod. "To me happiness is Fred Wesley playing his horn." Listen for Wesley's trombone and try to distinguish it from the rest of the horn section.
+status: review
 writing theme:
 funk.day code: qd65
 ---
+Sometime in early 1943, Dr. William Holmes Borders, the pastor at the Greater Wheat Street Baptist Church in Atlanta, delivered his famous "I Am Somebody" sermon. This sermon was reprinted in newspapers as a poem, and a recording of Jesse Jackson reciting the poem was included on his 1971 album, *I Am Somebody*. In 1973, the J.B.'s incorporated Jackson's voice into "Same Beat," which was released as Parts 1, 2 and 3 on a 45 RPM single, and was later included on the *Damn Right I Am Somebody* album.
+
+By 1974, the tone of the civil rights movement had hardened, and Black Power had become its loudest voice. The "I Am Somebody" of the 1940s became the more emphatic "Damn Right I Am Somebody" in today's song.
+
+The album was credited to Fred Wesley and the J.B.'s, but James Brown produced it and co-wrote most of its tracks, drawing on material from the recording sessions for *The Payback*. Today's track is largely instrumental, but first Brown asks the band members whether they are somebody. Their answers come back in variations on "damn right I am."
 
 ---
 ## Research Notes
