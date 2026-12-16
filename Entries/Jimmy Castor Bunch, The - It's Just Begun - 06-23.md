@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 06-23
 artist: The Jimmy Castor Bunch
 track: It's Just Begun
 album: It's Just Begun
@@ -8,14 +8,20 @@ label: RCA Victor
 year: 1972
 track length: 3m 43s
 genre:
+  - Classic Funk
 region:
   - US - New York
-listening mission:
-status: research-review
-writing theme: Repetition turning words into sound/rhythm
+listening mission: Listen to how the song shifts between Jimmy Castor's jazzy sax, a heavy rock guitar sound, and a timbales-driven Afro-Cuban feel. Is the "Everything Man" putting too much of everything into the song, or do the contrasting styles work together?
+status: review
+writing theme:
 funk.day code:
 cover:
 ---
+Jimmy Castor, born James Walter Castor on June 23, 1940, in Manhattan, earned the nickname "The Everything Man," later shortened to "E-Man." He first sang and played saxophone in bands during the 1950s and 1960s, then greatly expanded his instrumental reach when he formed the funk band the Jimmy Castor Bunch. Years before Prince impressed listeners by playing most of the instruments on his early albums, Castor was a funk polymath who wrote, sang, produced and played multiple instrument on his records.
+
+The *It's Just Begun* album reached #27 on the Billboard 200 and #11 on the R&B album chart. Its biggest single was the novelty song "Troglodyte (Cave Man)," which reached #6 on the Hot 100 and went gold.
+
+Today's song, the title track, found a new audience a decade later, becoming a staple for breakdancers. After it appeared in the breakdancing scene of the 1983 film *Flashdance*, Castor recorded a new version and released it as a 12-inch single to capitalize on the breakdancing boom.
 
 ---
 ## Research Notes
