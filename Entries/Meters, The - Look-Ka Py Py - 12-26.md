@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 12-26
 artist: The Meters
 track: Look-Ka Py Py
 album: Look-Ka Py Py
@@ -11,11 +11,21 @@ genre:
   - Classic Funk
 region:
   - US - Louisiana
-listening mission:
-status: research-review
+listening mission: The title is a wordless scat phrase. This song says everything it has to say through the groove, not through words. What is it saying to you?
+status: review
 writing theme:
 funk.day code:
 ---
+Few bands are more closely associated with New Orleans than the Meters. As the house band for Allen Toussaint's Sansu Enterprises, they backed countless New Orleans records while earning a devoted following through their own singles and albums. But today's song, "Look-Ka Py Py," was actually recorded at LeFevre Sound Studios in Atlanta, Georgia. It's the title track of their second album, and it reached #11 on the US R&B Singles chart, becoming their second-biggest hit after "Cissy Strut" (February 11).
+
+Throughout this book, we've treated James Brown as funk's fountainhead. The Meters provided another essential foundation. Where Brown drove his bands into a hard, tight pocket, the Meters drew on New Orleans' loose, syncopated second-line rhythms. Those contrasting rhythms gave later musicians two ways into funk, with plenty of room to mix them.
+
+The Meters also had a more stable lineup than Brown's bands, allowing their musical relationships to deepen. Bandleader Art Neville and guitarist Leo Nocentelli are central to their signature sound, but to my ear, bassist George Porter Jr. deserves just as much attention. A co-founder of the band and co-writer of "Look-Ka Py Py," Porter was born on this day in 1947. Much of the Meters' distinctive sound originates in his funky bass lines.
+
+
+
+
+
 
 ---
 ## Research Notes

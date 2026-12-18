@@ -12,9 +12,10 @@ genre:
 region:
   - US - Louisiana
 listening mission: "The handclaps do two jobs at once: they are a percussion layer and an instruction to the audience. Pay attention to how the claps lock in with Zigaboo’s drums and Porter’s bass. When you clap along, do you get a sense of what it’s like to participate in a funk pocket?"
-status: complete
+status: verified
 writing theme:
 funk.day code: cd6x
+cover: cd6x.jpg
 ---
 Art Neville was born on December 17, 1937, in New Orleans, where he learned piano and played in a series of local bands. He founded the Meters in 1965 after a short stint in the Navy. With Leo Nocentelli on guitar, George Porter Jr. on bass, and Joseph “Zigaboo” Modeliste on drums, the Meters became the house rhythm section for Allen Toussaint and Marshall Sehorn’s Sansu Enterprises, backing artists like Lee Dorsey, Dr. John, and later Paul McCartney.
 
@@ -113,19 +114,99 @@ No alternate region is plausible. Keep `US - Louisiana`.
 
 ### Streaming & Purchase Links
 
-- Spotify: https://open.spotify.com/track/3duV3VHdZHnk6F1DzeqjJf (also: https://open.spotify.com/track/3COOd5xqfP3VUeTZtUKcvD — alternate master)
-- YouTube Music: https://music.youtube.com/search?q=The+Meters+Hand+Clapping+Song (could not locate direct track URL via search)
-- Amazon Music: https://music.amazon.com/search/the+meters+hand+clapping+song (could not locate direct track URL via search)
-- Apple Music: https://music.apple.com/us/song/hand-clapping-song/160973659
-- SoundCloud: could not locate an official upload
-- Tidal: https://tidal.com/browse/search?q=The%20Meters%20Hand%20Clapping%20Song (could not locate direct track URL via search; track is on Tidal per Songwhip aggregation https://songwhip.com/the-meters/hand-clapping-song)
-- Qobuz: could not locate; likely available via the *Struttin'* reissue catalog
-- Audiomack: could not locate
-- Deezer: https://www.deezer.com/us/track/741208
-- YouTube Video: https://www.youtube.com/watch?v=UszSRXQYQWU (official vinyl video) — also https://www.youtube.com/watch?v=mSIwmhmQSok (HBO *Vinyl* series cut)
-- Buy Album on Discogs (Master): https://www.discogs.com/master/109388-The-Meters-Struttin
-- Buy Single on Discogs (Master): https://www.discogs.com/master/354658-The-Meters-Hand-Clapping-Song
-- Buy on Amazon: https://www.amazon.com/s?k=The+Meters+Struttin
+**Streaming:**
+
+- **Spotify:** https://open.spotify.com/track/3COOd5xqfP3VUeTZtUKcvD
+- **Apple Music:** https://music.apple.com/us/album/hand-clapping-song/160973598?i=160973659
+- **YouTube Music:** https://music.youtube.com/watch?v=kHJJHK4mYhw
+- **YouTube:** https://www.youtube.com/watch?v=UszSRXQYQWU
+- **Amazon Music:** https://music.amazon.com/tracks/B00124ACLU
+- **Tidal:** https://tidal.com/browse/track/215846
+- **Qobuz:** https://www.qobuz.com/us-en/album/struttin-the-meters/0081227873066
+- **SoundCloud:** https://soundcloud.com/themeters/the-meters-hand-clapping-song
+- **Deezer:** https://www.deezer.com/track/741208
+
+**Purchase:**
+
+- **Buy on Discogs (Album):** https://www.discogs.com/master/109388-The-Meters-Struttin
+- **Buy on Discogs (Single):** https://www.discogs.com/master/354658-The-Meters-Hand-Clapping-Song
+- **Buy on Amazon (CD):** https://www.amazon.com/Struttin-Meters/dp/B0FH6PPK4R
+- **Buy on Amazon (Vinyl):** https://www.amazon.com/Struttin-Meters/dp/B0CDSD43JN
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/3COOd5xqfP3VUeTZtUKcvD" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/hand-clapping-song/160973598?i=160973659" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=kHJJHK4mYhw" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=UszSRXQYQWU" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B00124ACLU" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/215846" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/struttin-the-meters/0081227873066" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/themeters/the-meters-hand-clapping-song" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/741208" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "label": "Album", "url": "https://www.discogs.com/master/109388-The-Meters-Struttin" },
+      { "label": "Single", "url": "https://www.discogs.com/master/354658-The-Meters-Hand-Clapping-Song" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "CD", "url": "https://www.amazon.com/Struttin-Meters/dp/B0FH6PPK4R" },
+      { "label": "Vinyl", "url": "https://www.amazon.com/Struttin-Meters/dp/B0CDSD43JN" }
+    ]
+  }
+]
+```
 
 ### Sources
 

@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 02-11
 artist: The Meters
 track: Cissy Strut
 album: The Meters

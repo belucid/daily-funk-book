@@ -11,13 +11,18 @@ genre:
   - Deep Funk
 region:
   - US - California
-listening mission:
-status: research-review
+listening mission: Listen to the drums alone for the first five bars, then hear the bass join in. Both land hard on the One, with frenetic syncopation filling the spaces between. Can you feel that canonical funk downbeat punching through all the activity?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Today's song, "The Team," opens *Mighty Joe Hicks* with an exposed drum break. Those opening bars became the calling card of an album that otherwise slipped into obscurity.
 
+*Mighty Joe Hicks* was Joe Hicks' only full-length album. The singer and songwriter produced and arranged it himself, releasing it through Enterprise, the Stax subsidiary named after the starship in *Star Trek*. Enterprise found its biggest success with Isaac Hayes, but Hicks' album barely sold.
+
+Despite the Stax connection, the California-born Hicks recorded at Paramount Recording Studios in Hollywood. His session band brought together California country-rock and Southern soul, including a founding member of the Flying Burrito Brothers and keyboardist Barry Beckett, a co-founder of Muscle Shoals Sound Studio.
+ 
 ---
 ## Research Notes
 
