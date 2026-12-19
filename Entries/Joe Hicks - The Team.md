@@ -19,9 +19,9 @@ cover:
 ---
 Today's song, "The Team," opens *Mighty Joe Hicks* with an exposed drum break. Those opening bars became the calling card of an album that otherwise slipped into obscurity.
 
-*Mighty Joe Hicks* was Joe Hicks' only full-length album. The singer and songwriter produced and arranged it himself, releasing it through Enterprise, the Stax subsidiary named after the starship in *Star Trek*. Enterprise found its biggest success with Isaac Hayes, but Hicks' album barely sold.
+*Mighty Joe Hicks* was Joe Hicks' only full-length album. The singer and songwriter produced and arranged it himself, releasing it through Enterprise, the Stax subsidiary named after the starship in *Star Trek*. Enterprise found its biggest successes with Isaac Hayes, but Hicks' album barely sold.
 
-Despite the Stax connection, the California-born Hicks recorded at Paramount Recording Studios in Hollywood. His session band brought together California country-rock and Southern soul, including a founding member of the Flying Burrito Brothers and keyboardist Barry Beckett, a co-founder of Muscle Shoals Sound Studio.
+Despite the Stax connection, the California-born Hicks recorded at Paramount Recording Studios in Hollywood, not in Memphis. His session band brought together California country-rock and Southern soul, including a founding member of the Flying Burrito Brothers and keyboardist Barry Beckett, a co-founder of Muscle Shoals Sound Studio.
  
 ---
 ## Research Notes

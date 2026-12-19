@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 04-03
 artist: Jimmy McGriff
 track: You're The One
 album: Soul Sugar
@@ -11,12 +11,17 @@ genre:
   - Soul Jazz
 region:
   - US - Northeast
-listening mission:
-status: research-review
+listening mission: Soul-jazz puts the organ up front, and there's great guitar playing here too. But lock in on Marion Booker's drums and Richard Davis's bass. Does this sound like a jazz band playing funk, or a funk band with Jimmy McGriff sitting in on organ?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Jimmy McGriff's *Soul Sugar* is a masterclass in soul-jazz, but let's first focus on today's song, "You're the One." Sly Stone wrote it for his little sister's vocal trio, creatively named Little Sister, and they released it on his Stone Flower record label. It reached #4 on the R&B chart and #22 on the pop chart in early 1970. Just months later, McGriff turned it into a soul-jazz instrumental.
+
+*Soul Sugar* follows the familiar early 1970s soul-jazz playbook, turning recent hits into instrumentals for jazz musicians. Alongside "You're the One" are James Brown's "Ain't It Funky Now," Stevie Wonder's "Signed, Sealed, Delivered," Aretha Franklin's "Spirit in the Dark," and "Sugar, Sugar" by the Archies. Despite the obvious commercial focus of the approach, *Soul Sugar* is a respected part of the more commercial side of Jimmy McGriff's catalog, and is probably his funkiest record.
+
+Born James Harrell McGriff on April 3, 1936, in Philadelphia's Germantown neighborhood, he served as a military policeman during the Korean War and later worked as a Philadelphia police officer. Originally a bassist, he switched to the Hammond organ after seeing a performance by Richard "Groove" Holmes. McGriff took lessons from Holmes, and the organ became the instrument that would define his career.
 
 ---
 ## Research Notes
