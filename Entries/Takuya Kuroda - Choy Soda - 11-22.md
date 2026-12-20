@@ -16,7 +16,7 @@ status: complete
 writing theme:
 funk.day code: rhr3
 ---
-CHOYA is a Japanese beverage company founded in 1914 in Osaka, and best known for its plum and yuzu drinks. Today’s track, “Choy Soda,” begins with a laid-back vocal groove, then ratchets up the intensity as sax, synths, and trumpet trade solos. At the end, Takuya Kuroda shouts out his favorite drink, giving the track its name.
+CHOYA is a Japanese beverage company founded in 1914 in Osaka, and best known for its plum and yuzu drinks. Today’s track, “Choy Soda,” begins with a laid-back groove, then ratchets up the intensity as sax, synths, and trumpet trade solos. At the end, Takuya Kuroda shouts out his favorite drink, giving the track its name.
 
 Kuroda was born in Japan and moved to Boston and then NYC to study jazz. He spent years in an Afrobeat band, became the lead horn for DJ Premier’s Badder Band, and is here self-producing for a London label release.
 

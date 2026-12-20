@@ -11,15 +11,15 @@ genre:
   - Avant-Funk
 region:
   - US - New York
-listening mission: Does knowing the lyrics mean absolutely nothing change the impact of the vocals?
+listening mission: Does knowing that the lyrics mean absolutely nothing change the impact of the vocals?
 status: verified
 writing theme:
 funk.day code: 5mwh
 cover: 5mwh.jpg
 ---
-Today’s song, "I Zimbra," is a surprise. Talking Heads, the kings of art-punk new wave, find their way into a funk book.
+Today’s song, "I Zimbra," may come as a surprise. How did the Talking Heads, the kings of art-punk new wave, find their way into a funk book?
 
-The track doesn't fit into the usual funk mold, and it’s not just the band. There’s a disco feel from the four-on-the-floor kick drum. However, drummer Chris Frantz limits himself to bass drum and hi-hat, while congas, djembe, and talking drum fill in the space with dense, African-influenced polyrhythms. It's funk, just filtered through an avant-garde lens.
+The track doesn't fit into the usual funk mold, and it’s not just the band. There’s also a distinctive disco feel to the four-on-the-floor kick drum. However, drummer Chris Frantz limits himself to bass drum and hi-hat, while congas, djembe, and talking drum fill in the space with dense, African-influenced polyrhythms. It's funk, just filtered through an avant-garde lens.
 
 The lyrics are intentional nonsense. They are taken from a 1916 Dadaist sound poem, "Gadji beri bimba," by German poet Hugo Ball. Born on February 22, 1886, Ball first performed the poem at Cabaret Voltaire in Zurich in 1916. More than sixty years later, Brian Eno suggested that the band chant the poem, earning the dead poet a songwriter credit alongside Eno and David Byrne.
 

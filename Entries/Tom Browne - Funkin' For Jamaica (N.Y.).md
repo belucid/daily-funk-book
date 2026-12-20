@@ -19,7 +19,7 @@ cover:
 ---
 The cover of Tom Browne’s *Love Approach* shows him in the pilot’s seat of a small plane, trumpet in hand. “Approach” is aviation jargon for preparing to land. Lest listeners think Browne was merely extending the title’s metaphor, the gatefold explained that he was a licensed commercial pilot who flew the Piper Seneca on the cover.
 
-Browne started piano lessons at eleven, then switched to trumpet before attending Manhattan's High School of Music and Art. He saw music as a hobby, planning to become a professional pilot. While studying physics at Kingsborough Community College, he earned his pilot’s license and became involved in New York’s jazz scene, finding work as a sideman with Weldon Irvine, Woody Shaw, Freddie Hubbard, and the Fatback Band. Guitarist Earl Klugh introduced him to GRP Records, which signed him in 1979.
+Browne started piano lessons at eleven, then switched to trumpet before attending Manhattan's High School of Music and Art. He saw music as a hobby, planning to become a professional pilot. While studying physics at Kingsborough Community College, he earned his pilot’s license, but also became involved in New York’s jazz scene, finding work as a sideman with Weldon Irvine, Woody Shaw, Freddie Hubbard, and the Fatback Band. Guitarist Earl Klugh introduced him to GRP Records, which signed him in 1979.
 
 Today’s song, “Funkin’ for Jamaica (N.Y.),” comes from Browne’s second GRP album. The title refers not to the Caribbean nation, but to Jamaica, Queens, where Browne grew up. The song topped the US R&B singles chart but never crossed over to the *Billboard* Hot 100.
 

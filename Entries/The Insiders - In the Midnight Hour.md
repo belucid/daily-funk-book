@@ -12,7 +12,7 @@ region:
   - US - New York
 listening mission:
 status: research-review
-writing theme:
+writing theme: entry exploring the differences between Soul and Funk, with a funk cover of a well know Wilson Pickett soul tune.
 funk.day code:
 cover:
 ---

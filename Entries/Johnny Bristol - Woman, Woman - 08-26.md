@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 08-26
 artist: Johnny Bristol
 track: Woman, Woman
 album: Hang On In There Baby
@@ -8,14 +8,21 @@ label: MGM Records
 year: 1974
 track length: 5m 8s
 genre:
+  - Classic Funk
 region:
   - US - California
-listening mission:
-status: research-review
+listening mission: The album opens with "Woman, Woman" and closes with the 45-second "Woman, Woman (Reprise)." Why do you think Bristol bookended an album of soulful love songs with this funky message?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+August 26th is Women's Equality Day in the US, and today's song, "Woman, Woman," is a funky ode to women's liberation. Johnny Bristol, a Southern man in his mid-30s, might seem an unexpected voice for the cause.
+
+Bristol started his career as a Motown man. He couldn't read or write music, but he could sing, and he initially focused on making hits for others as a songwriter, producer and sometime backup singer. He co-produced Marvin Gaye and Tammi Terrell's "Ain't No Mountain High Enough" and Stevie Wonder's "What Christmas Means to Me," and he co-wrote Edwin Starr's "Twenty-Five Miles." He even married into the Motown family. His wife, Iris Gordy, was Motown founder Berry Gordy's niece.
+
+After more than a decade in the Motown machine, Bristol left in 1973 for a producer role at CBS in Los Angeles, where he also wanted to record his own music. CBS wasn't keen on the idea, so he continued producing there while signing with MGM as an artist. His debut album, *Hang On In There Baby*, arrived in 1974. The soulful title track reached #2 on the R&B chart and #8 on the pop chart and earned him two Grammy nominations.
+
 
 ---
 ## Research Notes
