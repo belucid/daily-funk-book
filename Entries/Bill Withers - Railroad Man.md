@@ -12,14 +12,12 @@ genre:
 region:
   - US - California
 listening mission: José Feliciano is a well-known guitarist, but here he joins percussionist Chip Steen on a second set of congas, filling out the dense rhythms. Focus on the congas. Can you hear that it's two players at work?
-status: review
+status: complete
 writing theme:
-funk.day code:
+funk.day code: f6vr
 cover:
 ---
-Let's return to "the groove." One argument running through this book is that rhythm can be the focus of a song. The way the parts lock together, the way the players hold that pattern and work within it, can be the focal point, and the reason for listening.
-
-Funky songs rarely announce that this is what they're doing. But there are patterns and clues you can learn to hear. Words only take us so far. James Brown and the J.B.'s called it "that washing machine thing." These daily examples are a way to tune your ear to it.
+Let's return to "the groove." One argument running through this book is that rhythm can be the focus of a song. The way the various parts lock in together, and the way the players find creative expression while still working within the overall rhythmic pattern and structure. This can itself be the focal point, and the reason for listening. Funky songs rarely announce that this is what they're doing, but there are clues you can learn to hear. Words can only take us so far in describing groove. James Brown and the J.B.'s called it "that washing machine thing." These daily examples are a way to tune your ear to it.
 
 Today's song, "Railroad Man" by Bill Withers, puts the groove front and center. Withers grew up alongside a railroad track in West Virginia and wanted to capture the mechanical rhythm of passing trains. AllMusic called it "ultimately unrewarding," and PopMatters said it "chugs a bit too long on the track." I think they missed the point. The persistence is the pleasure. To my ears, it's absolutely perfect.
 

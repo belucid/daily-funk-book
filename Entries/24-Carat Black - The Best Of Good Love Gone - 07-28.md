@@ -12,9 +12,10 @@ genre:
 region:
   - US - Ohio
 listening mission: First, listen for the wood blocks and percussion that quietly open the track. More than five minutes later, listen for how they remain at the end. There's a tremendous amount of craft in Dale Warren's arrangement of this funky love song.
-status: complete
+status: verified
 writing theme:
 funk.day code: thjx
+cover: thjx.jpg
 ---
 *Gone: The Promises of Yesterday* by 24-Carat Black was released on July 28, 2009, by Numero Group. That sentence grossly undersells the journey of this album; it's a bit like saying Neil Armstrong took a short stroll in the summer of 1969.
 
@@ -118,25 +119,97 @@ Current value is `US - Ohio`. This is the right call and is consistent with the 
 
 ### Streaming & Purchase Links
 
-- **Spotify (track):** https://open.spotify.com/track/25bH2tf4GyjyJsJPUoontU
-- **Spotify (album):** https://open.spotify.com/album/4HNP296RDOxqDqhonCyULY
-- **Apple Music (album):** https://music.apple.com/us/album/gone-the-promises-of-yesterday/719172669
-- **YouTube Music (album):** https://music.youtube.com/watch?v=NDf6qHWIvu4
-- **YouTube Video (track):** https://www.youtube.com/watch?v=NDf6qHWIvu4
-- **Bandcamp (track):** https://24-caratblack.bandcamp.com/track/the-best-of-good-love-gone
-- **Bandcamp (album):** https://24-caratblack.bandcamp.com/album/gone-the-promises-of-yesterday
-- **Audiomack (album):** https://audiomack.com/24-carat-black/album/gone-the-promises-of-yesterday
-- **Deezer (track):** https://www.deezer.com/en/track/71290872
-- **Beatport (track):** https://www.beatport.com/track/gone-the-promises-of-yesterday-original-mix/8665839
-- **Tidal / Qobuz:** Could not locate direct deep links via web search; the album is in wide Numero distribution and almost certainly present, but unconfirmed.
-- **SoundCloud:** Artist page exists at https://soundcloud.com/24-carat-black but a confirmed track-level link for "The Best Of Good Love Gone" could not be located.
-- **Amazon Music (album):** https://www.amazon.com/Gone-Promises-Yesterday-24-Carat-Black/dp/B002C6VMAM
-- **Buy Album on Discogs (Master release):** https://www.discogs.com/master/177734-24-Carat-Black-Gone-The-Promises-Of-Yesterday
-- **Buy Album on Discogs (Numero CD, 2009):** https://www.discogs.com/release/1872810-24-Carat-Black-Gone-The-Promises-Of-Yesterday
-- **Buy Album on Discogs (Numero LP, 2009):** https://www.discogs.com/release/1896210-24-Carat-Black-Gone-The-Promises-Of-Yesterday
+**Streaming:**
+
+- **Spotify:** https://open.spotify.com/track/25bH2tf4GyjyJsJPUoontU
+- **Apple Music:** https://music.apple.com/us/album/the-best-of-good-love-gone/719172669?i=719172752
+- **YouTube Music:** https://music.youtube.com/watch?v=SYdPyB-Jvko
+- **YouTube:** https://www.youtube.com/watch?v=SYdPyB-Jvko
+- **Amazon Music:** https://music.amazon.com/tracks/B00FKQ46KE
+- **Tidal:** https://tidal.com/browse/track/22885419
+- **Qobuz:** https://open.qobuz.com/track/20765608
+- **SoundCloud:** https://soundcloud.com/24-carat-black/the-best-of-good-love-gone
+- **Deezer:** https://www.deezer.com/track/71290872
+
+**Purchase:**
+
+- **Buy on Discogs:** https://www.discogs.com/master/177734-24-Carat-Black-Gone-The-Promises-Of-Yesterday
 - **Buy on Amazon (CD):** https://www.amazon.com/Gone-Promises-Yesterday-24-Carat-Black/dp/B002C2KB3K
-- **Buy direct from Numero Group:** https://numerogroup.com/products/24-carat-black-gone-the-promises-of-yesterday
-- **Buy Single on Discogs:** Not applicable — "The Best Of Good Love Gone" was never issued as a single. No 45 exists.
+- **Buy on Amazon (Vinyl):** https://www.amazon.com/dp/B002C6VMAM
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/25bH2tf4GyjyJsJPUoontU" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/the-best-of-good-love-gone/719172669?i=719172752" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=SYdPyB-Jvko" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=SYdPyB-Jvko" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B00FKQ46KE" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/22885419" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://open.qobuz.com/track/20765608" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/24-carat-black/the-best-of-good-love-gone" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/71290872" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "url": "https://www.discogs.com/master/177734-24-Carat-Black-Gone-The-Promises-Of-Yesterday" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "CD", "url": "https://www.amazon.com/Gone-Promises-Yesterday-24-Carat-Black/dp/B002C2KB3K" },
+      { "label": "Vinyl", "url": "https://www.amazon.com/dp/B002C6VMAM" }
+    ]
+  }
+]
+```
 
 ### Sources
 
