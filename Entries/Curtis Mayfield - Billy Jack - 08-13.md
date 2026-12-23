@@ -20,7 +20,7 @@ In the 1972 *Super Fly* soundtrack, Curtis Mayfield sang about dealers and addic
 
 “Billy Jack” is six minutes of slow-funk storytelling with no chorus, no hook, and no obvious radio-friendly elements. Situated halfway through the 1970s, it sounds defeated. The violence of the 1980s crack era had not yet arrived, but the 1960s drugs-as-liberation dream was dead. They got Mayfield to perform at the funeral.
 
-On August 13, 1990, a stage lighting rig fell on Mayfield at Wingate Field in Brooklyn, leaving him paralyzed. He continued to write and record, sometimes singing while lying on his back so gravity could help his diaphragm. He died in 1999 at the age of 57.
+On August 13, 1990, a stage lighting rig fell on Mayfield at Wingate Field in Brooklyn, leaving him paralyzed. He continued to write and record, sometimes singing while lying on his back so gravity could help move his diaphragm. He died in 1999 at the age of 57.
 
 ---
 ## Research Notes

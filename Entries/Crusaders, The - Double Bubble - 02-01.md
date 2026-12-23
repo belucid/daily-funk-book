@@ -1,7 +1,7 @@
 ---
 fileClass: funk-entry
 day: 02-01
-artist: Crusaders
+artist: The Crusaders
 track: Double Bubble
 album: Southern Comfort
 label: Blue Thumb Records

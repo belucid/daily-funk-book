@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 06-21
 artist: John Legend & The Roots
 track: Compared to What
 album: Wake Up!
@@ -8,14 +8,21 @@ label: GOOD Music / Columbia
 year: 2010
 track length: 6m 27s
 genre:
-  - Nu-Funk
+  - Jazz-Funk
 region:
   - US - Northeast
-listening mission:
-status: research-review
+listening mission: What do you hear in the 2010 version that would sound out of place in 1966? What would sound right at home?
+status: review
 writing theme:
 funk.day code: 2yxb
 ---
+Today's song, "Compared to What," has lived several lives. Gene McDaniels wrote it for his friend, the soul-jazz pianist Les McCann, who recorded it as a short ballad in 1966 for *Les McCann Plays the Hits*. Its overt political message stood out on an album otherwise built around covers of recent pop hits.
+
+Fast-forward three years to June 21, 1969. McCann and saxophonist Eddie Harris performed together at the Montreux Jazz Festival in Switzerland. They hadn't been booked as a group, but they took the opportunity to join forces, opening their set with a much longer, funkier version of "Compared to What." The recording of their performance became *Swiss Movement*, a million-selling album that helped bring Montreux to the attention of an international audience. 
+
+Another notable take on the song occurred the same year when Roberta Flack used it as the opening track to her *First Take* album. The platinum selling record attracted little attention upon its release in 1969, but reached #1 on the Billboard's pop and R&B charts in 1972 after "The First Time Ever I Saw Your Face" was used in Clint Eastwood's *Play Misty for Me*.
+
+Four decades later, John Legend and the Roots gave the song another life on *Wake Up!* Their 2010 album grew out of the political energy surrounding Barack Obama's 2008 campaign. It revisited and reenergized a selection of socially conscious soul songs from the 1960s and 1970s. Much of it is funky, but to my ear, nothing lands as satisfyingly as "Compared to What." Unfortunately, McDaniels' anger at war, presidential power, consumer culture and racial injustice needed little updating to address the Bush years and the Iraq War.
 
 ---
 ## Research Notes

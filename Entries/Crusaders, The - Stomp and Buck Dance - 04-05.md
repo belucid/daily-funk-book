@@ -1,7 +1,7 @@
 ---
 fileClass: funk-entry
 day: 04-05
-artist: Crusaders
+artist: The Crusaders
 track: Stomp and Buck Dance
 album: Southern Comfort
 label: ABC/Blue Thumb

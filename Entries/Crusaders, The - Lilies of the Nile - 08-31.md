@@ -1,7 +1,7 @@
 ---
 fileClass: funk-entry
 day: 08-31
-artist: Crusaders
+artist: The Crusaders
 track: Lilies of the Nile
 album: Southern Comfort
 label: ABC/Blue Thumb Records

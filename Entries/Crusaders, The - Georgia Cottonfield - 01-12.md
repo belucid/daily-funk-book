@@ -1,7 +1,7 @@
 ---
 fileClass: funk-entry
 day: 01-12
-artist: Crusaders
+artist: The Crusaders
 track: Georgia Cottonfield
 album: Crusaders 1
 label: Blue Thumb Records

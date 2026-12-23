@@ -20,7 +20,7 @@ funk.day code: 8z4n
 
 *The Rainbow Children* was Prince’s first studio album after reclaiming the name Prince, so it's likely that names were on his mind. After breaking free from Warner Bros. Records, his first move was uncommercial and preachy. He released it digitally as MP3s to NPG Music Club members on October 16, 2001, an early milestone in digital distribution by a major artist.
 
-The album went almost completely unpromoted. It peaked at #109 on the *Billboard* 200 and became an insiders' album for devoted Prince fans. “Family Name” is a funky sermon on an album many casual Prince fans haven't heard.
+The album went almost completely unpromoted. It peaked at #109 on the *Billboard* 200 and became an insiders' album for devoted Prince fans. “Family Name” is a funky sermon on an album many casual Prince fans have never heard.
 
 ---
 ## Research Notes
