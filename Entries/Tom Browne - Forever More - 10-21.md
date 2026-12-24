@@ -12,14 +12,14 @@ genre:
 region:
   - US - New York
 listening mission: You’ll easily hear the similarities to yesterday’s “Rise.” Instead, listen for the production and musical choices Browne makes that turn the two songs into close siblings rather than identical twins.
-status: review
+status: complete
 writing theme: Similarity to yesterday's Rise by Alpert
 funk.day code:
 cover:
 ---
 They say imitation is the sincerest form of flattery. They also say good artists copy and great artists steal. If both sentiments are true, Herb Alpert should feel flattered, and you can decide whether Tom Browne is a good trumpet player or a great one.
 
-Today’s song is “Forever More” from Browne’s 1980 album *Love Approach*, and you will quickly hear more than an echo of yesterday’s “Rise.” Both tracks place a languid, deeply melodic trumpet line over insistent handclaps and a groove balanced on the edge of disco.
+Today’s song is “Forever More” from Browne’s 1980 album *Love Approach*, and you'll quickly hear more than an echo of yesterday’s “Rise.” Both tracks place a languid, deeply melodic trumpet line over insistent handclaps and a groove balanced on the edge of disco.
 
 But “Forever More” arrived a year later, after the disco backlash had hit with full force. Just before the 1m 30s mark, the arrangement breaks down to drums alone, then adds back in the bass, reminding listeners how funky the underlying groove is and how little the track depends on disco’s trademark strings and four on the floor beat.
 

@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 09-27
 artist: The Crusaders
 track: That's How I Feel
 album: Crusaders 1
@@ -11,12 +11,21 @@ genre:
   - Jazz-Funk
 region:
   - US - Texas
-listening mission:
-status: research-review
+listening mission: Three guitarists are credited on this album. Notice when each guitar part enters and decide what it adds to the song.
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Today's song, "That's How I Feel," was written by the Crusaders' Wilton Felder. Alongside his work with the band, he was one of Motown's go-to session bassists in Los Angeles. You've probably heard him on the Jackson 5's "I Want You Back," "ABC" and "The Love You Save," or Marvin Gaye's "Let's Get It On."
+
+The eight-minute track opens *Crusaders 1*, their first album after dropping "Jazz" from the band's name. But the music makes clear how much jazz remained in their funk.
+
+It starts with a slinky groove, sparse bass and hi-hats supporting wah-wah guitar and electric piano. Just before two minutes, distorted guitar joins the party. Meanwhile, the drums have grown busier and more percussion has slipped into the room.
+
+Just before five minutes, the groove builds to what sounds like an ending, but it's not. All of a sudden, the horns arrive, and it's as if a whole new party has started. The song then threatens to go completely off the rails, with the drums and bass stubbornly holding the groove while everything around them erupts. Instruments we haven't heard yet join the mayhem, pushing against the rhythm.
+
+The final lesson? The groove always wins. The repeating bass line, locked in with the drums, is the last sound standing as the track fades. Felder died on September 27, 2015, but left us this wild bit of jazz that just so happens to be funky as hell.
 
 ---
 ## Research Notes
@@ -80,20 +89,20 @@ No `open:` items were in the entry. Questions raised during research:
 
 Dates already taken by other entries are flagged.
 
-| Date  | Event                                         | Status                                      |
-| ----- | --------------------------------------------- | ------------------------------------------- |
-| 09-27 | Wilton Felder (composer) dies, 2015           | Free                                        |
-| 08-11 | 1973 single debuts on Cash Box chart          | Free                                        |
-| 09-01 | 1973 single peaks at #105 on Cash Box         | Free                                        |
-| 03-02 | Larry Carlton (guest guitar) born, 1948       | Free                                        |
-| 06-25 | David T. Walker (guest guitar) born, 1941     | Free                                        |
-| 08-31 | Wilton Felder born, 1940                      | Taken: Crusaders, Lilies of the Nile        |
-| 02-01 | Joe Sample born, 1939                         | Taken: Crusaders, Double Bubble             |
-| 08-15 | Stix Hooper born, 1938                        | Taken: Herbie Hancock, Doin' It             |
-| 09-24 | Wayne Henderson born, 1939                    | Taken: Red Hot Chili Peppers, Give It Away  |
-| 04-05 | Wayne Henderson dies, 2014                    | Taken: Crusaders, Stomp and Buck Dance      |
-| 09-12 | Joe Sample dies, 2014                         | Taken: Bobby Byrd                           |
-| 06-17 | Chuck Rainey (guest bass) born, 1940          | Taken: Almon Memela                         |
+| Date  | Event                                     | Status                                     |
+| ----- | ----------------------------------------- | ------------------------------------------ |
+| 09-27 | Wilton Felder (composer) dies, 2015       | Free                                       |
+| 08-11 | 1973 single debuts on Cash Box chart      | Free                                       |
+| 09-01 | 1973 single peaks at #105 on Cash Box     | Free                                       |
+| 03-02 | Larry Carlton (guest guitar) born, 1948   | Free                                       |
+| 06-25 | David T. Walker (guest guitar) born, 1941 | Free                                       |
+| 08-31 | Wilton Felder born, 1940                  | Taken: Crusaders, Lilies of the Nile       |
+| 02-01 | Joe Sample born, 1939                     | Taken: Crusaders, Double Bubble            |
+| 08-15 | Stix Hooper born, 1938                    | Taken: Herbie Hancock, Doin' It            |
+| 09-24 | Wayne Henderson born, 1939                | Taken: Red Hot Chili Peppers, Give It Away |
+| 04-05 | Wayne Henderson dies, 2014                | Taken: Crusaders, Stomp and Buck Dance     |
+| 09-12 | Joe Sample dies, 2014                     | Taken: Bobby Byrd                          |
+| 06-17 | Chuck Rainey (guest bass) born, 1940      | Taken: Almon Memela                        |
 
 The album's release date is only documented as March 1972, with no day (see Open Research Questions).
 
