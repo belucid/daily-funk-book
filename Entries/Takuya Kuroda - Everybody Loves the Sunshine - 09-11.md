@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day: 09 - 11
+day: 09-11
 artist: Takuya Kuroda
 track: Everybody Loves the Sunshine
 album: Rising Son

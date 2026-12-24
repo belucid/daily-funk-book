@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day: 06 - 11
+day: 06-11
 artist: Johnny "Hammond" Smith
 track: Rock Steady
 album: Wild Horses Rock Steady

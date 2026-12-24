@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day: 11-11
+day:
 artist: Dennis Coffey
 track: Scorpio
 album: Evolution
@@ -16,7 +16,7 @@ status: review
 writing theme:
 funk.day code: rw6s
 ---
-Dennis Coffey was born in Detroit, Michigan, on November 11, 1940. As one of Motown's legendary Funk Brothers, he helped define the Detroit sound, bringing distortion, tape-loop delays and wah-wah guitar to records by the Temptations and Edwin Starr.
+Dennis Coffey was born in Detroit, and as one of Motown's legendary Funk Brothers, he helped define the Detroit sound, bringing distortion, tape-loop delays and wah-wah guitar to records by the Temptations and Edwin Starr.
 
 In 1971, Dennis Coffey recorded "Song #4," an instrumental and the fourth track on his second record, *Evolution*, credited to Dennis Coffey & The Detroit Guitar Band. Later, when Coffey needed to give the instrumental a name, he turned to the zodiac and today's song became "Scorpio."
 
