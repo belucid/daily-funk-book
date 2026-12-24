@@ -12,11 +12,12 @@ genre:
 region:
   - US - Minnesota
 listening mission: The day before this session, Prince fired his band. He plays every instrument except the horns. Listen for the call and response answered by Prince himself. Since it’s all Prince, who is he repeatedly telling to shut up?
-status: complete
+status: verified
 writing theme:
 funk.day code: 6zsw
+cover: 6zsw.jpg
 ---
-On  October 17, 1986 Prince announced he was parting ways with his long time band, The Revolution. The next day, he was back in the studio, making today's song, "Housequake." It was inspired by the the Southern California earthquakes Prince experienced in 1986. 
+On October 17, 1986, Prince announced he was parting ways with his longtime band, The Revolution. The next day, he was back in the studio, making today's song, "Housequake." It was inspired by the Southern California earthquakes Prince experienced in 1986. 
 
 The track is a one-man-band power move, a redeclaration that Prince did not need anybody. In it, he says: “Everybody shut up. Listen to the band.” For Prince, the band was just him.
 
@@ -119,26 +120,98 @@ The `listening mission` field is currently empty.
 ### Streaming & Purchase Links
 
 **Streaming:**
-- Spotify: https://open.spotify.com/track/5xP9clzYBKZ6F3u2VZUaBJ
-- Spotify (2020 Remaster): https://open.spotify.com/track/5hLzzRMc5GFbMNGRXN3AOm
-- Apple Music (Live at Paisley Park 12/31/87): https://music.apple.com/us/music-video/housequake-live-at-paisley-park-12-31-87/1545696528
-- YouTube Music: Could not locate a direct link; Prince's catalog is available on YouTube Music but specific track URLs were not returned in search.
-- Amazon Music: Available via the Sign o' the Times album on Amazon Music (confirmed via Amazon listing).
-- Tidal: Available (Prince's full catalog returned to all major streaming platforms in 2017). Could not locate direct track URL.
-- SoundCloud: Not available. Prince's estate does not distribute via SoundCloud.
-- Qobuz: Could not locate direct link. Prince catalog is available on Qobuz.
-- Audiomack: Could not locate. Likely not available on this platform.
-- Deezer: Could not locate direct link. Prince catalog is available on Deezer.
 
-**Video:**
-- YouTube Video: Could not locate an official upload. Prince's estate actively manages YouTube takedowns. A Dailymotion upload exists: https://www.dailymotion.com/video/x50y17l
+- **Spotify:** https://open.spotify.com/track/7lgcHiQflpIuUr9APfb9j9
+- **Apple Music:** https://music.apple.com/us/album/housequake-2020-remaster/1544303593?i=1544303597
+- **YouTube Music:** https://music.youtube.com/watch?v=KXgdt4gb0GA
+- **YouTube:** https://www.youtube.com/watch?v=KXgdt4gb0GA
+- **Amazon Music:** https://music.amazon.com/tracks/B08Q8SXBQ5
+- **Tidal:** https://tidal.com/browse/track/165655982
+- **Qobuz:** https://www.qobuz.com/us-en/album/sign-o-the-times-prince/ff79ty7xz646b
+- **SoundCloud:** https://soundcloud.com/prince/housequake-2020-remaster
+- **Deezer:** https://www.deezer.com/track/1173112812
 
 **Purchase:**
-- Buy Album on Discogs (Master Release): https://www.discogs.com/master/52497-Prince-Sign-O-The-Times
-- Buy Single on Discogs: "Housequake" was not released as a standalone single. The 12" maxi-single of "U Got the Look" (which includes "Housequake") is available: https://www.discogs.com/release/10209421-Prince-U-Got-The-Look-Housequake
-- Buy on Amazon (2CD): https://www.amazon.com/Sign-Times-2CD-Prince/dp/B000002LBM
-- Buy on Amazon (Super Deluxe Edition): https://www.amazon.com/Sign-Times-Super-Deluxe-Prince/dp/B08BMSF4XT
-- Buy on Amazon (Vinyl): https://www.amazon.com/Sign-Times-Vinyl-LP-Prince/dp/B00004ZSVO
+
+- **Buy on Discogs (Album):** https://www.discogs.com/master/52497-Prince-Sign-O-The-Times
+- **Buy on Discogs (Single):** https://www.discogs.com/master/22072-Prince-U-Got-The-Look
+- **Buy on Amazon (CD):** https://www.amazon.com/Sign-Times-Prince/dp/B09MTWT3C1
+- **Buy on Amazon (Vinyl):** https://www.amazon.com/dp/B00004ZSVO
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/7lgcHiQflpIuUr9APfb9j9" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/housequake-2020-remaster/1544303593?i=1544303597" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=KXgdt4gb0GA" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=KXgdt4gb0GA" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B08Q8SXBQ5" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/165655982" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/sign-o-the-times-prince/ff79ty7xz646b" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/prince/housequake-2020-remaster" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/1173112812" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "label": "Album", "url": "https://www.discogs.com/master/52497-Prince-Sign-O-The-Times" },
+      { "label": "Single", "url": "https://www.discogs.com/master/22072-Prince-U-Got-The-Look" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "CD", "url": "https://www.amazon.com/Sign-Times-Prince/dp/B09MTWT3C1" },
+      { "label": "Vinyl", "url": "https://www.amazon.com/dp/B00004ZSVO" }
+    ]
+  }
+]
+```
 
 ### Sources
 

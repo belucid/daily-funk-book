@@ -13,7 +13,7 @@ region: US - Southeast
 listening mission: The first 15 seconds are just Butch Trucks' drums, then John Lee Johnson's timbales enter. Once you hear Beck's "Loser" in that groove, can you unhear it?
 status: complete
 writing theme:
-funk.day code:
+funk.day code: xpjy
 cover:
 ---
 Johnny Jenkins' album *Ton-Ton Macoute!* arrived in April 1970, but its biggest audience may have come decades later. Beck sampled the opening drums of today's song, "I Walk on Gilded Splinters," for "Loser," which reached #10 on the Billboard Hot 100. The Cure, the Beastie Boys, the Geto Boys, Oasis and the Wu-Tang Clan also sampled the track.

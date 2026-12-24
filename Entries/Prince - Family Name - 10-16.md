@@ -12,9 +12,10 @@ genre:
 region:
   - US - Minnesota
 listening mission: Does the groove help Prince’s message land, or does it distract from it?
-status: complete
+status: verified
 writing theme:
 funk.day code: 8z4n
+cover: 8z4n.jpg
 ---
 “My fellow Americans, if there is a just God, we’re going to pay 4 this” is Thomas Jefferson as heard through a Prince Rogers Nelson lens. The song’s message: many African Americans have surnames, such as Nelson, that are inherited from their enslavers rather than their ancestors.
 
@@ -135,19 +136,95 @@ Current value is **US - Minnesota**. This is well-supported and I recommend leav
 
 ### Streaming & Purchase Links
 
+**Streaming:**
+
 - **Spotify:** https://open.spotify.com/track/16O1aT1Xgs4U5EiBDf5e5Y
-- **Apple Music:** https://music.apple.com/gb/song/family-name/1421414475
-- **YouTube Music:** Could not locate a direct single-track link via search (album is on the platform via Apple Music / Spotify parity); author should verify.
-- **Amazon Music:** Album available at https://www.amazon.com/Rainbow-Children-Prince/dp/B083XX6CKN ; direct single-track URL could not be located via search.
-- **SoundCloud:** Could not locate an official track.
-- **Tidal:** Could not locate a direct link via search; album is almost certainly on Tidal given Prince catalog presence, but URL was not surfaced.
-- **Qobuz:** Could not locate a direct link via search.
-- **Audiomack:** Could not locate.
-- **Deezer:** Album at https://www.deezer.com/en/album/69842772 ; track 12 is "Family Name".
-- **YouTube Video:** No official music video was made for "Family Name." User-uploaded audio versions exist but no official clip; author should search for a current stable URL at time of publication.
-- **Buy Album on Discogs (Master):** https://www.discogs.com/master/109430-Prince-The-Rainbow-Children
-- **Buy Single on Discogs:** Not released as a standalone single; only the album master exists.
-- **Buy on Amazon (CD):** https://www.amazon.com/Rainbow-Children-Prince/dp/B00005RFQ5 (2001 CD); 2020 reissue: https://www.amazon.com/Rainbow-Children-Prince/dp/B083XX6CKN
+- **Apple Music:** https://music.apple.com/us/album/family-name/1421413792?i=1421414475
+- **YouTube Music:** https://music.youtube.com/watch?v=i6x8Rfg7Ofk
+- **YouTube:** https://www.youtube.com/watch?v=i6x8Rfg7Ofk
+- **Amazon Music:** https://music.amazon.com/tracks/B07G4L2RFQ
+- **Tidal:** https://tidal.com/browse/track/92986044
+- **Qobuz:** https://www.qobuz.com/us-en/album/the-rainbow-children-prince/tvcnnhhhkv2cc
+- **SoundCloud:** https://soundcloud.com/prince/family-name
+- **Deezer:** https://www.deezer.com/track/536620212
+
+**Purchase:**
+
+- **Buy on Discogs:** https://www.discogs.com/master/109430-Prince-The-Rainbow-Children
+- **Buy on Amazon:** https://www.amazon.com/Rainbow-Children-Prince/dp/B083XX6CKN
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/16O1aT1Xgs4U5EiBDf5e5Y" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/family-name/1421413792?i=1421414475" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=i6x8Rfg7Ofk" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=i6x8Rfg7Ofk" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B07G4L2RFQ" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/92986044" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/the-rainbow-children-prince/tvcnnhhhkv2cc" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/prince/family-name" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/536620212" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "url": "https://www.discogs.com/master/109430-Prince-The-Rainbow-Children" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "url": "https://www.amazon.com/Rainbow-Children-Prince/dp/B083XX6CKN" }
+    ]
+  }
+]
+```
 
 ### Sources
 

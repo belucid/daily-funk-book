@@ -14,7 +14,7 @@ region:
 listening mission: You’ll easily hear the similarities to yesterday’s “Rise.” Instead, listen for the production and musical choices Browne makes that turn the two songs into close siblings rather than identical twins.
 status: complete
 writing theme: Similarity to yesterday's Rise by Alpert
-funk.day code:
+funk.day code: 7rcc
 cover:
 ---
 They say imitation is the sincerest form of flattery. They also say good artists copy and great artists steal. If both sentiments are true, Herb Alpert should feel flattered, and you can decide whether Tom Browne is a good trumpet player or a great one.
