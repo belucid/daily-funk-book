@@ -11,14 +11,15 @@ genre:
   - Classic Funk
 region:
   - US - California
-listening mission: Squib Cakes" is slang the band invented to describe the shape of a woman's hips and the way she walks. Other than the chant "squib cakes," the song is an instrumental. Can you hear the shape and movement in the music?
-status: complete
+listening mission: "\"Squib Cakes\" is slang the band invented to describe the shape of a woman's hips and the way she walks. Other than the chant \"squib cakes,\" the song is an instrumental. Can you hear the shape and movement in the music?"
+status: verified
 writing theme:
 funk.day code: kf8j
+cover: kf8j.jpg
 ---
-David Garibaldi was born on November 4, 1946. His drumming defines today’s track, Tower of Power’s "Squib Cakes." Among drummers, Garibaldi is a legend. His ghost-note layering, syncopation, and Latin-inflected funk became a masterclass that generations have studied. *Rolling Stone* ranked him #46 on its “100 Greatest Drummers of All Time” list, and *Modern Drummer* readers voted him the top R&B/Funk drummer six straight years from 1980 to 1985.
+David Garibaldi was born on November 4, 1946. His drumming defines today's track, Tower of Power's "Squib Cakes." Among drummers, Garibaldi is a legend. His ghost-note layering, syncopation, and Latin-inflected funk became a masterclass that generations have studied. *Rolling Stone* ranked him #46 on its "100 Greatest Drummers of All Time" list, and *Modern Drummer* readers voted him the top R&B/Funk drummer six straight years from 1980 to 1985.
 
-The *Back to Oakland* album is often singled out as essential listening for drummers. It opens and closes with “Oakland Stroke,” two short tracks that bookend the record. Oakland Stroke became the name for Garibaldi's drumming style, and the band's signature rhythmic feel.
+The *Back to Oakland* album is often singled out as essential listening for drummers. It opens and closes with "Oakland Stroke," two short tracks that bookend the record. Oakland Stroke became the name for Garibaldi's drumming style, and the band's signature rhythmic feel.
 
 ---
 ## Research Notes
@@ -109,21 +110,97 @@ Note: September 24 (Emilio Castillo's birthday) is already taken by Red Hot Chil
 
 ### Streaming & Purchase Links
 
-- **Spotify:** https://open.spotify.com/track/6AzVzSSQ6Wd2ep2SEeqB9V
-- **YouTube Music:** Could not locate a direct link; search inconclusive.
-- **Amazon Music:** https://www.amazon.com/Squib-Cakes/dp/B00BOD6S3K
-- **Apple Music:** https://music.apple.com/ca/song/squib-cakes/287826799
-- **SoundCloud:** https://soundcloud.com/towerofpower-music/squib-cakes
-- **Tidal:** Could not locate a direct link; search inconclusive. Track likely available on the platform.
-- **Qobuz:** Could not locate a direct track link; album available via https://www.qobuz.com/us-en/playlists/tower-of-power-essentials/5882960
-- **Audiomack:** Could not locate; search inconclusive.
-- **Deezer:** https://www.deezer.com/en/track/4611738
-- **YouTube Video:** Could not locate a direct link; search inconclusive. Live performances available by searching.
-- **Bandcamp (Live version):** https://towerofpower.bandcamp.com/track/squib-cakes-live
-- **Buy Album on Discogs (Master):** https://www.discogs.com/master/151537-Tower-Of-Power-Back-To-Oakland
-- **Buy Single on Discogs:** Not applicable; "Squib Cakes" was not released as a single.
-- **Buy on Amazon (Vinyl):** https://www.amazon.com/Back-Oakland-Vinyl-Tower-Power/dp/B00008G15Y
-- **Buy on Amazon (CD):** https://www.amazon.com/Back-Oakland-Tower-Power/dp/B000002KF3
+**Streaming:**
+
+- Spotify: https://open.spotify.com/track/6AzVzSSQ6Wd2ep2SEeqB9V
+- Apple Music: https://music.apple.com/us/album/squib-cakes/287826730?i=287826799
+- YouTube Music: https://music.youtube.com/watch?v=gQIhoKrCPLk
+- YouTube: https://www.youtube.com/watch?v=pvJH0x1CTho
+- Amazon Music: https://music.amazon.com/tracks/B00BOD6S3K
+- Tidal: https://tidal.com/browse/track/4077497
+- Qobuz: https://www.qobuz.com/us-en/album/back-to-oakland-tower-of-power/0075992727969
+- SoundCloud: https://soundcloud.com/towerofpowerofficial/squib-cakes
+- Deezer: https://www.deezer.com/track/4611738
+
+**Purchase:**
+
+- Buy on Discogs: https://www.discogs.com/master/151537-Tower-Of-Power-Back-To-Oakland
+- Buy on Amazon (CD): https://www.amazon.com/dp/B000002KF2
+- Buy on Amazon (Vinyl): https://www.amazon.com/dp/B00Q60USCI
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/6AzVzSSQ6Wd2ep2SEeqB9V" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/squib-cakes/287826730?i=287826799" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=gQIhoKrCPLk" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=pvJH0x1CTho" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B00BOD6S3K" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/4077497" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/back-to-oakland-tower-of-power/0075992727969" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/towerofpowerofficial/squib-cakes" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/4611738" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "url": "https://www.discogs.com/master/151537-Tower-Of-Power-Back-To-Oakland" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "CD", "url": "https://www.amazon.com/dp/B000002KF2" },
+      { "label": "Vinyl", "url": "https://www.amazon.com/dp/B00Q60USCI" }
+    ]
+  }
+]
+```
 
 ### Sources
 

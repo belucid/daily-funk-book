@@ -11,14 +11,15 @@ genre:
   - Deep Funk
 region:
   - US - California
-listening mission: Dylan’s original is a loose, shambolic brass-band march. Clayton’s version hits hard and fast. Does the subject matter lend itself to a tight funk groove?
-status: complete
+listening mission: Dylan's original is a loose, shambolic brass-band march. Clayton's version hits hard and fast. Does the subject matter lend itself to a tight funk groove?
+status: verified
 writing theme:
 funk.day code: uqk7
+cover: uqk7.jpg
 ---
-What do you name your daughter when she’s born on Christmas Day? “Merry,” of course. Merry Clayton was born on Christmas in 1948 and became one of the great backing singers. You know her voice, even if you don't know her name.
+What do you name your daughter when she's born on Christmas Day? "Merry," of course. Merry Clayton was born on Christmas in 1948 and became one of the great backing singers. You know her voice, even if you don't know her name.
 
-Clayton’s 1975 album *Keep Your Eye On the Sparrow* featured an A-list of funky session players, including Steve Gadd, Idris Muhammad, Bob James, and Ralph MacDonald. She earned that support the hard way from years of key background work for artists like Ray Charles, Neil Young, Mick Jagger, and Joe Cocker. Her vocal work was featured in the Grammy- and Oscar-winning documentary *20 Feet From Stardom*.
+Clayton's 1975 album *Keep Your Eye On the Sparrow* featured an A-list of funky session players, including Steve Gadd, Idris Muhammad, Bob James, and Ralph MacDonald. She earned that support the hard way from years of key background work for artists like Ray Charles, Neil Young, Mick Jagger, and Joe Cocker. Her vocal work was featured in the Grammy- and Oscar-winning documentary *20 Feet From Stardom*.
 
 In 2014, a car accident left her with both legs amputated below the knee. When she was told, her first question was whether anything had happened to her voice. She recovered and released a new album in 2021, *Beautiful Scars*.
 
@@ -131,19 +132,95 @@ No open research questions were found in the entry.
 
 ### Streaming & Purchase Links
 
-- **Spotify**: https://open.spotify.com/track/4BoikJC6AqRciOjXoCe3ba
-- **YouTube Music**: Could not locate specific link for this track.
-- **Amazon Music**: https://www.amazon.com/Keep-Your-Sparrow-Merry-Clayton/dp/B003CNBZD8 (full album stream)
-- **Apple Music**: https://music.apple.com/us/album/keep-your-eye-on-the-sparrow/362304383 (album; track 9)
-- **SoundCloud**: Not available on this platform (only a Scrimshire edit of the title track found).
-- **Tidal**: Could not locate specific link. Search inconclusive.
-- **Qobuz**: https://www.qobuz.com/ch-fr/album/keep-your-eye-on-the-sparrow-merry-clayton/0884385974183 (album)
-- **Audiomack**: Could not locate. Search inconclusive.
-- **Deezer**: https://www.deezer.com/us/track/5632876
-- **YouTube Video**: Could not locate a dedicated video for this specific track.
-- **Buy Album on Discogs (Master)**: https://www.discogs.com/master/543499-Merry-Clayton-Keep-Your-Eye-On-The-Sparrow
-- **Buy Single on Discogs**: Not applicable (track was not released as a single).
-- **Buy on Amazon (CD)**: https://www.amazon.com/Keep-Your-Sparrow-Merry-Clayton/dp/B001S5L2FS
+**Streaming:**
+
+- Spotify: https://open.spotify.com/track/4BoikJC6AqRciOjXoCe3ba
+- Apple Music: https://music.apple.com/us/album/rainy-day-women-12-35/6808014016?i=6808014226
+- YouTube Music: https://music.youtube.com/watch?v=CKGLzu4UPNk
+- YouTube: https://www.youtube.com/watch?v=QSLFJzW9azg
+- Amazon Music: https://music.amazon.com/tracks/B0HHL2Q912
+- Tidal: https://tidal.com/browse/track/557902185
+- Qobuz: https://www.qobuz.com/us-en/album/keep-your-eye-on-the-sparrow-merry-clayton/kkk4beixnmr0m
+- SoundCloud: https://soundcloud.com/merry-clayton-official/rainy-day-women-12-35
+- Deezer: https://www.deezer.com/track/4262864861
+
+**Purchase:**
+
+- Buy on Discogs: https://www.discogs.com/master/543499-Merry-Clayton-Keep-Your-Eye-On-The-Sparrow
+- Buy on Amazon: https://www.amazon.com/dp/B08W4RH2LB
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/4BoikJC6AqRciOjXoCe3ba" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/rainy-day-women-12-35/6808014016?i=6808014226" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=CKGLzu4UPNk" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=QSLFJzW9azg" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B0HHL2Q912" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/557902185" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/keep-your-eye-on-the-sparrow-merry-clayton/kkk4beixnmr0m" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/merry-clayton-official/rainy-day-women-12-35" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/4262864861" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "url": "https://www.discogs.com/master/543499-Merry-Clayton-Keep-Your-Eye-On-The-Sparrow" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "url": "https://www.amazon.com/dp/B08W4RH2LB" }
+    ]
+  }
+]
+```
 
 ### Sources
 
