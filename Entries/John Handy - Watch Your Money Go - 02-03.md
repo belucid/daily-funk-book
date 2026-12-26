@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 02-03
 artist: John Handy
 track: Watch Your Money Go
 album: Carnival
@@ -8,16 +8,25 @@ label: ABC Impulse!
 year: 1977
 track length: 5m 58s
 genre:
+  - Jazz-Funk
 region:
   - US - California
-listening mission:
-status: research-review
+listening mission: This is the same sax player who stunned Monterey in 1965 with a 20-minute avant-garde "Spanish Lady." Where do you hear that adventurous player sneaking out of the groove?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+John Richard Handy III was born on February 3, 1933, in Dallas, Texas, and moved to Oakland in 1948. He attended Oakland's McClymonds High School and later San Francisco State. A versatile reed player, he recorded with Charles Mingus in the late 1950s, playing the alto, tenor and clarinet on the seminal *Mingus Ah Um*.
+
+His quintet's adventurous 1965 Monterey Jazz Festival set became the celebrated Columbia album *Recorded Live at the Monterey Jazz Festival* and earned two Grammy nominations. Legend has it that Columbia's John Hammond offered Handy a contract as he walked offstage.
+
+By 1977, Handy was coming off the surprise success of *Hard Work*, his jazz-funk album from the previous year. He returned to studios in New York and Los Angeles to repeat the formula on *Carnival*. Today's song, "Watch Your Money Go," rides on James Gadson's drums and Rudy Coleman's bass. Handy, of course, plays the alto sax.
+
+The follow-up had its detractors. AllMusic's reviewer objected to the "commercial settings" and awarded it just two stars. My own complaint is that *Carnival* isn't consistently funky and points toward the smoother jazz-fusion sound to come. "Watch Your Money Go" straddles that line, with enough funky footing to get your body moving.
 
 ---
+
 ## Research Notes
 
 **[AUDIT]** `2026-06-11 15:57` — `album` changed from `(empty)` to `Carnival` — Source: https://www.discogs.com/master/165987-John-Handy-Carnival (track A3)
