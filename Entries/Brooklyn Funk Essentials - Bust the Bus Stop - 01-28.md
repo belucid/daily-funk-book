@@ -12,7 +12,7 @@ genre:
 region:
   - US - New York
 listening mission: The song grew out of the electric piano part. Listen for the Fender Rhodes to come in with the drums, after the percussion intro and before the bass. Keep following that piano line as the horns, synths and vocals join in. Can you hear how the band built a whole song around one little riff?
-status: review
+status: complete
 writing theme:
 song.now code:
 ---
