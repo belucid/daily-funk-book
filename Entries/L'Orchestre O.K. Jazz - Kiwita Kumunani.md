@@ -2,7 +2,7 @@
 fileClass: funk-entry
 day:
 artist: L'Orchestre O.K. Jazz
-track: Kiwata Kumunani
+track: Kiwita Kumunani
 album:
 label: Editions Populaires
 year: 1969
@@ -10,11 +10,19 @@ track length: 3m 48s
 genre:
   - Afrobeat
 region:
-listening mission:
-status: research-review
+  - Democratic Republic of the Congo
+listening mission: Franco and Youlou Mabiala share the vocals, with Franco taking the lower part and Mabiala the higher one. Follow each voice and listen to how their interplay drives the song.
+status: review
 writing theme:
 funk.day code: 5tza
 ---
+"Kiwita Kumunani" by L'Orchestre O.K. Jazz comes from outside the usual James Brown lineage of funk. We can't be sure how much exposure these musicians had to Brown by 1969, before the wave of African bands incorporating American funk into their music in the 1970s.
+
+What connects today's song to Brown's brand of funk is the vocalist's role as a percussive participant in the groove. In Brown's formula, the instruments set and carry the groove while his vocals provide punctuation and exclamation. They're the sauce on top, reminding listeners and dancers how funky things are getting.
+
+In "Kiwita Kumunani," the two singers are immersed in the groove, defining it through a rhythmic duet. We're familiar with lead and backup singers, duets where singers exchange verses, three-part harmonies and gospel-inspired call and response. But the way these voices work together sounds different to my ear, and it's deeply funky.
+
+Analog Africa seems to agree. The label included "Kiwita Kumunani" on its 2024 *Congo Funk!* compilation, making this funky song by a celebrated Congolese rumba band easier to find and stream.
 
 ---
 ## Research Notes

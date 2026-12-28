@@ -12,9 +12,10 @@ genre:
 region:
   - US - Illinois
 listening mission: "This was the last #1 single of 1975. Tempos were about to jump as the decade shifted into the disco era. Would this track work at a faster pace?"
-status: complete
+status: verified
 writing theme:
 funk.day code: annt
+cover: annt.jpg
 ---
 How do you convince a deeply religious 60-year-old man to sing and play on a song about sex, alongside his own daughters? If you're Curtis Mayfield, you tell Pops Staples, "The Lord won't mind. It's just a love song."
 
@@ -141,22 +142,99 @@ Alternative to consider:
 
 ### Streaming & Purchase Links
 
-- Spotify (track): https://open.spotify.com/track/1YQIOrrOg1UDqZCGcZWQ0a
-- Spotify (album): https://open.spotify.com/album/7x6xnADtRaDBPlzcPCsks7
-- Apple Music (album): https://music.apple.com/us/album/lets-do-it-again-original-soundtrack/726689791
-- Amazon Music (track): https://music.amazon.com/tracks/B07LFXDB2Q
-- Amazon Music (album): https://music.amazon.com/albums/B00FW7ZQE6
-- YouTube Music / YouTube Video: https://www.youtube.com/watch?v=NIS4P8xbPtg
-- Tidal (album): https://tidal.com/browse/album/34450390
-- Qobuz (album): https://www.qobuz.com/us-en/album/lets-do-it-again-original-sound-track-the-staple-singers/0603497907649
-- SoundCloud: could not locate an official upload of the track; unofficial user uploads exist but no verified artist/label page.
-- Audiomack: could not locate.
-- Deezer: could not locate a direct URL; the album is carried on Deezer's catalog per generic search but a stable track link did not surface.
-- Bandcamp (track, licensed reissue): https://thestaplesingers.bandcamp.com/track/lets-do-it-again
-- Buy Album on Discogs (Master Release): https://www.discogs.com/master/180540-The-Staple-Singers-Lets-Do-It-Again-Original-Soundtrack
-- Buy Single on Discogs (Master Release): https://www.discogs.com/master/180546-The-Staple-Singers-Lets-Do-It-Again-After-Sex
-- Buy Single on Discogs (1975 US 7"): https://www.discogs.com/release/1846174-The-Staple-Singers-Lets-Do-It-Again
-- Buy on Amazon (CD reissue): https://www.amazon.com/Lets-Do-Again-Original-Sound/dp/B08761GHVG
+**Streaming:**
+
+- Spotify: https://open.spotify.com/track/1YQIOrrOg1UDqZCGcZWQ0a
+- Apple Music: https://music.apple.com/us/album/lets-do-it-again/726689791?i=726689800
+- YouTube Music: https://music.youtube.com/watch?v=OOHTaknPTek
+- YouTube: https://www.youtube.com/watch?v=2Geih2DI-yw
+- Amazon Music: https://music.amazon.com/tracks/B00FW7ZRVI
+- Tidal: https://tidal.com/browse/track/34450391
+- Qobuz: https://www.qobuz.com/us-en/album/lets-do-it-again-original-sound-track-the-staple-singers/0603497907649
+- SoundCloud: https://soundcloud.com/thestaplesingers/the-staple-singers-lets-do-it
+- Deezer: https://www.deezer.com/track/71625143
+
+**Purchase:**
+
+- Buy on Discogs (Album): https://www.discogs.com/master/180540-The-Staple-Singers-Lets-Do-It-Again-Original-Soundtrack
+- Buy on Discogs (Single): https://www.discogs.com/master/180546-The-Staple-Singers-Lets-Do-It-Again-After-Sex
+- Buy on Amazon (Vinyl): https://www.amazon.com/Lets-Do-Again-Limited-180-Gram/dp/B0FQPK24B6
+- Buy on Amazon (CD): https://www.amazon.com/dp/B08761GHVG
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/1YQIOrrOg1UDqZCGcZWQ0a" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/lets-do-it-again/726689791?i=726689800" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=OOHTaknPTek" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=2Geih2DI-yw" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B00FW7ZRVI" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/34450391" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/lets-do-it-again-original-sound-track-the-staple-singers/0603497907649" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/thestaplesingers/the-staple-singers-lets-do-it" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/71625143" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "label": "Album", "url": "https://www.discogs.com/master/180540-The-Staple-Singers-Lets-Do-It-Again-Original-Soundtrack" },
+      { "label": "Single", "url": "https://www.discogs.com/master/180546-The-Staple-Singers-Lets-Do-It-Again-After-Sex" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "Vinyl", "url": "https://www.amazon.com/Lets-Do-Again-Limited-180-Gram/dp/B0FQPK24B6" },
+      { "label": "CD", "url": "https://www.amazon.com/dp/B08761GHVG" }
+    ]
+  }
+]
+```
 
 ### Sources
 

@@ -12,9 +12,10 @@ genre:
 region:
   - US - Texas
 listening mission: How short does a guitar note need to be before it's percussion?
-status: complete
+status: verified
 writing theme: Canned Heat discovery of Albert and record deal arrangement.
 funk.day code: b65u
+cover: b65u.jpg
 ---
 On June 19, 1968, the members of Canned Heat saw Albert Collins at Houston’s Ponderosa Club. He was slicing through a Texas blues set with his signature ice-pick guitar tone. They were so impressed they helped broker a deal for Collins to record an album for Imperial, a sister label to their own Liberty Records. Canned Heat frontman Bob Hite wrote the liner notes for *Love Can Be Found Anywhere (Even in a Guitar)*, and the title itself comes from a Canned Heat lyric.
 
@@ -145,20 +146,97 @@ Primary recommendation: keep **US - Texas**.
 
 ### Streaming & Purchase Links
 
-actually seems to be on these streaming services as 
+**Streaming:**
+
 - Spotify: https://open.spotify.com/track/63pNJyyNVXaCEW34ce5FeK
-- YouTube Music: could not locate a confirmed canonical URL; almost certainly available via the *Complete Imperial Recordings* compilation. Author should search directly.
-- Apple Music: could not locate a direct track URL. Likely available on the *Complete Imperial Recordings* reissue.
-- Amazon Music: could not locate a direct stream URL; album page at https://www.amazon.com/Albert-Collins-Anywhere-Together-Whatcha/dp/B00ARN5H6C
-- Deezer (as part of *Complete Imperial Recordings*): https://www.deezer.com/us/album/11603616
-- Tidal: https://tidal.com/album/53168620
-- Qobuz: could not locate.
-- SoundCloud: could not locate.
-- Audiomack: could not locate.
-- YouTube Video: https://www.youtube.com/watch?v=V81fd7HIcnU
-- Buy Album on Discogs (master): https://www.discogs.com/master/392915-Albert-Collins-Love-Can-Be-Found-Anywhere-Even-In-A-Guitar
-- Buy Single on Discogs (master): https://www.discogs.com/master/1387358-Albert-Collins-Do-The-Sissy-Turnin-On
-- Buy on Amazon: https://www.amazon.com/Love-Found-Anywhere-even-Guitar/dp/B0012KF7C8
+- Apple Music: https://music.apple.com/us/album/do-the-sissy/1443514506?i=1443514781
+- YouTube Music: https://music.youtube.com/watch?v=V81fd7HIcnU
+- YouTube: https://www.youtube.com/watch?v=V81fd7HIcnU
+- Amazon Music: https://music.amazon.com/tracks/B017FHDWGY
+- Tidal: https://tidal.com/browse/track/53168621
+- Qobuz: https://www.qobuz.com/us-en/album/the-complete-imperial-recordings-albert-collins/0060254766254
+- SoundCloud: https://soundcloud.com/albert-collins-official/do-the-sissy
+- Deezer: https://www.deezer.com/track/111780568
+
+**Purchase:**
+
+- Buy on Discogs (Album): https://www.discogs.com/master/392915-Albert-Collins-Love-Can-Be-Found-Anywhere-Even-In-A-Guitar
+- Buy on Discogs (Single): https://www.discogs.com/master/1387358-Albert-Collins-Do-The-Sissy-Turnin-On
+- Buy on Amazon: https://www.amazon.com/Love-Can-Be-Trash-Talk/dp/B00004XSJ7
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/63pNJyyNVXaCEW34ce5FeK" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/do-the-sissy/1443514506?i=1443514781" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=V81fd7HIcnU" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=V81fd7HIcnU" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B017FHDWGY" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/53168621" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/the-complete-imperial-recordings-albert-collins/0060254766254" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/albert-collins-official/do-the-sissy" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/111780568" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "label": "Album", "url": "https://www.discogs.com/master/392915-Albert-Collins-Love-Can-Be-Found-Anywhere-Even-In-A-Guitar" },
+      { "label": "Single", "url": "https://www.discogs.com/master/1387358-Albert-Collins-Do-The-Sissy-Turnin-On" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "url": "https://www.amazon.com/Love-Can-Be-Trash-Talk/dp/B00004XSJ7" }
+    ]
+  }
+]
+```
 
 ### Sources
 

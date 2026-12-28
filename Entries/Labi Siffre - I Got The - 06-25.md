@@ -1,20 +1,28 @@
 ---
 fileClass: funk-entry
-day:
-artist: Labbi Siffre
+day: 06-25
+artist: Labi Siffre
 track: I Got The
 album: Remember My Song
 label: EMI
 year: "1975"
 track length: 6m 36s
 genre:
+  - Deep Funk
 region: UK
-listening mission:
-status: research-review
+listening mission: his is a London record, with British musicians Chas Hodges on guitar and Dave Peacock on bass. What, if anything, tells your ears it came from London rather than Detroit, New York or LA?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Some artists aren't especially associated with funk, but they still have that one deeply funky track. Today's song, "I Got The" by Labi Siffre, is one of those cases. Even the title leaves you hanging. I got the what, exactly? It's as if whoever named it was overcome by a bad case of funky stank face (April 20) and couldn't finish.
+
+Parts of "I Got The" may sound instantly familiar, but chances are you know them from samples and interpolations in hip-hop hits rather than this six-minute slow build. It was used in Eminem's 1999 breakthrough hit, "My Name Is." That single was Eminem's first Billboard Top 40 hit and helped him win his first Grammy.
+
+Siffre, who is gay, would only agree to let Dr. Dre and Eminem sample his song once the homophobic and misogynistic lines were removed. They sent him a cleaned-up version, but then kept the lyrics Siffre objected to in the explicit version anyway.
+
+Born Claudius Afolabi Siffre on June 25, 1945, in London, he was the son of a Nigerian lawyer and had Barbadian ancestry through his maternal grandfather. In the 1960s, he played jazz guitar in a Soho house band before signing his first record deal in 1970. Despite long stretches outside show business, Siffre has continued making music, releasing *Unfinished Business* in 2026.
 
 ---
 ## Research Notes
@@ -81,14 +89,14 @@ The `listening mission` field is empty.
 
 ### Date Suggestions
 
-| Date  | Event                                           | Already used?                          |
-| ----- | ----------------------------------------------- | -------------------------------------- |
-| 06-25 | Labi Siffre born (1945)                         | Free                                   |
-| 09-22 | Chas Hodges died (2018)                         | Free                                   |
-| 05-24 | Dave Peacock born (1945)                        | Free                                   |
-| 02-14 | Big Jim Sullivan born (1941)                    | Free                                   |
-| 04-06 | Better Call Saul "Bagman" aired (2020)          | Taken: Prince - The Work Pt. 1         |
-| 09-29 | Ian Wallace born (1946)                         | Taken: Odetta - Hit or Miss            |
+| Date  | Event                                  | Already used?                  |
+| ----- | -------------------------------------- | ------------------------------ |
+| 06-25 | Labi Siffre born (1945)                | Free                           |
+| 09-22 | Chas Hodges died (2018)                | Free                           |
+| 05-24 | Dave Peacock born (1945)               | Free                           |
+| 02-14 | Big Jim Sullivan born (1941)           | Free                           |
+| 04-06 | Better Call Saul "Bagman" aired (2020) | Taken: Prince - The Work Pt. 1 |
+| 09-29 | Ian Wallace born (1946)                | Taken: Odetta - Hit or Miss    |
 
 Sources: https://en.wikipedia.org/wiki/Labi_Siffre ; https://en.wikipedia.org/wiki/Chas_Hodges ; https://en.wikipedia.org/wiki/Dave_Peacock_(musician) ; https://en.wikipedia.org/wiki/Big_Jim_Sullivan ; https://en.wikipedia.org/wiki/Ian_Wallace_(drummer) ; https://en.wikipedia.org/wiki/Bagman_(Better_Call_Saul). No month or day is documented for the album's release. Discogs notes only that it was "Pressed in March 1975."
 

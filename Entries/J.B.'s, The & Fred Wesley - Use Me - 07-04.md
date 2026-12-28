@@ -12,10 +12,10 @@ genre:
 region:
   - US - New York
 listening mission: This is an instrumental cover of a song famous for its lyrics and soulful vocals. Listen to how the horn section "sings" the melody. How well do the horns stand in for Bill Withers' voice?
-status: complete
+status: verified
 writing theme:
-funk.day code:
-cover:
+funk.day code: t822
+cover: t822.jpg
 ---
 Fred Wesley and Bill Withers shared a birthday. Both were born on July 4th: Withers in 1938 and Wesley five years later, in 1943. So what better Fourth of July song than Fred Wesley & The J.B.'s covering Withers' "Use Me" (February 12)?
 
@@ -138,19 +138,97 @@ The `genre` field is empty.
 
 ### Streaming & Purchase Links
 
-- **Spotify:** https://open.spotify.com/track/6jfGopqie2ZA79psyiSzWc (album: https://open.spotify.com/album/5JTtoqXgRSBwpaYO6hvIlO)
-- **YouTube Music:** Album playlist: https://music.youtube.com/playlist?list=OLAK5uy_kX8uHku_omNCiFIxgDp0TM0zE1uLtD63E. I did not locate a direct track link.
-- **Amazon Music:** Digital album: https://www.amazon.com/Lost-Album-JBs-Fred-Wesley/dp/B006B39HA4 ; artist page: https://music.amazon.com/artists/B00H4N5BJG/the-jb's-and-fred-wesley
-- **Apple Music:** https://music.apple.com/us/album/use-me/1444035009?i=1444035881
-- **SoundCloud:** Could not locate (search inconclusive).
-- **Tidal:** Could not locate (search inconclusive). The UPC is 602527840871 if the author wants to look it up manually.
-- **Qobuz:** https://www.qobuz.com/us-en/album/the-lost-album-the-jbs-and-fred-wesley/0060252784087 (album page)
-- **Audiomack:** Could not locate (search inconclusive).
-- **Deezer:** https://www.deezer.com/track/15443059
-- **YouTube Video:** https://www.youtube.com/watch?v=A6pcVH86hJM (linked from the Discogs master)
-- **Buy Album on Discogs:** https://www.discogs.com/master/1263816-Fred-Wesley-The-JBs-Untitled. Note that Discogs puts the 2011 CD under this master, along with the 1972 People test pressing.
-- **Buy Single on Discogs:** https://www.discogs.com/release/1479296-The-JBs-Use-Me (French Polydor 7"; no master exists)
-- **Buy on Amazon:** https://www.amazon.com/Lost-Album-Feat-Watermelon-Man/dp/B005VR945Y (CD)
+**Streaming:**
+
+- Spotify: https://open.spotify.com/track/6jfGopqie2ZA79psyiSzWc
+- Apple Music: https://music.apple.com/us/album/use-me/1444035009?i=1444035881
+- YouTube Music: https://music.youtube.com/watch?v=A6pcVH86hJM
+- YouTube: https://www.youtube.com/watch?v=A6pcVH86hJM
+- Amazon Music: https://music.amazon.com/tracks/B006B39JMK
+- Tidal: https://tidal.com/browse/track/11238124
+- Qobuz: https://www.qobuz.com/us-en/album/the-lost-album-the-jbs-and-fred-wesley/0060252784087
+- SoundCloud: https://soundcloud.com/the-jbs/use-me
+- Deezer: https://www.deezer.com/track/15443059
+
+**Purchase:**
+
+- Buy on Discogs (Album): https://www.discogs.com/master/1263816-Fred-Wesley-The-JBs-Untitled
+- Buy on Discogs (Single): https://www.discogs.com/release/1479296-The-JBs-Use-Me
+- Buy on Amazon: https://www.amazon.com/Lost-Album-Feat-Watermelon-Man/dp/B005VR945Y
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/6jfGopqie2ZA79psyiSzWc" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/use-me/1444035009?i=1444035881" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=A6pcVH86hJM" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=A6pcVH86hJM" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B006B39JMK" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/11238124" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/the-lost-album-the-jbs-and-fred-wesley/0060252784087" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/the-jbs/use-me" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/15443059" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "label": "Album", "url": "https://www.discogs.com/master/1263816-Fred-Wesley-The-JBs-Untitled" },
+      { "label": "Single", "url": "https://www.discogs.com/release/1479296-The-JBs-Use-Me" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "url": "https://www.amazon.com/Lost-Album-Feat-Watermelon-Man/dp/B005VR945Y" }
+    ]
+  }
+]
+```
 
 ### Sources
 

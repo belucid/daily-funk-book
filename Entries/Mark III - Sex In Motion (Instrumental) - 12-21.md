@@ -23,7 +23,7 @@ Back in Vegas, Neroes met local record producer Charles “Cholly” Lober Abu W
 
 Williams combined his own lyrics with Neroes’ vocals and a trio of talented high school brothers: Clifford Johnson on bass, Richard Thompson on guitar, and Michael Thompson on drums. For reasons lost to history, Williams decided to make a concept album about a ladies’ man named Marvin Whoremonger. The premise made little sense, and was performed by musicians far too young.
 
-The album flopped and disappeared immediately. Collector Geoffrey Weiss stumbled across a copy in the 1980s, and for years rumors, newly located copies, and digital transfers circulated among collectors until Now Again Records painstakingly researched, restored and reissued it in 2016.
+The album flopped and disappeared immediately. Collector Geoffrey Weiss stumbled across a copy in the 1980s, and for years newly located copies and digital transfers circulated among collectors until Now Again Records painstakingly researched, restored and reissued it in 2016.
 
 ---
 ## Research Notes
