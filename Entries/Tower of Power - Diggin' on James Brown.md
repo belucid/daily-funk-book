@@ -12,9 +12,10 @@ genre:
 region:
   - US - California
 listening mission: This is a horn band paying tribute to the Godfather of Funk. Listen closely to the horn arrangement. What makes it sound like Tower of Power, not James Brown?
-status: complete
+status: verified
 writing theme:
 funk.day code: fa3r
+cover: fa3r.jpg
 ---
 By the time they recorded today’s "Diggin’ on James Brown" in 1995, Tower of Power had survived a revolving door of lead singers, outlived funk’s commercial decline, and carried the dark footnote that one of their former frontmen, Rick Stevens, was convicted in a 1976 triple murder case. *Souled Out* featured yet another lineup for the band, but even after all the trials, literal and figurative, writing a funky love letter to James Brown was a worthy pursuit.
 
@@ -129,23 +130,94 @@ Key dates identified through research:
 ### Streaming & Purchase Links
 
 **Streaming:**
-- Spotify: https://open.spotify.com/track/0fOWbxwbD125UMLwgiDiTR
-- Apple Music: https://music.apple.com/us/song/diggin-on-james-brown/193877289
-- YouTube Music: could not locate (no direct link found)
-- Amazon Music: https://www.amazon.com/Diggin-On-James-Brown/dp/B00138HOVQ
-- SoundCloud: https://soundcloud.com/towerofpowerofficial/diggin-on-james-brown-album
-- Tidal: https://tidal.com/browse/album/1830843 (album page; track is #8)
-- Qobuz: https://www.qobuz.com/us-en/album/souled-out-tower-of-power/0074646721827 (album page; track is #8)
-- Audiomack: https://audiomack.com/tower-of-power/song/souled-out-live-9007126 (live version of title track only; "Diggin' on James Brown" not confirmed individually)
-- Deezer: https://www.deezer.com/us/album/111678 (album page; track is #8)
-- YouTube Video: could not locate a direct link; search "Tower of Power Diggin on James Brown" on YouTube
 
-**Live medley version (Spotify):** https://open.spotify.com/track/6D9pwKYEWRbNYb4CWxOmAv — "Diggin' on James Brown (Medley)" from 50 Years of Funk & Soul: Live at the Fox Theater (2021)
+- **Spotify:** https://open.spotify.com/track/0fOWbxwbD125UMLwgiDiTR
+- **Apple Music:** https://music.apple.com/us/album/diggin-on-james-brown/190349670?i=190350288
+- **YouTube Music:** https://music.youtube.com/watch?v=qGuP84kBS6k
+- **YouTube:** https://www.youtube.com/watch?v=qGuP84kBS6k
+- **Amazon Music:** https://music.amazon.com/tracks/B00138HOVQ
+- **Tidal:** https://tidal.com/browse/track/2068327
+- **Qobuz:** https://www.qobuz.com/us-en/album/souled-out-tower-of-power/0074646721827
+- **SoundCloud:** https://soundcloud.com/towerofpowerofficial/diggin-on-james-brown-album
+- **Deezer:** https://www.deezer.com/track/1013733
 
 **Purchase:**
-- Buy Album on Discogs (Master): https://www.discogs.com/master/356810-Tower-Of-Power-Souled-Out
-- Buy Single on Discogs: not available as a standalone single release on Discogs
-- Buy on Amazon (CD): https://www.amazon.com/Souled-Out-Tower-Power/dp/B000002B6X
+
+- **Buy on Discogs:** https://www.discogs.com/master/356810-Tower-Of-Power-Souled-Out
+- **Buy on Amazon:** https://www.amazon.com/dp/B000002B6X
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/0fOWbxwbD125UMLwgiDiTR" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/diggin-on-james-brown/190349670?i=190350288" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=qGuP84kBS6k" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=qGuP84kBS6k" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B00138HOVQ" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/2068327" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/souled-out-tower-of-power/0074646721827" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/towerofpowerofficial/diggin-on-james-brown-album" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/1013733" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "url": "https://www.discogs.com/master/356810-Tower-Of-Power-Souled-Out" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "url": "https://www.amazon.com/dp/B000002B6X" }
+    ]
+  }
+]
+```
 
 ### Sources
 

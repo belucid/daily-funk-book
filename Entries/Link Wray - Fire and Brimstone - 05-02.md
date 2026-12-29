@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 05-02
 artist: Link Wray
 track: Fire and Brimstone
 album: Link Wray
@@ -11,11 +11,20 @@ genre:
   - Country Funk
 region:
   - US - Southeast
-listening mission:
-status: research-review
+listening mission: Focus on the "drum kit." The kick is a foot stomping on the studio floor, and the snare is a shaken can of nails. Can you hear those makeshift instruments in the groove?
+status: review
 writing theme:
 funk.day code: upcd
 ---
+Some records come from state-of-the-art studios, with bright young singers backed by conservatory-trained musicians. Today's song, "Fire and Brimstone," came from a chicken coop. Link Wray, a supposedly washed-up rock-and-roll pioneer in his early forties, recorded it with just one lung.
+
+Born on May 2, 1929, in Dunn, North Carolina, Wray grew up during the Great Depression. His family, of Shawnee descent, faced discrimination and intimidation from local authorities and the Ku Klux Klan. They later moved to Portsmouth, Virginia, where his music career began.
+
+Wray served in the Army during the Korean War and lost a lung after contracting tuberculosis. Told his singing days were over, he made his name through heavily distorted guitar, most famously on the 1958 instrumental "Rumble."
+
+By the early 1970s, Wray had slipped from public view. He kept recording in a three-track studio built from a chicken shack on the family's Maryland farm. His self-titled 1971 album drew on country, folk and his rough childhood, far from his earlier rock-and-roll sound.
+
+The album sold poorly, but "Fire and Brimstone" kept finding admirers. The Neville Brothers covered it on *Yellow Moon* in 1989. In 2012, Light in the Attic included it on *Country Funk 1969-1975*, and Mark Lanegan and Ralph Stanley each recorded a version for Nick Cave and Warren Ellis's *Lawless* soundtrack. That chicken-coop groove traveled a long way.
 
 ---
 ## Research Notes

@@ -15,6 +15,7 @@ listening mission: The song grew out of the electric piano part. Listen for the 
 status: complete
 writing theme:
 song.now code:
+funk.day code: ypja
 ---
 A lot of the funk we'll hear this year comes from the 1970s, but Brooklyn Funk Essentials released "Bust the Bus Stop" on January 28, 2026. The groove goes back to the summer of 1997, when bassist Lati Kronlund bought a beat-up secondhand Fender Rhodes Mark I electric piano. Noodling around on it, he found the riff that would become "Bust the Bus Stop" nearly 30 years later.
 

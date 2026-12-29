@@ -15,6 +15,7 @@ listening mission: Listen to the groove of the drums, bass and percussion up to 
 status: complete
 writing theme:
 song.now code:
+funk.day code: 2d2z
 ---
 "Regiment," from Brian Eno and David Byrne's 1981 album *My Life in the Bush of Ghosts*, gets its vocal from a sample of a traditional Lebanese folk song, "Abu Zeluf," sung by Dunya Younes. She didn't know she was on the album until 2017. "Regiment" and "The Carrier," another track on the album that uses her voice, were both pulled from streaming services and later returned after an out-of-court settlement.
 
