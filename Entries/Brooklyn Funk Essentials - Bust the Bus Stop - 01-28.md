@@ -124,7 +124,6 @@ No change made to the field; current value is valid and best-supported.
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate a direct link (likely covered by lnk.to).
 - **Qobuz:** Could not locate.
-- **Audiomack:** Could not locate.
 - **Deezer:** Could not locate a direct link (likely covered by lnk.to).
 - **Universal smart link (all DSPs):** https://lnk.to/busthebusstop — aggregates the major streaming/purchase services.
 - **YouTube Video (edit):** https://www.youtube.com/watch?v=BQ-_f4tmVe0 — found.

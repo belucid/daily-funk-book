@@ -160,7 +160,6 @@ The `region` field was empty; I wrote **`US - Southeast`**, which is a valid val
 | Tidal | https://tidal.com/album/100441875 | Album-level link found; track-level URL could not be located without an authenticated session. |
 | Qobuz | https://www.qobuz.com/us-en/album/motherlode-james-brown/zln394zfjoyqc | Album-level link found; track-level URL could not be located. |
 | SoundCloud | — | Could not locate. No official James Brown / UMG upload of this track surfaced; only unofficial DJ mixes. |
-| Audiomack | — | Could not locate. The James Brown artist page exists (https://audiomack.com/james-brown) but this track did not surface. |
 | Buy Album on Discogs | https://www.discogs.com/master/60667-James-Brown-Motherlode | Master release. |
 | Buy Single on Discogs | — | Not applicable. No single was ever issued. The nearest alternative purchase is the 2019 RSD LP carrying the unedited take: https://www.discogs.com/master/1698310-James-Brown-Live-At-Home-With-His-Bad-SelfThe-After-Show |
 | Buy on Amazon | https://www.amazon.com/Motherlode-2-LP-James-Brown/dp/B07LD4P45G | 2019 2LP expanded vinyl. CD remaster: https://www.amazon.com/Motherlode-Remastered-James-Brown/dp/B00009EJC7 |

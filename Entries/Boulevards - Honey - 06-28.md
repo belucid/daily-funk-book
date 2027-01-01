@@ -115,7 +115,6 @@ Recommendation: **keep US - Southeast.**
 - SoundCloud: could not locate
 - Tidal: could not locate a confirmed direct link
 - Qobuz: could not locate a confirmed direct link
-- Audiomack: could not locate
 - Deezer: could not locate a confirmed direct link
 - YouTube Video ("Honey"): https://www.youtube.com/watch?v=UzOVdvlFj2Y
 - Bandcamp (album, primary purchase/stream): https://boulevardscowboy.bandcamp.com/album/carolina-funk-barn-burner-on-tobacco-road

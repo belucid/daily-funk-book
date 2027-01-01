@@ -169,7 +169,6 @@ The complication is that the sources disagree (see Open Research Questions #1). 
 | SoundCloud | https://soundcloud.com/drumbreaklibrary/skull-snaps-its-a-new-day | User upload, not an official artist account — no official Skull Snaps SoundCloud presence located |
 | Tidal | https://tidal.com/browse/artist/4470413 | Artist page confirmed on Tidal; a stable direct track URL could not be located (page is JS-rendered) |
 | Qobuz | https://www.qobuz.com/us-en/album/skull-snaps-digitally-remastered-skull-snaps/0894231463426 | Album-level; expanded edition at https://www.qobuz.com/us-en/album/skull-snaps-expanded-edition-digitally-remastered-skull-snaps/0894232587121 |
-| Audiomack | — | Could not locate. Repeated searches returned no Audiomack page for this artist or track. Not confirmed absent. |
 | Deezer | https://www.deezer.com/en/track/625843382 | Confirms 03:04 runtime; artist page https://www.deezer.com/en/artist/61580 |
 | YouTube Video | https://www.youtube.com/watch?v=702z28oCd7Y | Alternates: https://www.youtube.com/watch?v=gxuqOpVXyTg and https://www.youtube.com/watch?v=lv77iFvZNIU |
 | Buy Album on Discogs | https://www.discogs.com/master/153860-Skull-Snaps-Skull-Snaps | Master release for the 1973 LP |

@@ -154,7 +154,6 @@ Current genre: Jazz-Funk
 | Qobuz | https://www.qobuz.com/us-en/album/rise-herb-alpert/o8av31orz2sec | ✅ Found (album) |
 | Deezer | https://www.deezer.com/en/track/1064775022 | ✅ Found |
 | SoundCloud | https://soundcloud.com/herbalpert/rise | ✅ Found (official) |
-| Audiomack | https://audiomack.com/herb-alpert/song/spanish-flea-rise | ✅ Found (medley version) |
 | YouTube Video | Could not locate official video URL | ⚠️ Search inconclusive; some Alpert videos were removed from YouTube per A&M Corner forums |
 | Buy Album on Discogs | https://www.discogs.com/master/92986-Herb-Alpert-Rise | ✅ Master release |
 | Buy Single on Discogs | https://www.discogs.com/master/138884-Herb-Alpert-Rise | ✅ Master release (single) |

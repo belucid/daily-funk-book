@@ -143,7 +143,6 @@ The original LP is not on streaming services. Every streaming link below is the 
 | SoundCloud         | https://soundcloud.com/freddierobinson/rivers-invitation                               |
 | Tidal              | Could not locate                                                                       |
 | Qobuz              | Could not locate                                                                       |
-| Audiomack          | Could not locate                                                                       |
 | Deezer             | https://www.deezer.com/track/1762370257                                                |
 | YouTube Video      | https://www.youtube.com/watch?v=hhKQpF3-DXE                                            |
 | Buy Album, Discogs | https://www.discogs.com/master/606994-Freddie-Robinson-Off-The-Cuff                    |

@@ -121,7 +121,6 @@ Major DSPs appear not to carry this obscure 1976 record; searches were inconclus
 - SoundCloud — Could not locate.
 - Tidal — Could not locate.
 - Qobuz — Could not locate.
-- Audiomack — Could not locate.
 - Deezer — Could not locate.
 - YouTube Video (full album) — https://www.youtube.com/watch?v=0FaTj1gJlPE (also https://www.youtube.com/watch?v=vTMj8vtJWAY ). Individual tracks exist on the artist channel but a dedicated "Please Yourself" single upload was not confirmed.
 - Buy Album on Discogs (master) — https://www.discogs.com/master/347310-Please-Manila-Thriller

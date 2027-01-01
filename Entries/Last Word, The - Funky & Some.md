@@ -155,7 +155,6 @@ The track is streamed only as the 2011 *Lost Album* version, credited to "The JB
 - **SoundCloud:** Could not locate
 - **Tidal:** Could not locate (search inconclusive)
 - **Qobuz:** Album https://www.qobuz.com/fi-en/album/the-lost-album-the-jbs-and-fred-wesley/0060252784087
-- **Audiomack:** Could not locate
 - **Deezer:** https://www.deezer.com/track/15443066
 - **YouTube Video:** https://www.youtube.com/watch?v=9lCKKj5Aox8 (original 45 audio, uploaded by "Soul On Top", 3:04)
 - **Buy Album on Discogs:** No original album exists. For the 2011 CD: https://www.discogs.com/release/3454429-The-JBs-Fred-Wesley-The-Lost-Album-Featuring-Watermelon-Man

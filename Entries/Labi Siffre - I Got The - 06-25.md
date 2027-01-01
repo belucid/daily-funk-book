@@ -152,7 +152,6 @@ The `genre` field is empty.
 | SoundCloud        | Found    | https://soundcloud.com/labi-siffre/i-got-the-2006-digital                                          |
 | Tidal             | Found    | https://tidal.com/track/2941900                                                                    |
 | Qobuz             | Found    | https://www.qobuz.com/us-en/album/remember-my-song-labi-siffre/5099996580752                       |
-| Audiomack         | Not found | (none)                                                                                             |
 | Deezer            | Found    | https://www.deezer.com/track/3642051                                                               |
 | YouTube Video     | Found    | https://www.youtube.com/watch?v=A4JWkW0oROg                                                        |
 | Discogs (Album)   | Found    | https://www.discogs.com/master/171737-Labi-Siffre-Remember-My-Song                                 |
@@ -167,7 +166,6 @@ Notes:
 - **Apple Music, Tidal and Deezer:** these are the album versions of the 2006 remaster.
 - **SoundCloud:** the official Labi Siffre account.
 - **Qobuz:** this links to the album page.
-- **Audiomack:** I could not find the track, and the search was inconclusive. That is "could not locate," not confirmed absence.
 - **YouTube Video:** "I Got The... (2006 Remaster)" on the official Labi Siffre - Topic channel, checked with YouTube oEmbed.
 - **Discogs (Single):** the 2006 Stateside 7" master (SS 2232).
 - **Amazon (Buy):** the album listing.

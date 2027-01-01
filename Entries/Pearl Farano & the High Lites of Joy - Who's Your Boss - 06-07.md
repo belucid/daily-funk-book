@@ -115,7 +115,6 @@ A few questions surfaced during research that the author may want to be aware of
 - **SoundCloud** — Could not locate
 - **Tidal** — Could not locate
 - **Qobuz** — Could not locate
-- **Audiomack** — Could not locate
 - **Deezer** — Could not locate
 - **YouTube Video** — Original 45 rip: https://www.youtube.com/watch?v=pWEEBP-zaVs and label-uploaded version: https://www.youtube.com/watch?v=E_qwZXb9QxI and Ingrooves upload (3rd-party Discogs-linked): https://www.youtube.com/watch?v=0R6d9hlb5OI
 - **Bandcamp (track)** — https://culturesofsoul.bandcamp.com/track/pearl-farano-and-the-high-lites-of-joy-who-s-your-boss

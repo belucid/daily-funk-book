@@ -116,7 +116,6 @@ Went with California because it reflects where the record was actually made. Fli
 - SoundCloud: https://soundcloud.com/the-crusaders-official/lilies-of-the-nile-album
 - Tidal: could not locate
 - Qobuz: could not locate
-- Audiomack: could not locate
 - Deezer: https://www.deezer.com/en/track/2491684
 - YouTube Video: could not locate an authoritative official link (multiple user uploads exist)
 - Buy Album on Discogs (Master): https://www.discogs.com/master/47516

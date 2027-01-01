@@ -104,7 +104,6 @@ No band-member birth/death dates are documented on Wikipedia, AllMusic (inaccess
 - SoundCloud — Could not locate.
 - Tidal — Could not locate.
 - Qobuz — Could not locate.
-- Audiomack — Could not locate.
 - Deezer — Could not locate.
 - YouTube Video — https://www.youtube.com/watch?v=58dIDDFFD1o (1973 GRC #1004 plug side); album full-track: https://www.youtube.com/watch?v=9u-qlQdiC1g
 - Buy Album on Discogs — https://www.discogs.com/master/169408-Ripple-Ripple

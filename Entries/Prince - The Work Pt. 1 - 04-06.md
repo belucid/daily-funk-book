@@ -133,7 +133,6 @@ Recommendation: keep Minneapolis Sound, or switch to Classic Funk if the author 
 - SoundCloud: Could not locate
 - Tidal: Could not locate a specific URL; album is typically available. Search: https://tidal.com/search?q=Prince%20The%20Work%20Pt%201
 - Qobuz: Could not locate a specific URL
-- Audiomack: Could not locate
 - Deezer: https://www.deezer.com/en/track/536639482 (confirmed)
 - YouTube Video: Could not locate an official music video. A live performance video appeared as part of NPG Music Club Edition #4. A 2002 live version appears on the Live at the Aladdin Las Vegas DVD.
 - Buy Album on Discogs (Master): https://www.discogs.com/master/109430-Prince-The-Rainbow-Children

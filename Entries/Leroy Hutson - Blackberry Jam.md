@@ -174,7 +174,6 @@ No case for extending the enumeration. `US - Illinois` is present verbatim in `P
 - **SoundCloud:** Could not locate. Repeated searches returned no SoundCloud result for this track; there may be unofficial DJ-mix uploads, but no artist- or label-controlled stream was found.
 - **Tidal:** Could not locate a direct track URL. The album is on Tidal — a sibling track from *HUTSON II*, "Don't It Make You Feel Good," resolves at https://tidal.com/track/393727655 — and the artist page is https://tidal.com/artist/18861. Tidal's catalogue pages are JavaScript-rendered and not indexable by automated fetch, so the exact track ID could not be confirmed.
 - **Qobuz:** Could not locate. Search surfaced https://www.qobuz.com/fr-fr/album/hutson-ii-leroy-hutson/kjq2xdvt2yyvc for the album, but that URL returns HTTP 404 on direct request (and the `us-en` variant likewise), so it appears stale. Qobuz almost certainly carries the Acid Jazz reissue; the link needs a manual check.
-- **Audiomack:** Could not locate. No Audiomack result surfaced in repeated searches.
 - **Deezer:** https://www.deezer.com/track/3050804301 (4:50; album https://www.deezer.com/album/658402781)
 - **YouTube Video:** https://www.youtube.com/watch?v=IHWdmrwhM8g (official audio). Popular fan uploads with vinyl rips: https://www.youtube.com/watch?v=bBwu6K1RirQ and https://www.youtube.com/watch?v=Qy00qTrn6y4
 - **Buy Album on Discogs:** https://www.discogs.com/master/191858-Leroy-Hutson-Hutson-II

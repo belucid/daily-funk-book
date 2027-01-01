@@ -116,7 +116,6 @@ Other dates already taken: 03-30 (Withers's death, 2020) by his own "Lonely Town
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate.
 - **Qobuz:** Could not locate.
-- **Audiomack:** Could not locate.
 - **Deezer:** https://www.deezer.com/track/13208601
 - **YouTube Video:** https://www.youtube.com/watch?v=uDIEHyqk0I4 (official audio, Bill Withers - Topic)
 - **YouTube Video, live:** https://www.youtube.com/watch?v=LXFllttXYmA (The Midnight Special, 1974, with Bobby Womack and Buddy Miles)

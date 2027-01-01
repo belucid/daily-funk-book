@@ -100,7 +100,6 @@ No `open:` / `Open:` / `OPEN:` items were present in the author's notes. The onl
 - SoundCloud: could not locate
 - Tidal: could not locate (likely available via the Quantic compilation; search inconclusive)
 - Qobuz: could not locate
-- Audiomack: could not locate
 - Deezer: could not locate (likely available via the Quantic compilation; search inconclusive)
 - YouTube Video: https://www.youtube.com/watch?v=C3uG6J8MBTM (official Pink Dolphin upload; also https://www.youtube.com/watch?v=zqwy3dq8jLE and the author's link https://www.youtube.com/watch?v=rKvzbMDa9Iw)
 - Buy Album on Discogs: n/a — no album exists (single-only release)

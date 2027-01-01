@@ -138,7 +138,6 @@ Current genre: Funk Rock
 - **SoundCloud**: [Pandemonium playlist - The Time](https://soundcloud.com/thetimeofficial/sets/pandemonium-4) (full album playlist)
 - **Tidal**: [Pandemonium - The Time](https://tidal.com/browse/album/390783) (album page; "Skillet" is track 10)
 - **Qobuz**: [Pandemonium - The Time](https://www.qobuz.com/us-en/album/pandemonium-the-time/0081227873868) (album page)
-- **Audiomack**: Not available on this platform (confirmed absence).
 - **Deezer**: [Skillet - The Time](https://www.deezer.com/en/track/14499787)
 - **YouTube Video**: Could not locate a dedicated video; search inconclusive.
 - **Buy Album on Discogs**: [Pandemonium - Master Release](https://www.discogs.com/master/16553-The-Time-Pandemonium)

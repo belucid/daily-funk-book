@@ -99,7 +99,6 @@ No change made to the `genre` field (author-only). See suggestions above.
 - SoundCloud: could not locate.
 - Tidal: could not locate a confirmed direct link.
 - Qobuz: could not locate.
-- Audiomack: could not locate.
 - Deezer: could not locate a confirmed direct link.
 - YouTube Video: https://www.youtube.com/watch?v=zLLvGalMRRQ (also https://www.youtube.com/watch?v=VZxNmh8hT9U)
 - Buy Album on Discogs (master): https://www.discogs.com/master/1664198-The-Soul-Tornados-Crazy-Legs

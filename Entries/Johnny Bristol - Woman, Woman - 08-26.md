@@ -147,7 +147,6 @@ The `region` field was empty and is now set to `US - California`.
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate.
 - **Qobuz:** Could not locate.
-- **Audiomack:** Could not locate.
 - **Deezer:** https://www.deezer.com/track/860792052 (album *Hang On In There Baby*, Deezer album 128610962)
 - **YouTube Video:** https://www.youtube.com/watch?v=agVY5nzCyAQ ("Johnny Bristol ~ Woman, Woman", uploaded by Folk Funk & Trippy Troubadours, linked from the Discogs master). This is a fan upload, not an official one.
 - **Buy Album on Discogs:** https://www.discogs.com/master/89134-Johnny-Bristol-Hang-On-In-There-Baby

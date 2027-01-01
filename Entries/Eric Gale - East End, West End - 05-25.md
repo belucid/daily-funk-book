@@ -133,7 +133,6 @@ Current: Set to US - New York. This is the right call.
 - **Tidal:** Could not locate a direct track link via web search. Artist catalog is generally available on Tidal; recommend confirming on platform.
 - **Qobuz:** Could not locate a direct track link via web search. Recommend confirming on platform.
 - **SoundCloud:** Could not locate an official upload; various unofficial uploads may exist.
-- **Audiomack:** Could not locate.
 - **Buy Album on Discogs (master release):** https://www.discogs.com/master/84865-Eric-Gale-Ginseng-Woman
 - **Buy Single on Discogs:** No standalone 45 RPM single release of "East End, West End" was identified. The track appears to have been an album cut only.
 - **Buy on Amazon:** https://www.amazon.com/Ginseng-Woman-Eric-Gale/dp/B00004ICAY

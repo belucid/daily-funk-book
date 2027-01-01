@@ -179,7 +179,6 @@ No new region value needs adding to the enumeration for this entry.
 - **SoundCloud** — could not locate.
 - **Tidal** — could not locate.
 - **Qobuz** — could not locate.
-- **Audiomack** — could not locate.
 - **Deezer** — not available. A Deezer catalogue API search returns no track; the "The Insiders" artist entry on Deezer (artist/1148138) is a different, later band.
 - **YouTube Video (A-side)** — https://www.youtube.com/watch?v=LUU5GdOKdsw (3:09, labelled "People Records PE 644 – 1974")
 - **YouTube Video (B-side, "Lonely Teardrops")** — https://www.youtube.com/watch?v=_P8OA2O0mug

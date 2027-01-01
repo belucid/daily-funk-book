@@ -126,7 +126,6 @@ The `listening mission` field is currently empty.
 - SoundCloud: https://soundcloud.com/theojays/for-the-love-of-money-1
 - Tidal: https://tidal.com/browse/track/547132
 - Qobuz: https://www.qobuz.com/us-en/interpreter/the-o-jays/148566 (artist page; track available in discography)
-- Audiomack: https://audiomack.com/the-ojays/song/for-the-love-of-money
 - Deezer: https://www.deezer.com/en/track/609005
 
 **Video:**

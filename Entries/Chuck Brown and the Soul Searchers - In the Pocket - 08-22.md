@@ -151,7 +151,6 @@ Current value: `US - DC`. `Matter/On Regions.md` says the tag should "represent 
 - **SoundCloud** — could not locate. No official upload found; search inconclusive rather than a confirmed absence.
 - **Tidal** — could not locate. The album is on all other majors so it is almost certainly present, but Tidal's catalogue is not searchable without authentication and no public URL surfaced.
 - **Qobuz** — https://www.qobuz.com/us-en/album/funk-express-chuck-brown-the-soul-searchers/gt7kdn5iuiiyb (2021 remaster with bonus tracks, Hi-Res; album-level)
-- **Audiomack** — could not locate the track. The artist maintains a page at https://audiomack.com/chuck-brown-4 with other Soul Searchers material ("Blow Your Whistle"), but I could not confirm "In the Pocket" on it.
 - **Deezer** — https://www.deezer.com/track/1348500072 ("In the Pocket (Remastered 2021)", 6:08, ISRC USF482100197); album: https://www.deezer.com/album/224076052
 - **YouTube Video** — https://www.youtube.com/watch?v=HKOqlYuEgyE (official Topic-channel upload, remastered 2021). Vinyl-rip alternatives: https://www.youtube.com/watch?v=qZV8AloI860 and https://www.youtube.com/watch?v=Mc3SA54p2nE
 - **Buy Album on Discogs** — https://www.discogs.com/master/711257-Chuck-Brown-The-Soul-Searchers-Funk-Express (master; ~53 copies listed from $5.99 at time of research)

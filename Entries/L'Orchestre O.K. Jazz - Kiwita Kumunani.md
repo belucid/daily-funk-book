@@ -126,7 +126,6 @@ I am leaving `region` empty rather than miscategorizing it. Flagging for the aut
 - **SoundCloud** — could not locate
 - **Tidal** — could not locate
 - **Qobuz** — could not locate
-- **Audiomack** — could not locate
 - **Deezer** — could not locate (search inconclusive)
 - **YouTube Video** — https://www.youtube.com/watch?v=fXk0HXXH-vc (Franco & L'O.K. Jazz 1969, "Trad. arr. Franco")  — also https://www.youtube.com/watch?v=1AeyslzrM0I (2021 reissue) and https://www.youtube.com/watch?v=3PLjAAyil9c
 - **Bandcamp (current best purchase)** — https://analogafrica.bandcamp.com/track/kiwita-kumunani (on the *Congo Funk!* compilation, Analog Africa No. 38)

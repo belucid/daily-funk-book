@@ -157,7 +157,6 @@ Joubert's own birth date couldn't be found.
 | SoundCloud              | Could not locate                                                                                       |
 | Tidal                   | Could not locate                                                                                       |
 | Qobuz                   | https://www.qobuz.com/nz-en/interpreter/the-joubert-singers/856161 (artist page)                       |
-| Audiomack               | Could not locate                                                                                       |
 | Deezer                  | https://www.deezer.com/track/129341712                                                                 |
 | YouTube Video           | https://www.youtube.com/watch?v=yfOR7dsoNzs                                                            |
 | Buy Album on Discogs    | https://www.discogs.com/release/3555314-The-Choirs-Of-First-Baptist-Church-Of-Crown-Heights-Inc-Somebody-Prayed-For-This |

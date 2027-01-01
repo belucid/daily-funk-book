@@ -138,7 +138,6 @@ Key dates identified:
 - Amazon Music: https://www.amazon.com/Funky-President-People-Its-Bad/dp/B00C2IGMP0
 - SoundCloud: Could not locate official version. An edit by Pecoe is available: https://soundcloud.com/pecoe/pecoe-funky-president
 - YouTube Music: Could not locate a direct link; search inconclusive.
-- Audiomack: Could not locate; search inconclusive.
 
 **YouTube Video:**
 - Search "James Brown Funky President" on YouTube for available uploads. No single canonical link confirmed.

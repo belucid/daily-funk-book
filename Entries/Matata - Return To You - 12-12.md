@@ -154,7 +154,6 @@ Per the book's `On Regions` framing in `On Genres & Regions.md` and the enumerat
 | Amazon Music | Could not locate a direct storefront link; the 1994 CD _Feelin' Funky_ is listed on Amazon retail (see below) and likely streams on Amazon Music Unlimited. | Search inconclusive. |
 | Tidal | Search results did not surface a Matata "Return To You" entry. Likely not available on Tidal. | Confirmed absence uncertain — search inconclusive. |
 | Qobuz | No entry surfaced in search. | Search inconclusive. |
-| Audiomack | No entry surfaced in search. | Search inconclusive. |
 | Buy Album on Discogs | [Matata – Independence (master release)](https://www.discogs.com/master/172593-Matata-Independence) | Multiple 1974 pressings plus the 2021 Tidal Waves RSD reissue. |
 | Buy Single on Discogs (Master Release) | [Matata – Return To You](https://www.discogs.com/master/615238-Matata-Return-To-You) | Canonical single master, verified via Discogs API 2026-05-19. |
 | Buy Single on Discogs (Pressings) | [Matata – Return To You / Something In Mind (1974 UK 45)](https://www.discogs.com/release/5063642-Matata-Return-To-You-Something-In-Mind) and [Matata – Return To You (1974 UK Promo 45)](https://www.discogs.com/release/9577542-Matata-Return-To-You) | Promo and stock pressings both exist. |

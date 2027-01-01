@@ -100,7 +100,6 @@ Recommendation: **Jazz-Funk** primary, with **Nu-Funk** as the strong "this is c
 - SoundCloud (official artist upload): https://soundcloud.com/takuya-kuroda-official/everybody-loves-the-sunshine
 - Tidal: could not locate a confirmed direct URL (search inconclusive).
 - Qobuz: could not locate (search inconclusive).
-- Audiomack: could not locate (search inconclusive).
 - Deezer: https://www.deezer.com/en/track/74692104
 - Buy Album on Discogs (master): https://www.discogs.com/master/714619-Takuya-Kuroda-Rising-Son
 - Buy Single on Discogs: no standalone single exists; the track was issued only on the Rising Son album — master: https://www.discogs.com/master/714619-Takuya-Kuroda-Rising-Son

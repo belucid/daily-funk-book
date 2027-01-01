@@ -121,7 +121,6 @@ Recommendation: US - California, on the recording-location and band-base argumen
 - **SoundCloud:** Could not locate an official upload.
 - **Tidal:** Available on Tidal under Herbie Hancock's catalog (artist page: https://listen.tidal.com/artist/209) — direct track URL not surfaced in search.
 - **Qobuz:** Could not locate a direct link in this search.
-- **Audiomack:** Could not locate.
 - **Deezer:** https://www.deezer.com/en/track/74494304
 - **YouTube Video:** https://www.youtube.com/watch?v=ziBvd7k8b2U (official audio with static art)
 - **Buy Album on Discogs (master):** https://www.discogs.com/master/47877-Herbie-Hancock-Secrets

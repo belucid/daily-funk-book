@@ -147,7 +147,6 @@ The `genre` field is empty.
 | SoundCloud      | Could not locate  |
 | Tidal           | Could not locate  |
 | Qobuz           | Found (album)     |
-| Audiomack       | Could not locate  |
 | Deezer          | Found             |
 | YouTube Video   | Found             |
 | Discogs Album   | Found             |
@@ -161,7 +160,6 @@ The `genre` field is empty.
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate. The search was inconclusive.
 - **Qobuz:** Album page: https://www.qobuz.com/us-en/album/life-love-and-harmony-nancy-wilson/y5cxq7fkgrxsb (found via search; I did not fetch it)
-- **Audiomack:** Could not locate.
 - **Deezer:** https://www.deezer.com/track/1550812072 (album 272206572, Capitol Catalog, UPC 602445100194, ISRC USCA20101379)
 - **YouTube Video:** https://www.youtube.com/watch?v=5IIzhqB9HVc ("Sunshine," Nancy Wilson - Topic official art track. Checked via oEmbed.)
 - **Buy Album on Discogs:** https://www.discogs.com/master/272682-Nancy-Wilson-Life-Love-And-Harmony

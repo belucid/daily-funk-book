@@ -113,7 +113,6 @@ No new region needs to be added to the enumeration; the closed list already cove
 - SoundCloud: Could not locate.
 - Tidal: Could not locate.
 - Qobuz: Could not locate.
-- Audiomack: Could not locate.
 - Deezer: Could not locate.
 - YouTube Video: https://www.youtube.com/watch?v=vMAOh6hPhRo (also https://www.youtube.com/watch?v=ejeIdrPLnkw and https://www.youtube.com/watch?v=pXQYMQd3Mfo)
 - Buy Album on Discogs: N/A — no album/master exists.

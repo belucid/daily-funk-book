@@ -152,7 +152,6 @@ Field set to **US - California**, which appears verbatim in `Planning/Field Valu
 - **SoundCloud** — https://soundcloud.com/towerofpowerofficial/dont-change-horses-in-the (band's official account)
 - **Tidal** — https://tidal.com/browse/track/4077494 (album: https://tidal.com/album/4077492)
 - **Qobuz** — https://www.qobuz.com/us-en/album/back-to-oakland-tower-of-power/0075992727969 (album page; no direct per-track URL)
-- **Audiomack** — Could not locate. Search was inconclusive; this is not a confirmed absence.
 - **Deezer** — https://www.deezer.com/track/4611735
 - **YouTube Video** — https://www.youtube.com/watch?v=4WAIFl_ezic (official) and album-version upload https://www.youtube.com/watch?v=3szJhsa9e0Y
 - **Buy Album on Discogs** — https://www.discogs.com/master/151537-Tower-Of-Power-Back-To-Oakland

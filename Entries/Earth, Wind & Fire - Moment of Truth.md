@@ -137,7 +137,6 @@ Suggestions:
 - **SoundCloud**: Could not locate.
 - **Tidal**: Could not locate.
 - **Qobuz**: Album page at https://www.qobuz.com/fr-fr/album/earth-wind-fire-earth-wind-fire/0075992686167 (French storefront; US storefront not confirmed).
-- **Audiomack**: Could not locate.
 - **Deezer**: https://www.deezer.com/track/6634851
 - **YouTube Video**: https://www.youtube.com/watch?v=weZ6deRu9ck (linked from Discogs master)
 - **Buy Album on Discogs**: https://www.discogs.com/master/99450-Earth-Wind-Fire-Earth-Wind-Fire

@@ -135,7 +135,6 @@ While the Headhunters were not obscure, this specific track's fame came primaril
 - SoundCloud: https://soundcloud.com/the-headhunters-official/god-make-me-funky
 - Tidal: Could not locate (search inconclusive)
 - Qobuz: Could not locate (search inconclusive)
-- Audiomack: Could not locate (search inconclusive)
 - Deezer: https://www.deezer.com/en/track/550800
 - YouTube Video: Could not locate specific link (search inconclusive; a Midnight Special performance exists per TalkBass discussion)
 

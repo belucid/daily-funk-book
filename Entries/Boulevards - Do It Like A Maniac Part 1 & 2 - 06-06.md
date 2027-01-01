@@ -103,7 +103,6 @@ Note: Jamil Rashad's exact birthday could not be found (see Open Research Questi
 - SoundCloud: Could not locate.
 - Tidal: Album reported available on Tidal; specific URL not located.
 - Qobuz: Could not locate a confirmed URL.
-- Audiomack: Could not locate.
 - Deezer: Could not locate a confirmed URL.
 - YouTube Video: Could not locate a confirmed official-audio URL (Discogs master lists videos for all tracks but individual links were not resolvable via the tools available).
 - Buy Album on Discogs: https://www.discogs.com/master/3724125-Boulevards-Carolina-Funk-Barn-Burner-On-Tobacco-Road

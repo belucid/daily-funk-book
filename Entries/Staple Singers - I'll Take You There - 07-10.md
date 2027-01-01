@@ -177,7 +177,6 @@ Current region: **US - Illinois** (set during this research)
 | SoundCloud | https://soundcloud.com/thestaplesingers/ill-take-you-there | ✅ Available |
 | Tidal | https://tidal.com/browse/artist/6164 | ✅ Available (artist page; track on multiple compilations) |
 | Qobuz | https://www.qobuz.com/us-en/album/be-altitude-respect-yourself-the-staple-singers/fltvjf5p4voib | ✅ Available (on *Be Altitude: Respect Yourself*) |
-| Audiomack | https://audiomack.com/lionsgaterecords/song/ill-take-you-there | ✅ Available |
 | Deezer | https://www.deezer.com/en/track/1089521 | ✅ Available |
 | YouTube Video | Search "Staple Singers I'll Take You There" on YouTube; Craft Recordings released a lyric video for the 50th anniversary | Could not locate direct URL |
 | Buy Album on Discogs | https://www.discogs.com/master/182121-The-Staple-Singers-Be-Altitude-Respect-Yourself | ✅ Master release |

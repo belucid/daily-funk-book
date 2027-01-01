@@ -104,7 +104,6 @@ Both are valid enumerated values in `Planning/Field Values.md`. Recommendation: 
 - SoundCloud: only third-party edits/remixes found (e.g. https://soundcloud.com/herr2003/nina-simone-funkier-than-a); official upload not confirmed.
 - Tidal: could not locate a direct link; catalog likely present, unconfirmed.
 - Qobuz: could not locate a direct link; unconfirmed.
-- Audiomack: https://audiomack.com/nina-simone-14/song/funkier-than-a-mosquitos-tweeter-0347076
 - Deezer: could not locate a direct link; unconfirmed.
 - YouTube Video: https://www.youtube.com/watch?v=5GsCHQkulr4 (also Remastered 2002: https://www.youtube.com/watch?v=58cOwqbAZEw)
 - Buy Album on Discogs (Master): https://www.discogs.com/master/122239-Nina-Simone-It-Is-Finished-

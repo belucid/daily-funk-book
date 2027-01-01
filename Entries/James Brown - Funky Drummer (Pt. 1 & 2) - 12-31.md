@@ -152,7 +152,6 @@ The current genre is **Classic Funk**. Here are suggestions:
 - Deezer: https://www.deezer.com/en/track/538609032
 - SoundCloud: https://soundcloud.com/james-brown-music/funky-drummer (official James Brown account)
 - Qobuz: Could not locate a direct track link. James Brown's discography is available on Qobuz at https://www.qobuz.com/us-en/interpreter/james-brown/25049
-- Audiomack: Could not locate a direct link for "Funky Drummer" specifically. James Brown tracks are available on the platform but search was inconclusive for this track.
 
 **YouTube Video:**
 - https://www.youtube.com/watch?v=jOCNmimkFTs (search result reference, verify before publishing)

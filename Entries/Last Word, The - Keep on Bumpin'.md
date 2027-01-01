@@ -163,7 +163,6 @@ Streaming copies come from the 1995/2018 digital edition of *Funky Good Time: Th
 | SoundCloud         | Could not locate                                                                                                 |
 | Tidal              | Could not locate (search inconclusive)                                                                           |
 | Qobuz              | Album: https://www.qobuz.com/us-en/album/funky-good-time-the-anthology-the-jbs/k6stp67f47khc                     |
-| Audiomack          | Could not locate                                                                                                 |
 | Deezer             | https://www.deezer.com/track/549359042                                                                           |
 | YouTube Video      | https://www.youtube.com/watch?v=Br-5V5_E8qM                                                                      |
 | Buy Album (Discogs)| N/A: no album; see Anthology https://www.discogs.com/master/36564-The-JBs-Funky-Good-Time-The-Anthology          |

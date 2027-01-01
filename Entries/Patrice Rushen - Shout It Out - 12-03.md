@@ -129,7 +129,6 @@ Alternative: **US - West** is more general; only preferable if the author wants 
 - **Deezer (album):** https://www.deezer.com/us/album/12920554
 - **Qobuz (album):** https://www.qobuz.com/us-en/album/shout-it-out-patrice-rushen/0088807239494
 - **SoundCloud:** Artist page confirmed at https://soundcloud.com/patricerushen but could not locate a direct track upload for "Shout It Out" (title track).
-- **Audiomack:** Could not locate a verified artist page with this track.
 - **Bandcamp (album):** https://patricerushen.bandcamp.com/album/shout-it-out
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/300778-Patrice-Rushen-Shout-It-Out
 - **Buy Single on Discogs:** Not issued as a single; title track exists only on the LP and its reissues. Not available.

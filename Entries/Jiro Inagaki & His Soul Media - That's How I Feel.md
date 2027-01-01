@@ -97,7 +97,6 @@ No `open:` items were present in the entry. One residual uncertainty: Discogs li
 - SoundCloud: Could not locate.
 - Tidal: Could not locate.
 - Qobuz: Could not locate.
-- Audiomack: Could not locate.
 - Deezer: Could not locate.
 - YouTube Video: https://www.youtube.com/watch?v=mXrAmH1RpDU (track video) ; alternate upload https://www.youtube.com/watch?v=qpXwAZDxktM ; full album https://www.youtube.com/watch?v=tJ6fyxjF-tU
 - Buy Album on Discogs (master): https://www.discogs.com/master/1739127-Jiro-Inagaki-His-Soul-Media-In-The-Groove

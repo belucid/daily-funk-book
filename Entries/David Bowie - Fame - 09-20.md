@@ -162,7 +162,6 @@ The current genre is **Funk Rock**.
 - Qobuz: https://www.qobuz.com/gb-en/interpreter/david-bowie/38326 (artist discography page; track available via Young Americans album)
 - YouTube Music: Could not locate a direct track link; available by searching "David Bowie Fame" on the platform.
 - Amazon Music: https://www.amazon.com/Fame-Remastered/dp/B01M1LCEEM
-- Audiomack: Could not locate. Search inconclusive.
 
 **Video:**
 - YouTube Video: Search "David Bowie Fame" on YouTube; the Soul Train performance (November 4, 1975) is widely available on Dailymotion: https://www.dailymotion.com/video/x2nnk3v

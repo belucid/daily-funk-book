@@ -114,7 +114,6 @@ The author left no `open:` items in this entry. One item surfaced during researc
 - **SoundCloud:** https://soundcloud.com/royleejohnsonandthevillagers/patch-it-up
 - **Tidal:** Could not locate (search inconclusive).
 - **Qobuz:** Could not locate (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** Could not locate (search inconclusive).
 - **YouTube Video:** https://www.youtube.com/watch?v=MolElR8J_6I (from Discogs master) — also https://www.youtube.com/watch?v=Rzd4YI3_IgY
 - **Buy Album on Discogs (master):** https://www.discogs.com/master/611653-Roy-Lee-Johnson-The-Villagers-Roy-Lee-Johnson-The-Villagers

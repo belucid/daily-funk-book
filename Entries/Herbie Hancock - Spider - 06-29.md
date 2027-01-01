@@ -138,7 +138,6 @@ No open questions were left in the entry by the author.
 - **SoundCloud:** Could not locate an official upload.
 - **Tidal:** Available on Tidal under Hancock's catalog (artist page: https://listen.tidal.com/artist/209) — direct track URL not surfaced.
 - **Qobuz:** Could not locate a direct link; album available on the platform.
-- **Audiomack:** Could not locate.
 - **Buy Album on Discogs (master):** https://www.discogs.com/master/47877-Herbie-Hancock-Secrets
 - **Buy Single on Discogs (master, 1977 7" single):** https://www.discogs.com/master/1121894-Herbie-Hancock-Spider
 - **Buy on Amazon:** Search "Herbie Hancock Secrets" on Amazon; multiple LP and CD editions are in print, including The Complete Columbia Album Collection box.

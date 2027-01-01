@@ -109,7 +109,6 @@ Current value: **US - Louisiana** (a valid enumerated value in `Planning/Field V
 - SoundCloud: could not locate (search inconclusive)
 - Tidal: could not locate (search inconclusive)
 - Qobuz: could not locate (search inconclusive)
-- Audiomack: could not locate (search inconclusive)
 - Buy Album on Discogs (master): https://www.discogs.com/master/109366-The-Meters-Rejuvenation
 - Buy Single on Discogs (master): https://www.discogs.com/master/294245-The-Meters-People-Say
 - Buy on Amazon: https://www.amazon.com/Rejuvenation-Meters/dp/B00004T3XI

@@ -107,7 +107,6 @@ No change to the enumeration is needed; `US - California` fits cleanly.
 - SoundCloud: Could not locate.
 - Tidal: Could not locate a verified track-level link.
 - Qobuz: Could not locate a verified track-level link.
-- Audiomack: Could not locate.
 - Deezer: Could not locate a verified track-level link.
 - YouTube Video: Discogs master lists ten linked YouTube videos for this release including individual tracks; see the master page for current links — https://www.discogs.com/master/299489-Thelma-Houston-Pressure-Cooker-Ive-Got-The-Music-In-Me
 - Buy Album on Discogs (master): https://www.discogs.com/master/299489-Thelma-Houston-Pressure-Cooker-Ive-Got-The-Music-In-Me

@@ -109,7 +109,6 @@ The region list looks fine; no new region needed.
 - **SoundCloud**: Could not locate an official upload.
 - **Tidal**: Could not locate; album is likely available but not surfaced via the search used.
 - **Qobuz**: Could not locate via web search.
-- **Audiomack**: Could not locate.
 - **Buy Album on Discogs (Master)**: https://www.discogs.com/master/259347-Sonny-Rollins-Nucleus
 - **Buy Original Pressing on Discogs**: https://www.discogs.com/release/5867487-Sonny-Rollins-Nucleus
 - **Buy on Amazon**: https://www.amazon.com/Nucleus/dp/B00008FHY3

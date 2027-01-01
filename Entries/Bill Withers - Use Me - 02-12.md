@@ -132,7 +132,6 @@ The entry currently has `Classic Funk` assigned.
 - **SoundCloud:** https://soundcloud.com/bill-withers-official/use-me-2
 - **Tidal:** https://tidal.com/browse/track/45105664
 - **Qobuz:** Available via https://www.qobuz.com/us-en/interpreter/bill-withers/42265
-- **Audiomack:** https://audiomack.com/bill-withers/song/use-me (Audiomack+ subscribers only)
 - **Deezer:** https://www.deezer.com/en/track/70016820
 - **YouTube Video:** Old Grey Whistle Test performance (1972) available on Apple Music video: https://music.apple.com/us/music-video/use-me-old-grey-whistle-test-1972/1652115856
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/92896-Bill-Withers-Still-Bill

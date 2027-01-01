@@ -113,7 +113,6 @@ Field set to `US - California`. Rationale:
 - **SoundCloud:** Could not locate. Searches surfaced other Bobby Darin tracks ("Blue Skies," "Blue Monday") but not "Light Blue."
 - **Tidal:** Could not locate via web search. Likely present (Tidal carries the Commitment catalog) but no direct link confirmed.
 - **Qobuz:** Could not locate a direct track link. Bobby Darin artist page exists: https://www.qobuz.com/us-en/interpreter/bobby-darin/43815
-- **Audiomack:** Could not locate.
 - **Deezer:** Could not locate a direct track link.
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/671982-Bob-Darin-Commitment (NOT fetched — Discogs token UNSET — URL from web search results)
 - **Buy Single on Discogs:** No single release of "Light Blue" was identified. It appears to have been an album-only track.

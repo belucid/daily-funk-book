@@ -107,7 +107,6 @@ No artist birth/death dates or other personal anniversaries could be located for
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate via search (likely available via the 2021 compilation; direct link not found).
 - **Qobuz:** Could not locate via search.
-- **Audiomack:** Could not locate.
 - **Deezer:** Could not locate via search.
 - **YouTube Video:** Could not locate a hosted version.
 - **Buy Album on Discogs (compilation):** https://www.discogs.com/master/2065696-Greg-Belson-Divine-Funk-Rare-American-Gospel-Funk-And-Soul (this is the master URI; uri value not verified via API because Discogs API token was not provided — see Sources)

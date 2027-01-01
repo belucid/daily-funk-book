@@ -109,7 +109,6 @@ No new region value needs to be added to the enumeration — the ambiguity is ab
 - **SoundCloud:** Could not locate (search inconclusive).
 - **Tidal:** Could not locate (search inconclusive).
 - **Qobuz:** Could not locate (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** Could not locate (search inconclusive).
 - **YouTube Video:** https://www.youtube.com/watch?v=JOZrvWAR12U ("Chica Boom", linked from the Discogs single master). Also a combined upload: https://www.youtube.com/watch?v=R7RHc8HcDMA ("Chica Boom + Lord Abide with Me").
 - **Buy Album on Discogs:** https://www.discogs.com/master/251234-Jimmie-Vella-Jimmie-Vella

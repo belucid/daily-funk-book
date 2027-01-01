@@ -152,7 +152,6 @@ My recommendation: keep Soul Jazz if the book needs organ-trio-lineage entries. 
 - SoundCloud: could not locate (search inconclusive)
 - Tidal: could not locate (search inconclusive)
 - Qobuz (album): https://www.qobuz.com/us-en/album/soul-sugar-jimmy-mcgriff/pcmvnpw544hkc
-- Audiomack: could not locate (search inconclusive)
 - Deezer: https://www.deezer.com/track/502749592
 - YouTube Video: https://www.youtube.com/watch?v=sCBcrBMZ6wE (uploaded by "JFS"; linked from the Discogs master)
 - Buy Album on Discogs: https://www.discogs.com/master/35332-Jimmy-McGriff-Soul-Sugar

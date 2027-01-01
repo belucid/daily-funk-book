@@ -115,7 +115,6 @@ Recommendation: **Classic Funk**.
 - SoundCloud: could not locate an official artist/label upload.
 - Tidal: could not locate (search inconclusive — likely available given Spotify/Apple parity).
 - Qobuz: could not locate (search inconclusive).
-- Audiomack: could not locate.
 - Deezer: could not locate (search inconclusive).
 - YouTube Video (LP version): https://www.youtube.com/watch?v=9V9VVJBSPp8
 - YouTube Video (Pts. 1 & 2, single): https://www.youtube.com/watch?v=IFKtH_2CEj4

@@ -143,7 +143,6 @@ No new region value needs to be added to `Planning/Field Values.md` for this ent
 - **Qobuz (album):** https://www.qobuz.com/us-en/album/clones-of-dr-funkenstein-parliament/vln4a1gr1gamb — track 5, listed at 5:18.
 - **Deezer (album):** https://www.deezer.com/en/album/72170592 — confirmed present (9 tracks); per-track ID not resolved.
 - **SoundCloud:** Could not locate an official upload. Not a confirmed absence — SoundCloud search was inconclusive, and only unofficial edits surfaced.
-- **Audiomack:** Could not locate. Inconclusive rather than confirmed absent.
 - **YouTube Video:** https://www.youtube.com/watch?v=Eh0lgmXsMpM (the upload linked from the Discogs master). Alternates: https://www.youtube.com/watch?v=moiEGe2ruL8 and https://www.youtube.com/watch?v=_LkNU2XCflM. The Motet's cover: https://www.youtube.com/watch?v=I5AaGaZSKxA
 - **Buy Album on Discogs (master):** https://www.discogs.com/master/15923-Parliament-The-Clones-Of-Dr-Funkenstein
 - **Buy Single on Discogs:** Not applicable — "Getten' To Know You" was never issued as a single. Nearest equivalent is the US first pressing LP: https://www.discogs.com/release/70285-Parliament-The-Clones-Of-Dr-Funkenstein

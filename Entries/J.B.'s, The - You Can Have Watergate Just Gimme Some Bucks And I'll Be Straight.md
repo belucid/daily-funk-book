@@ -100,7 +100,6 @@ Conflict check against existing dated entries: none of the suggested dates (06-1
 - SoundCloud: Could not locate (search inconclusive).
 - Tidal: Could not locate a confirmed direct track link (search inconclusive).
 - Qobuz: Could not locate a confirmed direct track link (search inconclusive).
-- Audiomack: Could not locate (search inconclusive).
 - Deezer: Could not locate a confirmed direct track link (search inconclusive).
 - YouTube Video (album/full version): https://www.youtube.com/watch?v=aL30K4SEsMA
 - YouTube Video (single/7" version): https://www.youtube.com/watch?v=wrBU8PNDYPw

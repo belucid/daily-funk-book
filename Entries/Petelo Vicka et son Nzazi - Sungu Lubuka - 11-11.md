@@ -145,7 +145,6 @@ The track is from Kinshasa (then in Zaïre, now in the Democratic Republic of th
 - SoundCloud: Could not locate.
 - Tidal (artist): https://tidal.com/artist/44872185
 - Qobuz: Could not locate.
-- Audiomack: Could not locate.
 - Deezer (artist): https://www.deezer.com/en/artist/249410562
 - YouTube Video (full track, Analog Africa): https://www.youtube.com/watch?v=i5G5h4VNA1E
 - YouTube Video (original 1982 rip): https://www.youtube.com/watch?v=6gq2C3a0sLk

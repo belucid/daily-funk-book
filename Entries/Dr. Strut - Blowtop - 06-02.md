@@ -127,7 +127,6 @@ No `open:` items were flagged by the author in the entry. One lingering factual 
 - SoundCloud: could not locate (search inconclusive).
 - Tidal: could not locate a direct track URL; artist likely present via the 2017 UMG reissue.
 - Qobuz (album, with exact track times): https://www.qobuz.com/us-en/album/dr-strut-dr-strut/0060255789751
-- Audiomack: could not locate (search inconclusive).
 - Deezer (album): https://www.deezer.com/us/album/46571282
 - YouTube Video: no direct "Blowtop" upload confirmed; related album uploads at https://www.youtube.com/watch?v=xWXfwaVR_AU ("Granite Palace") and https://www.youtube.com/watch?v=dXYWdw41dYk ("Who Cares")
 - Buy Album on Discogs (master): https://www.discogs.com/master/409216-Dr-Strut-Dr-Strut

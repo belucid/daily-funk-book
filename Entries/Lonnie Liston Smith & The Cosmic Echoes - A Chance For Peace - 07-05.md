@@ -112,7 +112,6 @@ The `region` enumeration in `Planning/Field Values.md` is closed. Relevant candi
 - **SoundCloud:** Original not officially posted; a rework exists — https://soundcloud.com/tasun/lonnie-linston-smith-a-chance (could not locate an official upload of the original)
 - **Tidal:** https://tidal.com/browse/artist/683 (artist present on Tidal; direct track link could not be isolated)
 - **Qobuz:** Could not locate a direct track link (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** https://www.deezer.com/en/track/1733957157
 - **YouTube Video:** https://www.youtube.com/watch?v=vus8JrnI4cM (from Discogs master video; also https://www.youtube.com/watch?v=TIW6yL3P3-w)
 - **Buy Album on Discogs:** https://www.discogs.com/master/90938 (*Visions Of A New World* master)

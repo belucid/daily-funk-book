@@ -152,7 +152,6 @@ The `genre` field is empty.
 | SoundCloud         | Could not locate                                                                      |
 | Tidal              | Could not locate                                                                      |
 | Qobuz              | Could not locate (artist page: https://www.qobuz.com/gb-en/interpreter/don-covay/47327) |
-| Audiomack          | Could not locate                                                                      |
 | Deezer             | https://www.deezer.com/track/11563908                                                 |
 | YouTube Video      | https://www.youtube.com/watch?v=0QxYcinxSf0                                           |
 | Buy Album, Discogs | https://www.discogs.com/master/504800-Don-Covay-Funky-Yo-Yo                           |

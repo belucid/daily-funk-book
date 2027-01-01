@@ -154,7 +154,6 @@ Note: the Discogs single master styles the 7" as "Soul, Disco," which hints at i
 | SoundCloud           |                                                                                  | Could not locate                        |
 | Tidal                |                                                                                  | Could not locate                        |
 | Qobuz                | https://www.qobuz.com/us-en/album/music-is-my-sanctuary-gary-bartz/0724358073355 | Found via search; page blocked to fetch |
-| Audiomack            |                                                                                  | Could not locate                        |
 | Deezer               | https://www.deezer.com/track/3467875                                             | Found                                   |
 | YouTube Video        | https://www.youtube.com/watch?v=0-Y4kA9u2EQ                                      | Found (Topic)                           |
 | Buy Album (Discogs)  | https://www.discogs.com/master/126250-Gary-Bartz-Music-Is-My-Sanctuary           | Found                                   |

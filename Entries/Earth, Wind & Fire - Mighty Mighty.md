@@ -153,7 +153,6 @@ Suggestions:
 | SoundCloud      | Found (official account; may be the live version) |
 | Tidal           | Found (album not confirmed)                       |
 | Qobuz           | Found (album page)                                |
-| Audiomack       | Found (official; compilation, 1993 date)          |
 | Deezer          | Found (Open Our Eyes album)                       |
 | YouTube Video   | Found (official audio, EarthWindandFireVEVO)      |
 | Discogs (album) | Found (master)                                    |
@@ -167,7 +166,6 @@ Suggestions:
 - **SoundCloud:** https://soundcloud.com/earthwindandfire/mighty-mighty-album-version. The URL slug says "album version" but the search title says "Live at the Omni Theater, Atlanta, GA - May 1975," so check by hand. The studio version could not be located separately.
 - **Tidal:** https://tidal.com/browse/track/15180903
 - **Qobuz:** https://www.qobuz.com/us-en/album/open-our-eyes-earth-wind-fire/0886443461390
-- **Audiomack:** https://audiomack.com/earthwindandfire/song/mighty-mighty-4987070
 - **Deezer:** https://www.deezer.com/track/8164889
 - **YouTube Video:** https://www.youtube.com/watch?v=NKljHXYTRy0
 - **Buy Album on Discogs:** https://www.discogs.com/master/99501-Earth-Wind-Fire-Open-Our-Eyes

@@ -150,7 +150,6 @@ A weaker but arguable case. The extended runtime (11:45), the prominence of inst
 **SoundCloud:** https://soundcloud.com/the-temptations/papa-was-a-rolling-stone-2
 **Tidal:** https://tidal.com/browse/album/77642707 (Track 3)
 **Qobuz:** https://www.qobuz.com/us-en/interpreter/the-temptations/25048 (album available; direct track link not confirmed)
-**Audiomack:** https://audiomack.com/the-temptations/song/papa-was-a-rollin-stone-single-version
 **Deezer:** https://www.deezer.com/en/album/80674362 (Track 3)
 
 **Buy Album on Discogs (Master Release):** https://www.discogs.com/master/36393-The-Temptations-All-Directions

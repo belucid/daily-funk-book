@@ -106,7 +106,6 @@ Recommendation: **US - West** (written to field), but **US - California** is an 
 - SoundCloud: Could not locate — search inconclusive.
 - Tidal: Could not locate a direct link — search inconclusive (likely present via the comp).
 - Qobuz: Could not locate a direct link — search inconclusive.
-- Audiomack: Could not locate — search inconclusive.
 - Deezer: Could not locate a direct link — search inconclusive.
 - YouTube Video: https://www.youtube.com/watch?v=_JG-bF3nyic (from Discogs master) and https://www.youtube.com/watch?v=RVperk9SvCU (found)
 - Buy Album on Discogs (master): https://www.discogs.com/master/1214344-Steven-Soles-The-Promise

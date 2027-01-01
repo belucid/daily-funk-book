@@ -111,7 +111,6 @@ The enumeration covers all reasonable options; no new region is needed.
 - SoundCloud: not available — searches surface only a fan band's live cover, not the original recording
 - Tidal: could not locate a direct URL via search; as a Universal-distributed catalog title it is likely present — author should confirm in-app
 - Qobuz: could not locate a direct URL via search; unconfirmed
-- Audiomack: could not locate; appears not to be on the platform
 - Deezer: https://www.deezer.com/track/3606522792 (*Mama Feelgood: The Best Of*, 3:58); live Apollo Vol. IV edit: https://www.deezer.com/track/113944736 (3:49)
 - YouTube Video: https://www.youtube.com/watch?v=3fXJ2rh_kXY (Funky People Pt. 2 version); Apollo Vol. IV edit: https://www.youtube.com/watch?v=sqRlFGeic3I
 - Buy Album on Discogs (Master): https://www.discogs.com/master/52693-Various-James-Browns-Funky-People-Part-2 (*James Brown's Funky People (Part 2)*)

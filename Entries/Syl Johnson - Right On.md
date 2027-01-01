@@ -127,7 +127,6 @@ The `genre` field is empty. Definitions are from `Matter/On Subgenres.md`. Note 
 - **SoundCloud**: Could not locate.
 - **Tidal**: Could not locate.
 - **Qobuz**: Album page only, https://www.qobuz.com/nl-nl/album/is-it-because-im-black-syl-johnson/0825764600811 (track page not confirmed)
-- **Audiomack**: Could not locate.
 - **Deezer**: https://www.deezer.com/track/72188803 (ISRC USCW61018208)
 - **YouTube Video**: https://www.youtube.com/watch?v=lGQFkBosVvs (full album version, 7:14). Two-part 45 version: https://www.youtube.com/watch?v=-RCXU8qHjvY
 - **Buy Album on Discogs**: https://www.discogs.com/master/221532-Syl-Johnson-Is-It-Because-Im-Black

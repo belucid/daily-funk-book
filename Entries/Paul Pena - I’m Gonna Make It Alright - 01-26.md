@@ -105,7 +105,6 @@ Recommendation: **Deep Funk**, with Classic Funk as the alternative.
 - **SoundCloud:** Could not locate (search inconclusive).
 - **Tidal:** Artist present — https://tidal.com/browse/artist/3959615 (direct track link not isolated, but album is on Tidal)
 - **Qobuz:** Could not locate a confirmed direct link (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** Could not locate a confirmed direct link (search inconclusive).
 - **YouTube Video:** https://www.youtube.com/watch?v=LhqIZnTC52M (Paul Pena - I'm Gonna Make It Alright)
 - **Buy Album on Discogs (master):** https://www.discogs.com/master/685160-Paul-Pena-Paul-Pena

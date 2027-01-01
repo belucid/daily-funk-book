@@ -108,7 +108,6 @@ Recommendation: keep France. No edit needed.
 - SoundCloud — partial: a user upload of "Trapeze" exists at https://soundcloud.com/v20610/noel-mcghie-space-spies-trapeze; dedicated "Dancer" upload not located officially
 - Tidal — could not locate a confirmed Tidal page for this album
 - Qobuz — could not locate
-- Audiomack — could not locate
 - Deezer — could not locate a confirmed artist/album page
 - Buy Album on Discogs (master) — https://www.discogs.com/master/436110-Noel-Mc-Ghie-Space-Spies-Noel-Mc-Ghie-Space-Spies
 - Buy Single on Discogs — not applicable; "Dancer" was never released as a 7" single

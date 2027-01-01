@@ -135,7 +135,6 @@ The `region` field was empty and is now `US - Michigan`. This is a close call.
 - **SoundCloud**: https://soundcloud.com/mayerhawthorne/henny-gingerale (30-second preview without a subscription). A full-length stream is at https://soundcloud.com/mayerhawthorne/henny-gingerale-4, from a 2026 compilation.
 - **Tidal**: Could not locate. The site blocked access.
 - **Qobuz**: Could not locate a direct track link. The artist page lists it: https://www.qobuz.com/us-en/interpreter/mayer-hawthorne/145738
-- **Audiomack**: Could not locate. The search page gave no usable results.
 - **Deezer**: https://www.deezer.com/track/34387211
 - **YouTube Video**: https://www.youtube.com/watch?v=v2QRnutVa84 (official video, shorter edit)
 - **Buy Album on Discogs (Master)**: https://www.discogs.com/master/375716-Mayer-Hawthorne-How-Do-You-Do (most physical editions lack this track; the Japanese CD has it: https://www.discogs.com/release/9496004-Mayer-Hawthorne-How-Do-You-Do)

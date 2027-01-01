@@ -127,7 +127,6 @@ The original Steve Soul 45 is not on streaming under the Steve Soul name. Digita
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate.
 - **Qobuz:** Could not locate.
-- **Audiomack:** Could not locate.
 - **Deezer:** https://www.deezer.com/track/17826777 (*It's A Mother*, credited to James Brown)
 - **YouTube Video:** https://www.youtube.com/watch?v=hzN1cv9F3U4 ("Steve Soul - Popcorn With A Feeling - Federal 12551", needle-drop of the original 45). The B-side is at https://www.youtube.com/watch?v=UyKAfK91b3c
 - **Buy Album on Discogs:** Not applicable to the Steve Soul single. For the compilation: https://www.discogs.com/release/1981909-James-Brown-The-Singles-Volume-6-1969-1970

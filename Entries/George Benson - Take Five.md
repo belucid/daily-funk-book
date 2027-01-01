@@ -119,7 +119,6 @@ The current genre is **Jazz-Funk**, which is strong. Here are considerations:
 - Qobuz: [Bad Benson - George Benson](https://www.qobuz.com/us-en/album/bad-benson-george-benson/0696998614222)
 - YouTube Music: Could not locate a direct link; search "George Benson Take Five" on YouTube Music.
 - SoundCloud: Could not locate an official upload. A user compilation of live performances exists but is not the studio track.
-- Audiomack: Could not locate.
 
 **Video:**
 - YouTube Video: Could not locate a direct link to the studio track. A well-known live performance from the 1986 Montreux Jazz Festival is widely shared but no stable URL confirmed.

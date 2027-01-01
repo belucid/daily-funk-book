@@ -119,7 +119,6 @@ The genre definitions come from `Matter/On Subgenres.md`. There is no `On Genres
 - **SoundCloud**: could not locate.
 - **Tidal**: could not locate.
 - **Qobuz**: could not locate.
-- **Audiomack**: could not locate.
 - **Deezer**: Pt. 1 single version (*Gold*): https://www.deezer.com/track/613092272 ; full take (*Foundations of Funk*): https://www.deezer.com/track/548871152
 - **YouTube Video**: https://www.youtube.com/watch?v=y_holg85-Sk (linked from the Discogs master, 9:43, which looks like the full-length take)
 - **Buy Album on Discogs**: N/A as a studio album. Closest options are *Foundations of Funk* https://www.discogs.com/master/338847-James-Brown-Foundations-Of-Funk-A-Brand-New-Bag-1964-1969 or *Sex Machine* (live) https://www.discogs.com/master/81665

@@ -117,7 +117,6 @@ Recommendation: hold US - Southeast unless the book prefers DC-area placement fo
 - SoundCloud: could not locate an official upload of the studio recording
 - Tidal: https://tidal.com/browse/track/334803
 - Qobuz: could not locate (search inconclusive)
-- Audiomack: could not locate (search inconclusive)
 - Deezer: https://www.deezer.com/en/track/1150982
 - YouTube Video: https://www.youtube.com/watch?v=LXrV9mBM7Pk ("LINK WRAY fire and brimstone 1971")
 - Buy Album on Discogs (master): https://www.discogs.com/master/330767-Link-Wray-Link-Wray

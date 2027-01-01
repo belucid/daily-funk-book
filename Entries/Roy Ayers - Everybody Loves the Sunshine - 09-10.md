@@ -111,7 +111,6 @@ Recommendation: **Jazz-Funk.**
 - YouTube Music: could not locate a confirmed canonical track URL (track is present via YouTube; YouTube Music link not separately verified).
 - SoundCloud: could not locate an official/authorized upload (search inconclusive).
 - Qobuz: could not locate (search inconclusive).
-- Audiomack: could not locate (search inconclusive).
 - Buy Album on Discogs (master): https://www.discogs.com/master/118092-Roy-Ayers-Ubiquity-Everybody-Loves-The-Sunshine
 - Buy Single on Discogs: no original 1976 US 7" single exists; nearest 7" master (later split reissue): https://www.discogs.com/master/2334991 — and a 2023 7" master: https://www.discogs.com/master/3915940
 - Buy on Amazon: https://www.amazon.com/Everybody-Loves-Sunshine-Roy-Ayers/dp/B000001FNN

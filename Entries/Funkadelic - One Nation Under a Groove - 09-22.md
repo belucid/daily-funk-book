@@ -137,7 +137,6 @@ Recommendation: stay with US - Michigan. The Detroit recording site is the most 
 - **Buy 7" single on Discogs (1978 US):** https://www.discogs.com/release/1647694-Funkadelic-One-Nation-Under-A-Groove-Part-I
 - **YouTube Music:** Could not locate a canonical YT Music URL for the original 1978 mix; the track is searchable on YouTube Music via the album link, but no clean shareable URL surfaced. Background knowledge, but no source found.
 - **Deezer:** Could not locate a direct link in search results. The album appears to be on Deezer (it's on every other major DSP), but a confirmed URL did not surface.
-- **Audiomack:** Could not locate.
 
 ### Sources
 

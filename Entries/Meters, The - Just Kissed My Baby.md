@@ -112,7 +112,6 @@ No edit made; the field is already correct.
 - SoundCloud: could not locate an official upload (search inconclusive).
 - Tidal: https://tidal.com/browse/track/215351
 - Qobuz: present as "Just Kissed My Baby (Album Version)" on Qobuz (https://www.qobuz.com — direct track URL not isolated; appears via the *Rejuvenation* album).
-- Audiomack: could not locate (search inconclusive).
 - Deezer: https://www.deezer.com/en/track/735688
 - YouTube Video: https://www.youtube.com/watch?v=ZoBIp817miY (album upload also at https://www.youtube.com/watch?v=bOqYjJTdRg4)
 - Buy Album on Discogs (master): https://www.discogs.com/master/109366-The-Meters-Rejuvenation

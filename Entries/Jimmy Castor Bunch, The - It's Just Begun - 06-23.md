@@ -113,7 +113,6 @@ Current field set to **US - New York**. Case: Jimmy Castor was born and raised i
 - SoundCloud: could not locate a definitive official upload
 - Tidal: https://tidal.com/browse/album/34533669 (album; found)
 - Qobuz: could not locate
-- Audiomack: could not locate
 - Deezer: https://www.deezer.com/us/track/9992735 (found)
 - YouTube Video: https://www.youtube.com/watch?v=KY_BBaIuTC8 (official audio, "1972 RCA Records")
 - Buy Album on Discogs: https://www.discogs.com/master/260693-The-Jimmy-Castor-Bunch-Its-Just-Begun

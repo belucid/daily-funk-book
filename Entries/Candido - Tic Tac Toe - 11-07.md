@@ -123,7 +123,6 @@ Alternative: **Cuba**. Case: Candido was born in Havana, formed as a musician th
 - **SoundCloud:** not available on this platform (confirmed absence for Candido's version)
 - **Tidal:** could not locate
 - **Qobuz:** could not locate
-- **Audiomack:** could not locate
 - **Buy Album on Discogs (Master Release):** https://www.discogs.com/master/166331-Candido-Beautiful
 - **Buy Album on Discogs (1971 US pressing):** https://www.discogs.com/release/577147-Candido-Beautiful
 - **Buy Single on Discogs:** Not applicable — "Tic Tac Toe" was an album cut on *Beautiful*, not issued as a stand-alone single (verified via Discogs API 2026-05-19).

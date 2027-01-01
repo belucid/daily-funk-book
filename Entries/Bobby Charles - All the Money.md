@@ -122,7 +122,6 @@ Recommendation: keep **US - Louisiana**. The artist's identity is the strongest 
 - SoundCloud: https://soundcloud.com/bobbycharles/hes-got-all-the-whiskey (under original title "He's Got All the Whiskey")
 - Tidal: Not located.
 - Qobuz: Not located.
-- Audiomack: Not located.
 - Deezer: Artist page https://www.deezer.com/us/artist/81446 — specific track URL not located.
 - YouTube Video: https://www.youtube.com/watch?v=h9Mih_x0YwQ (Warner Music Group upload of "He's Got All the Whiskey") and Long Version https://www.youtube.com/watch?v=sKo4QsYA7Hc
 - Buy Album on Discogs (Master): https://www.discogs.com/master/392827-Bobby-Charles-Bobby-Charles

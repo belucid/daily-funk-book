@@ -126,7 +126,6 @@ Alternative: **US - West** is more general; only preferable if the author wants 
 - **Tidal:** https://tidal.com/browse/album/59295372 (Shout It Out; "The Hump" is track 1)
 - **Qobuz:** https://www.qobuz.com/us-en/album/shout-it-out-patrice-rushen/0088807239494
 - **Deezer:** https://www.deezer.com/us/track/978421412
-- **Audiomack:** Could not locate a verified artist page with this track.
 - **Bandcamp (track):** https://patricerushen.bandcamp.com/track/the-hump
 - **Bandcamp (album):** https://patricerushen.bandcamp.com/album/shout-it-out
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/300778-Patrice-Rushen-Shout-It-Out

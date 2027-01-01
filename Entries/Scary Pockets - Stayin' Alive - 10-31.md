@@ -136,7 +136,6 @@ My strong recommendation: **Nu-Funk**. It is the definitional bullseye and also 
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate.
 - **Qobuz:** Could not locate.
-- **Audiomack:** Could not locate.
 - **Buy Album on Discogs:** Not applicable. No album release for this track.
 - **Buy Single on Discogs:** Could not locate a Discogs entry for the Scary Pockets cover; appears to be digital-only. Scary Pockets artist page: https://www.discogs.com/artist/5805983-Scary-Pockets
 - **Buy on Amazon:** https://www.amazon.com/Stayin-Alive-Pockets-featuring-McAlpine/dp/B0BJ88HGGH

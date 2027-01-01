@@ -101,7 +101,6 @@ Note: the existing entry `The O'Jays - Survival - 01-15.md` occupies 01-15; none
 - SoundCloud: https://soundcloud.com/lafayetteafrorockband/lafayette-afro-rock-band-7
 - Tidal: Could not locate a confirmed Tidal track URL (search inconclusive).
 - Qobuz: Could not locate (search inconclusive).
-- Audiomack: Could not locate (search inconclusive).
 - Deezer: https://www.deezer.com/en/track/12316806
 - YouTube Video: https://www.youtube.com/watch?v=A3ckIovZRwk (full album: https://www.youtube.com/watch?v=YjomnsiQiEI )
 - Bandcamp (bonus): https://lafayetteafro-rockband.bandcamp.com/track/hihache

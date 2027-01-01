@@ -161,7 +161,6 @@ No case for extending the region enumeration arises here; `US - Michigan` is a v
 - **Tidal:** Could not locate a direct track link. Tidal's web search is JavaScript-only and returned no fetchable result. The album is in wide UMG distribution and is almost certainly present — this is inconclusive, not a confirmed absence.
 - **Qobuz:** Could not locate a direct track link. Parliament has a Qobuz artist page (https://www.qobuz.com/us-en/interpreter/parliament/download-streaming-albums) but the track-level URL could not be resolved. Inconclusive, not a confirmed absence.
 - **SoundCloud:** Could not locate an official upload. SoundCloud search returned no matching permalink.
-- **Audiomack:** Could not locate. No searchable result found for this track.
 
 ### Sources
 

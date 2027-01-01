@@ -115,7 +115,6 @@ Recommended primary: **October 14** (recording date) if the author wants a true 
 - SoundCloud: could not locate an official rights-holder upload of the studio recording; multiple user re-uploads exist but no canonical link.
 - Tidal: could not locate a direct track URL in search; the album is presumed available given Universal/UMG distribution but not verified.
 - Qobuz (album page, includes the track): https://www.qobuz.com/gb-en/album/aint-it-funky-james-brown-the-james-brown-band/0060252799437
-- Audiomack (Pt. 2): https://audiomack.com/james-brown/song/aint-it-funky-now-pt-2
 - Deezer (album page): https://www.deezer.com/us/album/1673216
 - YouTube Video (Parts 1 and 2, audio): https://www.youtube.com/watch?v=hpNxRo6oboI
 - YouTube Video (alt full-track): https://www.youtube.com/watch?v=cRGj8Nq87b4

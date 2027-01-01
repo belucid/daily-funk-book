@@ -121,7 +121,6 @@ Recommendation: keep US - Southeast. The Commodores are an Alabama band whose or
 - **SoundCloud:** Could not locate an official upload. Slevin remix: https://soundcloud.com/realslevin/the-commodores-i-feel-sanctified-slevin-remix
 - **Tidal:** Could not locate a direct URL via web search; the Machine Gun album is in Tidal's catalog (search confirms presence) but I could not retrieve a deeplink.
 - **Qobuz:** Could not locate.
-- **Audiomack:** Could not locate.
 - **Deezer:** Could not locate a direct URL via web search; the album is in Deezer's catalog.
 - **YouTube Video (official audio):** https://www.youtube.com/watch?v=2z3_6Ep7u-s
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/84581-Commodores-Machine-Gun

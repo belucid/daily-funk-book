@@ -122,7 +122,6 @@ Minor discrepancy noted: the Discogs master for the *Cissy Strut / Sophisticated
 - **SoundCloud:** Could not locate a canonical/rights-holder upload of the original 1969 recording.
 - **Tidal:** https://listen.tidal.com/track/215359
 - **Qobuz:** Could not locate (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** https://www.deezer.com/en/album/14887023
 - **YouTube Video:** https://www.youtube.com/watch?v=Nd3yDoOyvbY (Rhino-controlled upload of the 1969 Josie master)
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/109369-The-Meters

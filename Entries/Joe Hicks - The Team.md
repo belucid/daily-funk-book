@@ -170,7 +170,6 @@ All streaming availability runs through the 1993 Stax compilation *Something Spe
 - **Tidal:** could not locate. Tidal exposes no open search endpoint and web searches returned nothing specific to this track.
 - **Qobuz:** could not locate. Same limitation; no Qobuz listing surfaced for either *Something Special* or *Mighty Joe Hicks*.
 - **SoundCloud:** could not locate an official upload. The account https://soundcloud.com/joehicksmusic belongs to the present-day English singer-songwriter Joe Hicks, not this artist — do not link it.
-- **Audiomack:** could not locate.
 - **Buy Album on Discogs (master):** https://www.discogs.com/master/554788-Joe-Hicks-Mighty-Joe-Hicks
 - **Buy Single on Discogs:** not applicable — "The Team" was never issued as a 7". The nearest equivalents are the only Enterprise single, https://www.discogs.com/release/18553732-Joe-Hicks-Ruby-Dean-Train-Of-Thought, and the CD compilation that actually carries the track, https://www.discogs.com/release/12824759-Joe-Hicks-Jimmy-Hughes-Something-Special
 - **Buy on Amazon:** https://www.amazon.com/Something-Special-Hicks-Jimmy-Hughes/dp/B01G4EAIHA

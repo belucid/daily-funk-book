@@ -109,7 +109,6 @@ The `region` enumeration has no Kentucky entry. Options considered:
 - SoundCloud: Could not locate.
 - Tidal: Could not locate.
 - Qobuz: Could not locate.
-- Audiomack: Could not locate.
 - Deezer: Could not locate.
 - YouTube Video: https://www.youtube.com/watch?v=FDQlxBUdS-Q (official-audio upload, "The Nite-Liters - Afro-Strut (RCA, 1972)"; alt: https://www.youtube.com/watch?v=II74jiKEi7c)
 - Buy Album on Discogs: https://www.discogs.com/master/182738-The-Nite-Liters-Instrumental-Directions

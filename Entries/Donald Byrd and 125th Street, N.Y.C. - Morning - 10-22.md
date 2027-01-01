@@ -140,7 +140,6 @@ The album was released on Elektra in 1979, features vocal tracks alongside instr
 - YouTube Music: Could not locate a specific album or track page
 - SoundCloud: Could not locate
 - Tidal: Could not locate the self-titled album; the later album *Words, Sounds, Colors & Shapes* is available at https://tidal.com/browse/album/10919192
-- Audiomack: Could not locate
 
 **YouTube Video:**
 - Could not locate a specific official video. User-uploaded versions may exist but no confirmed link found.

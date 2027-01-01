@@ -139,7 +139,6 @@ The current genre is: **Deep Funk**
 - **Amazon Music**: https://www.amazon.com/Got-Message-Hollywood-1968-1970-LP/dp/B092426HMG
 - **SoundCloud**: Could not locate. Search inconclusive.
 - **Qobuz**: Could not locate. Search inconclusive.
-- **Audiomack**: Could not locate. Search inconclusive.
 - **YouTube Video**: Could not locate a direct video link. Search inconclusive.
 - **Buy Album on Discogs** (I Got A Message): https://www.discogs.com/release/19289839-Dyke-The-Blazers-I-Got-A-Message-Hollywood-1968-1970
 - **Buy Album on Discogs** (We Got More Soul, master): https://www.discogs.com/master/273621-Dyke-The-Blazers-We-Got-More-Soul-The-Ultimate-Broadway-Funk

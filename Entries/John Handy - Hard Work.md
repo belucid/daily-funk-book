@@ -130,7 +130,6 @@ Current field value (set by this research): `US - California`.
 - **SoundCloud:** https://soundcloud.com/john-handy-official/hard-work-2
 - **Tidal:** Artist page exists (https://tidal.com/browse/artist/55347) but a direct album/track link could not be located (Tidal pages are not crawlable) — search inconclusive
 - **Qobuz:** Could not locate — only Columbia-era Handy compilations surfaced; the ABC/Impulse *Hard Work* album did not appear in searches (inconclusive, leaning unavailable)
-- **Audiomack:** Could not locate — no relevant results (inconclusive)
 - **Deezer:** https://www.deezer.com/us/track/2517688 (album version, 6:55)
 - **YouTube Video:** https://www.youtube.com/watch?v=bg8g9u6ks4I (album version, via Discogs master); 12" full-length version: https://www.youtube.com/watch?v=l5ZzsLp-Spc
 - **Buy Album on Discogs:** https://www.discogs.com/master/165983-John-Handy-Hard-Work

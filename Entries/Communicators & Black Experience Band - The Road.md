@@ -116,7 +116,6 @@ No conflicts found: a scan of dated entry filenames (`Artist - Track - MM-DD.md`
 - **SoundCloud:** Could not locate (search inconclusive).
 - **Tidal:** Could not locate (search inconclusive).
 - **Qobuz:** Could not locate (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** Could not locate (search inconclusive).
 - **YouTube Video:** Found — https://www.youtube.com/watch?v=k6FQuy1fvGY
 - **Bandcamp (reissue, purchasable):** https://jazzmanfunkcompilations.bandcamp.com/track/the-road

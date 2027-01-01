@@ -145,7 +145,6 @@ The strongest case is probably between Free Funk and Jazz-Funk. Free Funk emphas
 - SoundCloud: https://soundcloud.com/garybartzntutroop/sets/harlem-bush-music-uhuru-1
 - Tidal: https://tidal.com/browse/album/77700698
 - Qobuz: https://www.qobuz.com/gb-en/interpreter/gary-bartz-ntu-troop/2613177 (artist page; album not confirmed individually)
-- Audiomack: Could not locate.
 - Deezer: https://www.deezer.com/us/artist/258778 (artist page; individual track not confirmed)
 - Bandcamp: https://garybartzntutroop.bandcamp.com/album/harlem-bush-music-uhuru
 

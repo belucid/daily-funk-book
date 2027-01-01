@@ -127,7 +127,6 @@ Current listening mission: (empty)
 - Amazon Music: https://music.amazon.com/artists/B00169DQK0/takuya-kuroda (artist page; album confirmed available)
 - YouTube Music: Could not locate direct link; search inconclusive.
 - SoundCloud: Not available on this platform (Kuroda's SoundCloud has other albums but not Midnight Crisp). Source: https://soundcloud.com/takuya-kuroda-official
-- Audiomack: Not available on this platform (Kuroda's Audiomack has *Fly Moon Die Soon* and *Everyday* but not *Midnight Crisp*). Source: https://audiomack.com/takuya-kuroda
 
 **YouTube Video:**
 - Could not locate a dedicated YouTube video for "Choy Soda." The album single with a video was "Time Coil," not this track.

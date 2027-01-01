@@ -12,9 +12,10 @@ genre:
 region:
   - US - Minnesota
 listening mission: Prince shouts for horns, orchestra, and bass, and each time the song responds with something a bit forced and underwhelming. Is this just humor, or something else?
-status: complete
+status: verified
 writing theme:
 funk.day code: p4vw
+cover: p4vw.jpg
 ---
 Let's stick with Prince again today. He's always a funky choice.
 
@@ -119,19 +120,99 @@ The current genre is **Minneapolis Sound**. Here are considerations:
 
 ### Streaming & Purchase Links
 
-- **Spotify**: [Face Down](https://open.spotify.com/track/0c8QIFsXOeYsKZMAHz5D08)
-- **YouTube Music**: Could not locate a dedicated YouTube Music link; the track should be available via the Emancipation album on YouTube Music.
-- **Amazon Music**: Available via [Emancipation on Amazon](https://www.amazon.com/Emancipation-Prince/dp/B07VRFM9YJ)
-- **Apple Music**: [Face Down (Music Video)](https://music.apple.com/us/music-video/face-down/1441697593) / [Emancipation Album](https://music.apple.com/us/album/emancipation/1421451340)
-- **SoundCloud**: [Face Down](https://soundcloud.com/prince/face-down)
-- **Tidal**: [Emancipation](https://tidal.com/browse/album/92986229) (Face Down is track 28)
-- **Qobuz**: [Emancipation](https://www.qobuz.com/us-en/album/emancipation-prince/ip90p0q82osnc)
-- **Audiomack**: Not available on this platform (confirmed absence).
-- **Deezer**: [Emancipation](https://www.deezer.com/en/album/69843222) (Face Down available as album track)
-- **YouTube Video**: Official music video exists but no stable public YouTube URL located; Prince's estate has historically controlled YouTube availability.
-- **Buy Album on Discogs**: [Emancipation (Master Release)](https://www.discogs.com/master/113857-The-Artist-Formerly-Known-As-Prince-Emancipation)
-- **Buy Single on Discogs**: [Face Down (Master Release)](https://www.discogs.com/The-Artist-Formerly-Known-As-Prince-Face-Down/master/152973)
-- **Buy on Amazon**: [Emancipation CD](https://www.amazon.com/Emancipation-Prince/dp/B07T4RYMM3) / [Emancipation Purple Vinyl](https://www.amazon.com/Emancipation-Purple-Vinyl-VINYL-Prince/dp/B07VTVMQGC)
+**Streaming:**
+
+- Spotify: https://open.spotify.com/track/0c8QIFsXOeYsKZMAHz5D08
+- Apple Music: https://music.apple.com/us/album/face-down/1421451340?i=1421452260
+- YouTube Music: https://music.youtube.com/watch?v=YrATp_RlEWs
+- YouTube: https://www.youtube.com/watch?v=HsD0dkACM8k
+- Amazon Music: https://music.amazon.com/tracks/B07G4LM216
+- Tidal: https://tidal.com/browse/track/92986259
+- Qobuz: https://www.qobuz.com/us-en/album/emancipation-prince/ip90p0q82osnc
+- SoundCloud: https://soundcloud.com/prince/face-down
+- Deezer: https://www.deezer.com/track/536624592
+
+**Purchase:**
+
+- Buy on Discogs (Album): https://www.discogs.com/master/113857-The-Artist-Formerly-Known-As-Prince-Emancipation
+- Buy on Discogs (Single): https://www.discogs.com/master/152973-The-Artist-Formerly-Known-As-Prince-Face-Down
+- Buy on Amazon (Vinyl): https://www.amazon.com/Emancipation-Prince/dp/B07T4RYMM3
+- Buy on Amazon (CD): https://www.amazon.com/Emancipation-Prince/dp/B07VRFM9YJ
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/0c8QIFsXOeYsKZMAHz5D08" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/face-down/1421451340?i=1421452260" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=YrATp_RlEWs" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=HsD0dkACM8k" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B07G4LM216" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/92986259" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/emancipation-prince/ip90p0q82osnc" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/prince/face-down" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/536624592" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "label": "Album", "url": "https://www.discogs.com/master/113857-The-Artist-Formerly-Known-As-Prince-Emancipation" },
+      { "label": "Single", "url": "https://www.discogs.com/master/152973-The-Artist-Formerly-Known-As-Prince-Face-Down" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "Vinyl", "url": "https://www.amazon.com/Emancipation-Prince/dp/B07T4RYMM3" },
+      { "label": "CD", "url": "https://www.amazon.com/Emancipation-Prince/dp/B07VRFM9YJ" }
+    ]
+  }
+]
+```
 
 ### Sources
 

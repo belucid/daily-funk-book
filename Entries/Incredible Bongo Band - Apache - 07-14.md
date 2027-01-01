@@ -138,7 +138,6 @@ The `listening mission` field is currently empty.
 - Deezer: https://www.deezer.com/us/track/73519362
 - Bandcamp (50th Anniversary Edition): https://incrediblebongoband.bandcamp.com/album/bongo-rock-50-years-edition
 - YouTube Music: could not locate (search inconclusive)
-- Audiomack: not available on this platform (confirmed absence)
 
 **Video:**
 - YouTube Video: could not locate specific URL (search inconclusive; searching "Incredible Bongo Band Apache" on YouTube should surface the Mr Bongo channel upload)

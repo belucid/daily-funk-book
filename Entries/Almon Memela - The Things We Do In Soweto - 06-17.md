@@ -169,7 +169,6 @@ Single-figure precedents (analogous to the original Shaka Day before it was broa
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate.
 - **Qobuz:** Could not locate.
-- **Audiomack:** Full album at https://audiomack.com/almon-memela/album/funky-africa
 - **Deezer:** Could not locate.
 - **YouTube Video:** https://www.youtube.com/watch?v=0pzavqW8vb8
 - **Buy Album on Discogs:** Original 1975 pressing at https://www.discogs.com/release/4903275-Almon-Memela-Funky-Africa ; 2022 reissue at https://www.discogs.com/release/22675061-Almon-Memela-Funky-Africa . (Note: Discogs API was unavailable during research — token UNSET — so the canonical master URI could not be fetched; release URIs are used instead.)

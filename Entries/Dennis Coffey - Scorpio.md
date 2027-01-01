@@ -152,7 +152,6 @@ Current value: **(empty, set to US - Michigan)**
 - **SoundCloud (artist upload):** https://soundcloud.com/denniscoffey/scorpio
 - **Tidal (artist page; *Evolution* available):** https://tidal.com/browse/artist/3678921
 - **Deezer (track):** https://www.deezer.com/en/track/426661932
-- **Audiomack (track):** https://audiomack.com/denniscoffey/song/scorpio
 - **Qobuz (artist discography):** https://www.qobuz.com/us-en/interpreter/dennis-coffey/629973
 - **Amazon Music (*Evolution* album):** https://www.amazon.com/Evolution-Dennis-Coffey-Detroit-Guitar/dp/B083Z4GTLW
 - **Buy Album on Discogs (Master Release):** https://www.discogs.com/master/185339-Dennis-Coffey-And-The-Detroit-Guitar-Band-Evolution

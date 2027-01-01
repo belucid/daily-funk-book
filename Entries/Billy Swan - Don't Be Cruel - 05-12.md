@@ -127,7 +127,6 @@ I have provisionally set `region: US - Tennessee` and audited it; revert to `US 
 - SoundCloud: could not locate (search inconclusive — no official Billy Swan SoundCloud surfaced).
 - Tidal: could not locate (search inconclusive).
 - Qobuz: could not locate (search inconclusive).
-- Audiomack: could not locate (search inconclusive).
 - Deezer: could not locate (search inconclusive).
 - YouTube Video (official audio upload, Monument/Legacy): https://www.youtube.com/watch?v=BP-xffG3ksI
 - YouTube Video (1975 single upload, alt): https://www.youtube.com/watch?v=OMOz8Vid-as

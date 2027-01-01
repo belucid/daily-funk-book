@@ -104,7 +104,6 @@ Enumeration is closed (Planning/Field Values.md). Relevant candidates: **Japan**
 - SoundCloud: https://soundcloud.com/takuya-kuroda-official/piri-piri (official)
 - Tidal: https://tidal.com/browse/album/104058773 (album; track 3)
 - Qobuz: https://www.qobuz.com/us-en/album/rising-son-takuya-kuroda/0060253762301 (album)
-- Audiomack: could not locate (search inconclusive)
 - Deezer: https://www.deezer.com/us/artist/5421136 (artist; direct track/album link could not be isolated — could not locate exact track URL)
 - YouTube Video: https://www.youtube.com/watch?v=q8KBlIm1SkE (official audio)
 - Buy Album on Discogs (Master): https://www.discogs.com/master/714619-Takuya-Kuroda-Rising-Son

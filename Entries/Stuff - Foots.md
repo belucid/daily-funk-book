@@ -112,7 +112,6 @@ Recommendation: `US - New York`.
 - SoundCloud: could not locate an official upload of the studio "Foots"
 - Tidal: available on Tidal (artist page https://tidal.com/browse/artist/3586232); direct track URL not confirmed
 - Qobuz: could not locate
-- Audiomack: could not locate
 - Deezer: https://www.deezer.com/us/artist/11037828 (Stuff artist page; "Foots" appears on the self-titled album)
 - YouTube Video: https://www.youtube.com/watch?v=CqaZRIZ3_JA (audio upload, 3:55)
 - Buy Album on Discogs: https://www.discogs.com/master/148304-Stuff-2-Stuff

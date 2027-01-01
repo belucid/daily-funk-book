@@ -110,7 +110,6 @@ No new region needs to be added to the enumeration; `US - California` covers thi
 - SoundCloud: Could not locate (search inconclusive).
 - Tidal: Could not locate a confirmed link (search inconclusive).
 - Qobuz: Could not locate a confirmed link (search inconclusive).
-- Audiomack: Could not locate (search inconclusive).
 - Deezer: Could not locate a confirmed link (search inconclusive).
 - YouTube Video (single): https://www.youtube.com/watch?v=fzYSoW4OJNU
 - YouTube Video (alt upload): https://www.youtube.com/watch?v=ft_knE8hpbU

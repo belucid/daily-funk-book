@@ -122,7 +122,6 @@ No open research questions were found in the existing notes.
 | SoundCloud | https://soundcloud.com/red-hot-chili-peppers-official/give-it-away | Available |
 | Tidal | https://tidal.com/browse/track/233353 | Available |
 | Qobuz | https://www.qobuz.com/us-en/interpreter/red-hot-chili-peppers/63346 | Available (artist page; track on Blood Sugar Sex Magik) |
-| Audiomack | Not available on this platform (only karaoke covers found) | Not available |
 | Deezer | https://www.deezer.com/en/track/725837 | Available |
 | YouTube Video | Search for "Red Hot Chili Peppers Give It Away Official Music Video" on YouTube | Available (official video exists; direct URL not confirmed) |
 | Buy Album on Discogs | https://www.discogs.com/master/42522-Red-Hot-Chili-Peppers-Blood-Sugar-Sex-Magik | Master release |

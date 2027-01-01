@@ -154,7 +154,6 @@ The `listening mission` field is currently: *"Compare today's Latin infused vers
 | Tidal | Could not locate specific album page; artist page at https://tidal.com/browse/artist/32116 | Search inconclusive |
 | YouTube Music | Could not locate | Search inconclusive |
 | YouTube Video | Could not locate | Search inconclusive |
-| Audiomack | Could not locate | Search inconclusive |
 | Buy Album on Discogs | https://www.discogs.com/master/375941-Cal-Tjader-Agua-Dulce | Available |
 | Buy on Amazon (CD) | https://www.amazon.com/Agua-Dulce-Cal-Tjader/dp/B005UXV632 | Available |
 

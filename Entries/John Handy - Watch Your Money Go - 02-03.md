@@ -116,7 +116,6 @@ No `open:` items were present in this entry before research. Questions I could n
 - SoundCloud: could not locate (search inconclusive)
 - Tidal: could not locate (search inconclusive; Carnival is a UMG digital release, so likely present — needs in-app search)
 - Qobuz: could not locate (search inconclusive)
-- Audiomack: could not locate (search inconclusive)
 - Deezer: https://www.deezer.com/en/track/606121312 (track), album: https://www.deezer.com/en/album/82085782
 - YouTube Video: https://www.youtube.com/watch?v=v9AmveQS3Ww (album version, linked from Discogs master); single edit: https://www.youtube.com/watch?v=xGf6m6O8gjs
 - Buy Album on Discogs: https://www.discogs.com/master/165987-John-Handy-Carnival

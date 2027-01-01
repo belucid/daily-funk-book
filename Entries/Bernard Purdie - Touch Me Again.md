@@ -143,7 +143,6 @@ Recommendation: keep **US - New York**.
 - **Deezer (track):** https://www.deezer.com/us/track/3184889541
 - **Deezer (album):** https://www.deezer.com/en/album/697583081
 - **SoundCloud:** https://soundcloud.com/bernardpurdie/touch-me-again?in=bernardpurdie/sets/lialeh-original-motion-picture (official Bernard Purdie SoundCloud upload)
-- **Audiomack:** https://audiomack.com/bernard-purdie/song/touch-me-again
 - **Tidal:** Could not locate a confirmed direct link; album appears in Tidal's catalog under "Bernard Purdie" but no clean URL surfaced.
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/159077-Bernard-Pretty-Purdie-Lialeh-Original-Movie-Sound-Track
 - **Buy Album (original 1974 Bryan LP listing):** https://www.discogs.com/release/3284506-Bernard-Pretty-Purdie-Lialeh-Original-Movie-Sound-Track

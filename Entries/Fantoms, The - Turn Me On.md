@@ -133,7 +133,6 @@ Note for the author: Discogs' own style tag for this record, "Bayou Funk," has n
 - SoundCloud: Could not locate. Searches return an unrelated UK band called The Fantoms; no upload of this recording found.
 - Tidal: Could not locate. Site search is not indexed for this title; the compilation is likely present given its distribution to Spotify/Apple/Deezer/Amazon, but I could not confirm a URL.
 - Qobuz: Could not locate. No Qobuz page for *Funky Funky New Orleans, Vol. 4* surfaced.
-- Audiomack: Could not locate.
 - Deezer: https://www.deezer.com/track/1858979717 (found — 3:37, on *Funky Funky New Orleans, Vol. 4 (Expanded Version)*)
 - YouTube Video: https://www.youtube.com/watch?v=_tNpuNbtHt8 (a 45 rip, 3:39, uploaded by FunkBomb; alternate rip at https://www.youtube.com/watch?v=rxsKkljYiCg). The B-side "Jungle Weed" official audio: https://www.youtube.com/watch?v=7jOyfNZq_Co
 - Buy Album on Discogs: https://www.discogs.com/master/742140-Various-Funky-Funky-New-Orleans-Volume-4-Rare-And-Unreleased-New-Orleans-Funk-1969-1973 (the compilation carrying the track; no Fantoms album exists)

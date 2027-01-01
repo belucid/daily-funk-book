@@ -106,7 +106,6 @@ This is an obscure 1975 promo-only funk 45; official streaming presence is essen
 - SoundCloud — Could not locate.
 - Tidal — Could not locate.
 - Qobuz — Could not locate.
-- Audiomack — Could not locate.
 - Deezer — Could not locate.
 - YouTube Video — https://www.youtube.com/watch?v=myce5h7H7nM ("Raw Image - Black Bourgeoise [Phil L.A. Of Soul] 1975 Free Funk 45"; from Discogs master videos). Alt rips: https://www.youtube.com/watch?v=zwfgbFwTKDw ; https://www.youtube.com/watch?v=KxEZtjm-E8g
 - Buy Album on Discogs — No Raw Image album exists. Compilation appearance (unofficial): https://www.discogs.com/master/589775-Various-The-Funky-Soul-Survivors

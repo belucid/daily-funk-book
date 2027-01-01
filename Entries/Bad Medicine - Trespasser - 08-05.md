@@ -110,7 +110,6 @@ Precise band-member birth/death dates could not be located (obscure regional mus
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate.
 - **Qobuz:** Could not locate.
-- **Audiomack:** Could not locate.
 - **Deezer:** Could not locate.
 - **YouTube Video:** https://www.youtube.com/watch?v=1lz5zRrQ7-Q ("Bad Medicine - Trespasser (1974)") ; alt https://www.youtube.com/watch?v=YRSFeJ14JsU
 - **Buy Single on Discogs (master):** https://www.discogs.com/master/328667-Bad-Medicine-Trespasser-

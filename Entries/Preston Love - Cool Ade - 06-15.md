@@ -148,7 +148,6 @@ The `genre` field is currently set to `Classic Funk`.
 - **SoundCloud:** Could not locate. Search inconclusive.
 - **Tidal:** Could not locate. Search inconclusive. (Tidal has a "Preston" artist page but it does not appear to be Preston Love.)
 - **Qobuz:** https://www.qobuz.com/us-en/album/johnny-otis-presents-preston-loves-omaha-bar-b-q-preston-love-featuring-shuggie-otis/0889845126744
-- **Audiomack:** Could not locate. Search inconclusive.
 - **Deezer:** https://www.deezer.com/us/album/10931670
 - **YouTube Video:** https://www.youtube.com/watch?v=w6aZ6msq4qQ (album, not track-specific; track-specific video not found)
 - **Buy Album on Discogs (Master):** https://www.discogs.com/master/390669-Preston-Love-Preston-Loves-Omaha-Bar-B-Q

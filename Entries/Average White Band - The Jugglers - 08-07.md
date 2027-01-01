@@ -189,7 +189,6 @@ Region field has been set to `UK`.
 - SoundCloud: Could not locate; search inconclusive.
 - Tidal: Could not locate a direct link; search inconclusive but likely available given broad distribution.
 - Qobuz: Could not locate specific *AWB R&B* link; search inconclusive.
-- Audiomack: Could not locate; search inconclusive.
 - Deezer: Could not locate specific *AWB R&B* link; search inconclusive.
 - YouTube Video: Could not locate a specific video link; search inconclusive.
 

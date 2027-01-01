@@ -131,7 +131,6 @@ Approximately **82 BPM**, in C♯/D♭ minor, 4/4 time. This puts the track firm
 - Tidal: artist page confirmed (https://tidal.com/browse/artist/13771); could not locate a direct track link without login, but album is on the platform.
 - Deezer (album): https://www.deezer.com/en/album/81793
 - Qobuz: could not locate a direct link in the research session.
-- Audiomack: could not locate.
 - Buy Album on Discogs (Master release): https://www.discogs.com/master/30107-Curtis-Mayfield-Theres-No-Place-Like-America-Today
 - Buy Single on Discogs: No US 7-inch single release for "Billy Jack" located. Track available only as an LP cut.
 - Buy on Amazon (album): https://www.amazon.com/Theres-Place-Like-America-Today/dp/B000A3MI7U

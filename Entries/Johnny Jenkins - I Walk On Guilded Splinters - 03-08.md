@@ -161,7 +161,6 @@ There is no case for a new region value. A "US - Georgia" value would be more pr
 | SoundCloud         | Could not locate | Search inconclusive |
 | Tidal              | Could not locate | Search inconclusive |
 | Qobuz              | Found (album)   | https://www.qobuz.com/us-en/album/ton-ton-macoute-johnny-jenkins/cn7a7tozknbac |
-| Audiomack          | Could not locate | Search inconclusive |
 | Deezer             | Found           | https://www.deezer.com/track/1763304577 |
 | YouTube Video      | Found           | https://www.youtube.com/watch?v=AxYQCWyBVk0 |
 | Buy Album (Discogs) | Found          | https://www.discogs.com/master/169001-Johnny-Jenkins-Ton-Ton-Macoute |

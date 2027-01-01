@@ -135,7 +135,6 @@ The available regions list cleanly contains the right answer; no region is missi
 - SoundCloud: https://soundcloud.com/thehoneydrippers/impeach-the-president
 - Tidal: could not locate a direct Tidal URL via search; the track is widely distributed by Tuff City and is likely available — author should confirm by searching Tidal directly.
 - Qobuz: could not locate a Qobuz URL via search; presumed available via Tuff City distribution but not confirmed.
-- Audiomack: https://audiomack.com/the-honey-drippers/song/impeach-the-president
 - Deezer: https://www.deezer.com/en/track/1858874227 (album: https://www.deezer.com/en/album/344574027)
 - YouTube Video: https://www.youtube.com/watch?v=wqbEsS5kFb8 (alt: https://www.youtube.com/watch?v=nQ9OVTfnOVA)
 - Buy Single on Discogs (Master): https://www.discogs.com/master/403354-The-Honey-Drippers-Impeach-The-President-Roy-Cs-Theme (lowest listed price ~$22.96, 39 copies for sale at time of research)

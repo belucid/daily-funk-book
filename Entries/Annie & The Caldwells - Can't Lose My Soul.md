@@ -128,7 +128,6 @@ The current genre is **Gospel Funk**, which is not yet defined in the On Genres 
 - **SoundCloud**: https://soundcloud.com/annieandthecaldwells/cant-lose-my-soul-live-in (Live in London version)
 - **Tidal**: Could not locate a direct link for this specific track. The album appears to be on Tidal (confirmed via remix single https://tidal.com/browse/album/432002617) but a direct link to the album/track was not found.
 - **Qobuz**: https://www.qobuz.com/us-en/album/cant-lose-my-soul-annie-and-the-caldwells/iuprpn6iadefc
-- **Audiomack**: https://audiomack.com/annie-and-the-caldwells/song/cant-lose-my-soul-live-in-london-9974088 (Live in London version)
 - **Deezer**: https://www.deezer.com/en/album/793373601
 - **YouTube Video**: Could not locate a dedicated video for "Can't Lose My Soul." An official music video exists for "Wrong" but not confirmed for this track.
 - **Buy Album on Discogs (Master)**: https://www.discogs.com/master/3841071-Annie-The-Caldwells-Cant-Lose-My-Soul

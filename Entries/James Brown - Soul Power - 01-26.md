@@ -139,7 +139,6 @@ Also taken: 07-04 (Fred Wesley's birthday) is used by The J.B.'s & Fred Wesley, 
 - **SoundCloud:** Could not locate.
 - **Tidal:** Could not locate.
 - **Qobuz:** Album page for *Funk Power 1970: A Brand New Thang*, which has the complete version: https://www.qobuz.com/fi-en/album/funk-power-1970-a-brand-new-thang-james-brown/z880tllbm1ila
-- **Audiomack:** On the *Gold* album page as "Soul Power (Pt.1 / Single Version)": https://audiomack.com/james-brown/album/gold-1
 - **Deezer:** Part 1 single version (*Best Of*): https://www.deezer.com/track/541625092
 - **YouTube Video:** Complete version, from the official James Brown Topic channel (oEmbed confirmed): https://www.youtube.com/watch?v=3MsBs9QEwWc
 - **Buy Album on Discogs:** Not applicable. There was no album, and the single is the master.

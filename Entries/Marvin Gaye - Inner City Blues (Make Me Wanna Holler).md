@@ -153,7 +153,6 @@ Current value: **US - Michigan** (set during this research).
 - **SoundCloud (Detroit Mix)**: https://soundcloud.com/marvin-gaye/inner-city-blues-make-me-6
 - **Tidal**: https://tidal.com/browse/track/77632894
 - **Qobuz**: Could not locate a direct track link via web search (search inconclusive; album is almost certainly available on Qobuz).
-- **Audiomack**: Could not locate a direct track link via web search (search inconclusive).
 - **Deezer (album version)**: https://www.deezer.com/en/track/1101733
 - **Deezer (mono single version, 50th anniversary)**: https://www.deezer.com/en/track/1208928392
 - **YouTube Video (official audio)**: https://www.youtube.com/watch?v=57Ykv1D0qEE

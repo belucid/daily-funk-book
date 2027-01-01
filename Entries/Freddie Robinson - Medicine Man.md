@@ -136,7 +136,6 @@ The `genre` field is empty.
 | SoundCloud          | Could not locate                                                    |
 | Tidal               | Could not locate                                                    |
 | Qobuz               | Could not locate (site blocked access)                              |
-| Audiomack           | Not available (search had no results)                               |
 | Deezer              | Not found in catalog search                                         |
 | YouTube Video       | https://www.youtube.com/watch?v=ijq_9aPFW4c                         |
 | Buy Album, Discogs  | https://www.discogs.com/master/606994-Freddie-Robinson-Off-The-Cuff |

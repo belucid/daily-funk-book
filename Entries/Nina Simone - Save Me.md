@@ -108,7 +108,6 @@ Enumerated list is closed (`Planning/Field Values.md`). Candidates:
 - **SoundCloud:** Could not locate (search inconclusive).
 - **Tidal:** Could not locate a confirmed direct track link (studio version); Tidal has Nina Simone compilations but the specific track link was not confirmed.
 - **Qobuz:** Could not locate (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** https://www.deezer.com/us/track/577551 (studio "Save Me"; a separate live-in-Munich track, 66789228, also exists)
 - **YouTube Video:** https://www.youtube.com/watch?v=wpVbiD2bLx4 (official "Nina Simone - Save Me (Audio)")
 - **Buy Album on Discogs:** N/A — non-album single, no album master exists.

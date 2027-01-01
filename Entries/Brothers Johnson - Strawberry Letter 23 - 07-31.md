@@ -140,7 +140,6 @@ No case for any other region.
 - **SoundCloud (album version, fan upload):** https://soundcloud.com/the-brothers-johnson/strawberry-letter-23-album
 - **Tidal:** Could not locate via search; expected to be available given the track's catalog status.
 - **Qobuz:** https://www.qobuz.com/us-en/album/strawberry-letter-23-the-brothers-johnson-shuggie-otis/uuieppt4kwvha
-- **Audiomack:** Could not locate via search.
 - **Deezer:** Could not locate via direct search; expected to be available given catalog status.
 - **YouTube Video:** https://www.youtube.com/watch?v=rquygdjf0d8
 - **Buy Album on Discogs (Master Release):** https://www.discogs.com/master/16844-The-Brothers-Johnson-Right-On-Time

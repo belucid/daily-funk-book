@@ -120,7 +120,6 @@ None flagged in the entry body by the author.
 - SoundCloud: https://soundcloud.com/drjohn/right-place-wrong-time
 - Tidal: Could not locate a direct track URL.
 - Qobuz: Could not locate.
-- Audiomack: Could not locate.
 - Deezer: Could not locate.
 - YouTube Video: A live performance from The Midnight Special (1973) circulates on Facebook; direct YouTube URL could not be confirmed via search.
 - Buy Album on Discogs (master): https://www.discogs.com/master/49021-Dr-John-In-The-Right-Place

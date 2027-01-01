@@ -12,18 +12,18 @@ genre:
 region:
   - US - Texas
 listening mission: Three guitarists are credited on this album. Notice when each guitar part enters and decide what it adds to the song.
-status: review
+status: complete
 writing theme:
 funk.day code:
 cover:
 ---
-Today's song, "That's How I Feel," was written by the Crusaders' Wilton Felder. Alongside his work with the band, he was one of Motown's go-to session bassists in Los Angeles. You've probably heard him on the Jackson 5's "I Want You Back," "ABC" and "The Love You Save," or Marvin Gaye's "Let's Get It On."
+Today's song, "That's How I Feel," was written by the Crusaders' Wilton Felder. He was one of Motown's go-to session bassists in Los Angeles. You've probably heard him on the Jackson 5's "I Want You Back," "ABC" and "The Love You Save," or Marvin Gaye's "Let's Get It On."
 
 The eight-minute track opens *Crusaders 1*, their first album after dropping "Jazz" from the band's name. But the music makes clear how much jazz remained in their funk.
 
-It starts with a slinky groove, sparse bass and hi-hats supporting wah-wah guitar and electric piano. Just before two minutes, distorted guitar joins the party. Meanwhile, the drums have grown busier and more percussion has slipped into the room.
+It starts with a slinky groove, sparse bass and hi-hats supporting wah-wah guitar and electric piano. Just before two minutes, distorted guitar joins the party. Meanwhile, the drums are now busier and more percussion has slips into the room.
 
-Just before five minutes, the groove builds to what sounds like an ending, but it's not. All of a sudden, the horns arrive, and it's as if a whole new party has started. The song then threatens to go completely off the rails, with the drums and bass stubbornly holding the groove while everything around them erupts. Instruments we haven't heard yet join the mayhem, pushing against the rhythm.
+Just before five minutes, the groove builds to what sounds like an ending, but all of a sudden, the horns arrive, as if a whole new party has started. The song then threatens to go off the rails, with the drums and bass stubbornly holding the groove while everything around them erupts. Instruments we haven't heard yet join the mayhem, pushing against the rhythm.
 
 The final lesson? The groove always wins. The repeating bass line, locked in with the drums, is the last sound standing as the track fades. Felder died on September 27, 2015, but left us this wild bit of jazz that just so happens to be funky as hell.
 
@@ -159,7 +159,6 @@ Spacing note: Crusaders entries already sit on 01-12, 02-01, 04-05, and 08-31. 0
 | SoundCloud              | Could not locate                                                             |
 | Tidal                   | Could not locate                                                             |
 | Qobuz                   | https://www.qobuz.com/us-en/album/crusaders-1-the-crusaders/0060251704066    |
-| Audiomack               | Could not locate                                                             |
 | Deezer                  | https://www.deezer.com/track/2247987                                         |
 | YouTube Video           | https://www.youtube.com/watch?v=fM0Rp7ECrr4                                  |
 | Buy Album on Discogs    | https://www.discogs.com/master/47654-The-Crusaders-Crusaders-1               |

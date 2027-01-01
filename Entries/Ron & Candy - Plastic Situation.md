@@ -126,7 +126,6 @@ The track became available to stream on 2026-05-05 as "Lovely Weekend - Single" 
 - **SoundCloud:** Could not locate (search inconclusive).
 - **Tidal:** https://listen.tidal.com/track/521100284
 - **Qobuz:** Could not locate (search inconclusive).
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** https://www.deezer.com/track/3998385331
 - **YouTube Video:** https://www.youtube.com/watch?v=qcMhhxOBskk (official Topic audio). Fan uploads: https://www.youtube.com/watch?v=shTqWe2YZ-c (linked from Discogs) and https://www.youtube.com/watch?v=qgUlupON89M
 - **Buy Album on Discogs:** https://www.discogs.com/master/172261-Various-Inner-City-Sounds-Gritty-Soul-Underground-Funk-From-The-Vaults-Of-Inner-City-Records (2003 *Inner City Sounds* compilation; no original album exists)

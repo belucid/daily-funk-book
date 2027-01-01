@@ -127,7 +127,6 @@ My pick: **Classic Funk**.
 - Tidal: Could not locate a direct track URL on Tidal; Jeff Lane has an artist page there suggesting catalog presence, but the track-level link did not surface. Likely available via the album.
 - Deezer (track): https://www.deezer.com/en/track/390443341
 - Qobuz: Could not locate a direct link.
-- Audiomack: Could not locate a direct link.
 - Buy Album on Discogs (Master): https://www.discogs.com/master/11803-BT-Express-Do-It-Til-Youre-Satisfied
 - Buy Album on Discogs Marketplace (all versions): https://www.discogs.com/sell/list?ev=mb&master_id=11803
 - Buy Single on Discogs: Track was an album cut, not a US A-side single. Closest single release was the 1975 Belgian 7" "Once You Get It / This House Is Smokin'": https://rateyourmusic.com/release/single/b_t-express/once-you-get-it-this-house-is-smokin/

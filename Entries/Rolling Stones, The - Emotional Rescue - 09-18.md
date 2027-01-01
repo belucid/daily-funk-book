@@ -130,7 +130,6 @@ The `genre` field is currently set to `Funk Rock`.
 - **SoundCloud:** https://soundcloud.com/rolling-stones-official/emotional-rescue-2009-re
 - **Tidal:** https://tidal.com/browse/track/3043833
 - **Qobuz:** https://www.qobuz.com/us-en/album/emotional-rescue-the-rolling-stones/yhh94ydgxzkuc
-- **Audiomack:** https://audiomack.com/the-rolling-stone/song/emotional-rescue-remastered-2009
 - **Deezer:** https://www.deezer.com/en/track/4124752
 - **YouTube Video:** Official Lyric Video available on The Rolling Stones YouTube channel (published Feb 10, 2023, produced by Mercury Studios). Search "Rolling Stones Emotional Rescue Official Lyric Video" for direct link.
 - **Buy Album on Discogs (Master Release):** https://www.discogs.com/master/39888-The-Rolling-Stones-Emotional-Rescue

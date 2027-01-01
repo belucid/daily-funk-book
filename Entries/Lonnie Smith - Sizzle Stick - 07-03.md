@@ -110,7 +110,6 @@ Current `region` field set to **US - New York**.
 - SoundCloud: Could not locate.
 - Tidal: Could not locate a confirmed direct track link (Dr. Lonnie Smith catalog is on Tidal; track-level link unverified).
 - Qobuz: Could not locate a confirmed direct link.
-- Audiomack: Could not locate.
 - Deezer: Could not locate a confirmed direct link.
 - YouTube Video: https://www.youtube.com/watch?v=xNmWHpSNIg8
 - Buy Album on Discogs (master): https://www.discogs.com/master/166123-Lonnie-Smith-Keep-On-Lovin

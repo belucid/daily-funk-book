@@ -116,7 +116,6 @@ I have **not** edited the region field, pending the author's decision on whether
 
 - **Spotify**: https://open.spotify.com/track/47NeOFqXJqrEHN1N0SxFRr (confirmed available)
 - **Apple Music**: https://music.apple.com/ee/song/lolo-soulfire/1725983822 (confirmed available)
-- **Audiomack**: https://audiomack.com/analog-africa/song/lolo-soulfire-1 (confirmed available)
 - **Bandcamp (Analog Africa)**: https://analogafrica.bandcamp.com/track/lolo-soulfire (confirmed available)
 - **Bandcamp (Planet Ilunga, "Soufire" spelling)**: https://planetilunga.bandcamp.com/track/lolo-soufire (confirmed available)
 - **SoundCloud (user upload)**: https://soundcloud.com/black-gold-troll-grotto/lolookjazzlolosoufire (confirmed available, non-official)

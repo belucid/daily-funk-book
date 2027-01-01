@@ -189,7 +189,6 @@ The `genre` field is empty.
 - SoundCloud: Could not locate.
 - Tidal: https://tidal.com/album/568075064 (EP link, track link not found)
 - Qobuz: https://www.qobuz.com/us-en/album/calabama-prince/x6puntloq629p (EP link from MusicBrainz, page blocked my check)
-- Audiomack: Could not locate.
 - Deezer: https://www.deezer.com/track/4334758422
 - YouTube Video: https://www.youtube.com/watch?v=9_REVXv-nTU
 

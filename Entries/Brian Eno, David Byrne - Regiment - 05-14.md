@@ -109,7 +109,6 @@ No separate 7" single release date for "Regiment" was confirmed (it appears as a
 - SoundCloud: Could not locate.
 - Tidal: Could not locate a confirmed direct track link (album is generally on Tidal).
 - Qobuz: Could not locate a confirmed direct track link.
-- Audiomack: Could not locate.
 - Deezer: Could not locate a confirmed direct track link.
 - Buy Album on Discogs (master): https://www.discogs.com/master/6392-Brian-Eno-David-Byrne-My-Life-In-The-Bush-Of-Ghosts
 - Buy Single on Discogs: Regiment was an album track, not a standalone commercial single; no single master confirmed. Closest is the album master above.

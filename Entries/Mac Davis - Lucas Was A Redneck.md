@@ -107,7 +107,6 @@ I'd recommend keeping **US - Texas** because the song is sung in a Texan's voice
 - SoundCloud: could not locate
 - Tidal: could not locate
 - Qobuz: could not locate
-- Audiomack: not located for this specific track (the album title cut is on Audiomack at https://audiomack.com/macdavis/song/stop-and-smell-the-roses-4332138 but not "Lucas Was A Redneck")
 - Deezer: could not locate
 - YouTube Video: https://www.youtube.com/watch?v=qQDO5wzit8U (album rip, labeled "08. Lucas Was A RedNeck") and https://www.youtube.com/watch?v=R_XFs-LyHQg (Country Funk compilation version)
 - Buy Album on Discogs (Master): https://www.discogs.com/master/187599-Mac-Davis-Stop-And-Smell-The-Roses

@@ -162,7 +162,6 @@ Current region: **US - California** (just set)
 - Tidal: https://listen.tidal.com/album/640348 (album page; track 1)
 - Qobuz: https://www.qobuz.com/us-en/album/head-hunters-herbie-hancock/0074646512326 (album page; track 1)
 - Deezer: https://www.deezer.com/en/album/111628 (album page; track 1)
-- Audiomack: Could not locate. Search inconclusive.
 
 **YouTube Video:**
 - Could not locate a single canonical YouTube video link via search. Multiple uploads exist; no official channel upload confirmed.

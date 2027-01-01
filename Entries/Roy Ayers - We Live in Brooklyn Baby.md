@@ -129,7 +129,6 @@ No exact 1972 album release date was found.
 - **SoundCloud:** Could not locate. An artist page exists at https://m.soundcloud.com/roy-ayers-ubiquity, but no track link was found.
 - **Tidal:** Could not locate the *He's Coming* album version. The track appears on the compilation *20th Century Masters: Best Of Roy Ayers*: https://tidal.com/browse/album/35997682
 - **Qobuz:** https://www.qobuz.com/us-en/album/hes-coming-roy-ayers-ubiquity/0060252702252 (track 6, "Album Version," 3:45)
-- **Audiomack:** Could not locate (search inconclusive).
 - **Deezer:** https://www.deezer.com/track/3020182
 - **YouTube Video:** https://www.youtube.com/watch?v=qvn1ev1b6Q4 (official Topic upload); alternative vinyl rip: https://www.youtube.com/watch?v=o6LtN8ZXAhU
 - **Buy Album on Discogs:** https://www.discogs.com/master/118094-Roy-Ayers-Ubiquity-Hes-Coming

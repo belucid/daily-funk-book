@@ -12,10 +12,10 @@ genre:
 region:
   - US - New York
 listening mission: Marcus Miller was still a teenager when he laid down this epic bassline. It's incredibly funky, but focus on how melodic it is too. He avoids the popping and slapping that became so closely associated with funk. Is it any surprise that Miller later made the bass a lead melodic instrument in his solo career?
-status: complete
+status: verified
 writing theme: Musician / pilot
 funk.day code: ygg7
-cover:
+cover: ygg7.jpg
 ---
 The cover of Tom Browne’s *Love Approach* shows him in the pilot’s seat of a small plane, trumpet in hand. “Approach” is aviation jargon for preparing to land. Lest listeners think Browne was merely extending the title’s metaphor, the gatefold explained that he was a licensed commercial pilot who flew the Piper Seneca on the cover.
 
@@ -123,19 +123,99 @@ Recommendation: **Jazz Funk**.
 
 ### Streaming & Purchase Links
 
-- Spotify (album version): https://open.spotify.com/track/2YnvQoFrgbMV3d6FDkNN0b — found
-- Apple Music: https://music.apple.com/us/song/funkin-for-jamaica/307853348 — found
-- YouTube Video: https://www.youtube.com/watch?v=uuUy2ShGLyo — found
-- YouTube Music: search https://music.youtube.com/search?q=Tom+Browne+Funkin+for+Jamaica — could not locate a canonical track URL (YouTube Music mirrors the YouTube catalog; track is present)
-- Amazon Music: https://music.amazon.com/search/Tom+Browne+Funkin+for+Jamaica — could not locate a canonical track URL; track present in Amazon catalog
-- SoundCloud: could not locate an official upload (search inconclusive)
-- Tidal: https://tidal.com/search?q=Tom%20Browne%20Funkin%20for%20Jamaica — could not locate a canonical track URL; catalog presence likely
-- Qobuz: could not locate a canonical track URL (search inconclusive)
-- Audiomack: could not locate (search inconclusive)
-- Deezer: https://www.deezer.com/search/Tom%20Browne%20Funkin%20for%20Jamaica — could not locate a canonical track URL; catalog presence likely
-- Buy Album on Discogs (master): https://www.discogs.com/master/158930-Tom-Browne-Love-Approach
-- Buy Single on Discogs (master): https://www.discogs.com/master/158929-Tom-Browne-Funkin-For-Jamaica
-- Buy on Amazon: https://www.amazon.com/s?k=Tom+Browne+Love+Approach
+**Streaming:**
+
+- Spotify: https://open.spotify.com/track/63P8OhE6bgpqA7cJNMm6Qv
+- Apple Music: https://music.apple.com/us/album/funkin-for-jamaica/1290541766?i=1290542346
+- YouTube Music: https://music.youtube.com/watch?v=UO9pYUx7rrQ
+- YouTube: https://www.youtube.com/watch?v=XYclWyC4qQo
+- Amazon Music: https://music.amazon.com/tracks/B0761BCP9K
+- Tidal: https://tidal.com/browse/track/79303658
+- Qobuz: https://www.qobuz.com/us-en/album/love-approach-tom-browne/0886446537733
+- SoundCloud: https://soundcloud.com/tom-browne-official/funkin-for-jamaica-1
+- Deezer: https://www.deezer.com/track/13200806
+
+**Purchase:**
+
+- Buy on Discogs (Album): https://www.discogs.com/master/158930-Tom-Browne-Love-Approach
+- Buy on Discogs (Single): https://www.discogs.com/master/1119805-Tom-Browne-Funkin-For-Jamaica
+- Buy on Amazon (Vinyl): https://www.amazon.com/Tom-Browne-Love-Approach/dp/B001K93WZ0
+- Buy on Amazon (CD): https://www.amazon.com/Love-Approach-Tom-Browne/dp/B004EK3L3A
+
+**Structured:**
+
+```json
+[
+  {
+    "service": "spotify",
+    "links": [
+      { "url": "https://open.spotify.com/track/63P8OhE6bgpqA7cJNMm6Qv" }
+    ]
+  },
+  {
+    "service": "appleMusic",
+    "links": [
+      { "url": "https://music.apple.com/us/album/funkin-for-jamaica/1290541766?i=1290542346" }
+    ]
+  },
+  {
+    "service": "youtubeMusic",
+    "links": [
+      { "url": "https://music.youtube.com/watch?v=UO9pYUx7rrQ" }
+    ]
+  },
+  {
+    "service": "youtube",
+    "links": [
+      { "url": "https://www.youtube.com/watch?v=XYclWyC4qQo" }
+    ]
+  },
+  {
+    "service": "amazonMusic",
+    "links": [
+      { "url": "https://music.amazon.com/tracks/B0761BCP9K" }
+    ]
+  },
+  {
+    "service": "tidal",
+    "links": [
+      { "url": "https://tidal.com/browse/track/79303658" }
+    ]
+  },
+  {
+    "service": "qobuz",
+    "links": [
+      { "url": "https://www.qobuz.com/us-en/album/love-approach-tom-browne/0886446537733" }
+    ]
+  },
+  {
+    "service": "soundcloud",
+    "links": [
+      { "url": "https://soundcloud.com/tom-browne-official/funkin-for-jamaica-1" }
+    ]
+  },
+  {
+    "service": "deezer",
+    "links": [
+      { "url": "https://www.deezer.com/track/13200806" }
+    ]
+  },
+  {
+    "service": "discogs",
+    "links": [
+      { "label": "Album", "url": "https://www.discogs.com/master/158930-Tom-Browne-Love-Approach" },
+      { "label": "Single", "url": "https://www.discogs.com/master/1119805-Tom-Browne-Funkin-For-Jamaica" }
+    ]
+  },
+  {
+    "service": "amazonBuy",
+    "links": [
+      { "label": "Vinyl", "url": "https://www.amazon.com/Tom-Browne-Love-Approach/dp/B001K93WZ0" },
+      { "label": "CD", "url": "https://www.amazon.com/Love-Approach-Tom-Browne/dp/B004EK3L3A" }
+    ]
+  }
+]
+```
 
 ### Sources
 

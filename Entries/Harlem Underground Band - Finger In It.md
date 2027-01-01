@@ -112,7 +112,6 @@ Note: I could not find documented birth/death dates for Paul or Ann Winley, so n
 - SoundCloud: could not locate a confirmed official "Finger In It" upload (a "Smokin Cheeba Cheeba" upload exists; this track inconclusive).
 - Tidal: could not locate a direct link (inconclusive).
 - Qobuz: could not locate a direct link (inconclusive).
-- Audiomack: could not locate a direct link (inconclusive).
 - Deezer: could not locate a direct link (inconclusive).
 - YouTube Video: https://www.youtube.com/watch?v=v-1YRmasAWQ (from Discogs videos) and https://www.youtube.com/watch?v=UVTdgwEwucE (Ann Winley credit) — found.
 - Buy Album on Discogs (master): https://www.discogs.com/master/139515-Harlem-Underground-Band-Harlem-Underground

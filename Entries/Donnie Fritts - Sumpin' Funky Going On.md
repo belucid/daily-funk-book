@@ -109,7 +109,6 @@ None flagged in the entry body by the author.
 - SoundCloud: could not locate
 - Tidal: could not locate
 - Qobuz: could not locate
-- Audiomack: could not locate
 - Deezer: https://www.deezer.com/en/album/6378490 (album)
 - YouTube Video: https://www.youtube.com/watch?v=yaJq6Kx1JCo (also https://www.youtube.com/watch?v=YE9tYLjmKfo and https://www.youtube.com/watch?v=svYwDAYXOY8)
 - Buy Album on Discogs (Master): https://www.discogs.com/master/626980-Donnie-Fritts-Prone-To-Lean

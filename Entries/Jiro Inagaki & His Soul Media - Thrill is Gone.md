@@ -107,7 +107,6 @@ No alternative regions are warranted; the enumeration is closed and "Japan" is t
 - SoundCloud: Could not locate a confirmed official upload.
 - Tidal: Could not locate (search inconclusive).
 - Qobuz: Could not locate (search inconclusive).
-- Audiomack: Could not locate (search inconclusive).
 - Deezer: Album available — https://www.deezer.com/en/album/523946642 (contains "Thrill Is Gone").
 - YouTube Video: https://www.youtube.com/watch?v=JeYSgQ6xfiw ("スリル・イズ・ゴーン" / Thrill Is Gone, ~4:03)
 - Buy Album on Discogs (master): https://www.discogs.com/master/1739127-Jiro-Inagaki-His-Soul-Media-In-The-Groove

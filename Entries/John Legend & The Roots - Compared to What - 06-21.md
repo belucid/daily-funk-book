@@ -147,7 +147,6 @@ Options against the canonical list:
 - SoundCloud: Could not locate an official upload.
 - Tidal: Could not locate a direct link in this research pass.
 - Qobuz: Could not locate a direct link in this research pass.
-- Audiomack: Could not locate a direct link in this research pass.
 - Deezer: Could not locate a direct link in this research pass.
 
 ### Sources

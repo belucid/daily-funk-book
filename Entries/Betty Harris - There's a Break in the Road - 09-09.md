@@ -134,7 +134,6 @@ Current genre value: `Deep Funk`
 - **Qobuz**: https://www.qobuz.com/us-en/interpreter/betty-harris/273986 (artist page; track available via *Lost Queen* compilation)
 - **YouTube Music**: Could not locate a direct link. Search inconclusive.
 - **SoundCloud**: Could not locate. Search inconclusive.
-- **Audiomack**: Could not locate. Search inconclusive.
 - **YouTube Video**: No dedicated video link found. Search inconclusive.
 - **Buy Single on Discogs (Master Release)**: https://www.discogs.com/master/324911-Betty-Harris-Theres-A-Break-In-The-Road
 - **Buy Album on Discogs**: N/A (single only; compilation: https://www.discogs.com/release/9198657-Betty-Harris-The-Lost-Queen-Of-New-Orleans-Soul)

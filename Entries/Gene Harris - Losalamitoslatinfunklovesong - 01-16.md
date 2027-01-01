@@ -145,7 +145,6 @@ No `open:` items were present in the entry. Questions raised by this research th
 | SoundCloud            | Could not locate                                                                      |
 | Tidal                 | Could not locate                                                                      |
 | Qobuz                 | https://www.qobuz.com/us-en/album/astral-signal-gene-harris/0060256722917             |
-| Audiomack             | Could not locate                                                                      |
 | Deezer                | https://www.deezer.com/track/435989772                                                |
 | YouTube Video         | https://www.youtube.com/watch?v=dMGOVUjcU9A                                           |
 | Buy Album on Discogs  | https://www.discogs.com/master/202467-Gene-Harris-Astralsignal                        |
