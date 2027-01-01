@@ -5,7 +5,7 @@ artist: Bill Withers
 track: Railroad Man
 album: +'Justments
 label: Sussex Records
-year: "1974"
+year: 1974
 track length: 6m 24s
 genre:
   - Classic Funk

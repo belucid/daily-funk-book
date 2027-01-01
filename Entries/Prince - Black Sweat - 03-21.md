@@ -5,7 +5,7 @@ artist: Prince
 track: Black Sweat
 album: 3121
 label: NPG Records / Universal Music
-year: "2006"
+year: 2006
 track length: 3m 11s
 genre:
   - Minneapolis Sound

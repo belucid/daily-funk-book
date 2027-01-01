@@ -5,7 +5,7 @@ artist: Manu Dibango
 track: Soul Makossa
 album: Soul Makossa
 label: Atlantic (in the USA)
-year: "1972"
+year: 1972
 track length: 4m 31s
 genre:
   - Afrobeat

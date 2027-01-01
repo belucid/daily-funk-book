@@ -8,7 +8,8 @@ label: Twinight Records
 year: 1970
 track length: 7m 14s
 genre:
-region: US - Illinois
+region:
+  - US - Illinois
 listening mission:
 status: research-review
 writing theme:

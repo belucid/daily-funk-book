@@ -5,7 +5,7 @@ artist: Average White Band
 track: The Jugglers
 album: AWB R&B
 label: AWB Records
-year: "2016"
+year: 2016
 track length: 5m 13s
 genre:
   - Classic Funk

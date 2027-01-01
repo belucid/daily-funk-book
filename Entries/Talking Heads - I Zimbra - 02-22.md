@@ -5,7 +5,7 @@ artist: Talking Heads
 track: I Zimbra
 album: Fear of Music
 label: Sire Records
-year: "1979"
+year: 1979
 track length: 3m 9s
 genre:
   - Avant-Funk

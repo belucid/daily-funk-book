@@ -9,7 +9,8 @@ year: 2002
 track length: 8m 14s
 genre:
   - Jazz-Funk
-region: US - California
+region:
+  - US - California
 listening mission: Duke's own advice was "Listen to Christian on this one." Follow Christian McBride's upright acoustic bass through the full eight minutes. Does he sound like he's leading the band? Notice what changes when the bass drops out, or when McBride takes a solo.
 status: review
 writing theme:

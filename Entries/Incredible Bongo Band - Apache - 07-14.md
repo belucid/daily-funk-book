@@ -5,7 +5,7 @@ artist: Incredible Bongo Band
 track: Apache
 album: Bongo Rock
 label: MGM Records
-year: "1973"
+year: 1973
 track length: 4m 53s
 genre:
   - Deep Funk

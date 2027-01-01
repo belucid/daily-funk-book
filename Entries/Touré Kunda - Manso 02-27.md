@@ -5,7 +5,7 @@ artist: Touré Kunda
 track: Manso
 album: É'mma Africa
 label: Celluloid
-year: "1980"
+year: 1980
 track length: 4m 26s
 genre:
   - Afrobeat

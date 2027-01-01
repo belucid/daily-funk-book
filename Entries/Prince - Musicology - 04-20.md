@@ -5,7 +5,7 @@ artist: Prince
 track: Musicology
 album: Musicology
 label: NPG Records
-year: "2004"
+year: 2004
 track length: 4m 26s
 genre:
   - Minneapolis Sound

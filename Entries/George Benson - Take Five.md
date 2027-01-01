@@ -5,7 +5,7 @@ artist: George Benson
 track: Take Five
 album: Bad Benson
 label: CTI Records
-year: "1974"
+year: 1974
 track length: 7m 08s
 genre:
   - Jazz-Funk

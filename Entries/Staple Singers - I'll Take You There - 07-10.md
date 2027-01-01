@@ -5,7 +5,7 @@ artist: Staple Singers
 track: I'll Take You There
 album: "Be Altitude: Respect Yourself"
 label: Stax
-year: "1972"
+year: 1972
 track length: 4m 43s
 genre:
   - Gospel Funk

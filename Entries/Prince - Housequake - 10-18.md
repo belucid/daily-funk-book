@@ -5,7 +5,7 @@ artist: Prince
 track: Housequake
 album: Sign o' the Times
 label: Paisley Park Records
-year: "1987"
+year: 1987
 track length: 4m 38s
 genre:
   - Minneapolis Sound

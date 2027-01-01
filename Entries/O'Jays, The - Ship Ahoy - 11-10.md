@@ -5,7 +5,7 @@ artist: The O'Jays
 track: Ship Ahoy
 album: Ship Ahoy
 label: Philadelphia International Records
-year: "1973"
+year: 1973
 track length: 9m 41s
 genre:
   - Psychedelic Funk

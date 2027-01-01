@@ -5,7 +5,7 @@ artist: Prince
 track: Face Down
 album: Emancipation
 label: NPG Records / EMI Records
-year: "1996"
+year: 1996
 track length: 3m 17s
 genre:
   - Minneapolis Sound

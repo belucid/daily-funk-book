@@ -9,7 +9,8 @@ year: 1970
 track length: 5m 50s
 genre:
   - Deep Funk
-region: US - Southeast
+region:
+  - US - Southeast
 listening mission: The first 15 seconds are just Butch Trucks' drums, then John Lee Johnson's timbales enter. Once you hear Beck's "Loser" in that groove, can you unhear it?
 status: complete
 writing theme:

@@ -5,7 +5,7 @@ artist: Annie & The Caldwells
 track: Can't Lose My Soul
 album: Can't Lose My (Soul)
 label: Luaka Bop
-year: "2025"
+year: 2025
 track length: 10m 17s
 genre: Gospel Funk
 region:

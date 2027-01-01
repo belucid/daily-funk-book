@@ -5,11 +5,12 @@ artist: Labi Siffre
 track: I Got The
 album: Remember My Song
 label: EMI
-year: "1975"
+year: 1975
 track length: 6m 36s
 genre:
   - Deep Funk
-region: UK
+region:
+  - UK
 listening mission: his is a London record, with British musicians Chas Hodges on guitar and Dave Peacock on bass. What, if anything, tells your ears it came from London rather than Detroit, New York or LA?
 status: review
 writing theme:

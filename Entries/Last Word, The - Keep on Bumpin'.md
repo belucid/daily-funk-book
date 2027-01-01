@@ -8,7 +8,8 @@ label: Polydor
 year: 1974
 track length: 3m 30s
 genre:
-region: US - New York
+region:
+  - US - New York
 listening mission:
 status: research-review
 writing theme:

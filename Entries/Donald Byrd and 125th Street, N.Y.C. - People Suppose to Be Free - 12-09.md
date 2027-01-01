@@ -5,7 +5,7 @@ artist: Donald Byrd and 125th Street, N.Y.C.
 track: People Suppose to Be Free
 album: Donald Byrd and 125th Street, N.Y.C.
 label: Elektra
-year: "1979"
+year: 1979
 track length: 4m 48s
 genre:
   - Jazz-Funk

@@ -9,7 +9,8 @@ year: 1974
 track length: 3m 6s
 genre:
   - Jazz-Funk
-region: US - California
+region:
+  - US - California
 listening mission: Don't adjust your volume... the opening really is that quiet. Listen to how the track builds from near silence. What effect does it have, and why do you think Harris chose to begin this way?
 status: review
 writing theme:

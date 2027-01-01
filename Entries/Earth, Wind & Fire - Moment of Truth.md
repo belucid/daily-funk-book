@@ -9,7 +9,8 @@ year: 1971
 track length: 3m 13s
 genre:
   - Deep Funk
-region: US - California
+region:
+  - US - California
 listening mission:
 status: research-review
 writing theme:

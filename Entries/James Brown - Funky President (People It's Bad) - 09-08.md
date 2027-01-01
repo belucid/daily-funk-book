@@ -5,7 +5,7 @@ artist: James Brown
 track: Funky President (People It's Bad)
 album: Reality
 label: Polydor Records
-year: "1974"
+year: 1974
 track length: 4m 28s
 genre:
   - Classic Funk

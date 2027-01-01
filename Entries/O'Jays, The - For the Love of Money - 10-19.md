@@ -5,7 +5,7 @@ artist: The O'Jays
 track: For the Love of Money
 album: Ship Ahoy
 label: Philadelphia International Records
-year: "1973"
+year: 1973
 track length: 7m 14s
 genre:
   - Classic Funk

@@ -5,7 +5,7 @@ artist: James Brown
 track: Soul Power
 album:
 label: King
-year: "1971"
+year: 1971
 track length: 3m 20s
 genre:
 region:

@@ -2,22 +2,26 @@
 fileClass: funk-entry
 day:
 artist: Latimore
-track: Let's Do It In Slow Motion
-album: It Ain't Where You Been...
+track: Let's Do It in Slow Motion
+album: It Ain't Where You Been... It's Where You're Goin'
 label: Glades
 year: 1976
-track length: 5m 00s
+track length: 4m 46s
 genre:
   - Classic Funk
 region:
   - US - Florida
-listening mission:
-status: research-review
+listening mission: Listen to how Latimore's Fender Rhodes and George "Chocolate" Perry's bass hold the pocket back. What makes this slow groove feel like funk rather than a ballad?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
-Whole record is super funky. Listen to it all if you have the time today.
+Let's get the funky truth out of the way first. Latimore's entire 1976 album, *It Ain't Where You Been... It's Where You're Goin'*, is super funky. If you have time, listen to the whole thing. Otherwise, today's song, "Let's Do It in Slow Motion," delivers on its title with a slow-burning groove.
+
+In 1976, as disco's faster tempos and four-on-the-floor beat took over Miami's TK family of labels, this deliberately unhurried and heavily syncopated rhythm must have sounded like a quiet act of resistance.
+
+Latimore wrote the track, and Steve Alaimo produced it. It wasn't released as a single, but Levon Helm, the Band's drummer and singer, covered it on his 1978 self-titled solo album. Twenty years later, Gang Starr sampled it for "Royalty" on *Moment of Truth*.
 
 ---
 ## Research Notes

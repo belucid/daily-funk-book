@@ -5,7 +5,7 @@ artist: The Rolling Stones
 track: Emotional Rescue
 album: Emotional Rescue
 label: Rolling Stones Records
-year: "1980"
+year: 1980
 track length: 5m 39s
 genre:
   - Funk Rock

@@ -5,7 +5,7 @@ artist: Bill Withers
 track: Lonely Town, Lonely Street
 album: Still Bill
 label: Sussex Records
-year: "1972"
+year: 1972
 track length: 3m 42s
 genre:
   - Classic Funk

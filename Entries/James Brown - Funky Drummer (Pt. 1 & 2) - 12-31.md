@@ -5,7 +5,7 @@ artist: James Brown
 track: Funky Drummer (Pt. 1 & 2)
 album:
 label: King Records
-year: "1970"
+year: 1970
 track length: 9m 15s
 genre:
   - Classic Funk

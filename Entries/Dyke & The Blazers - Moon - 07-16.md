@@ -5,7 +5,7 @@ artist: Dyke & The Blazers
 track: Moon
 album:
 label: Original Sound Records
-year: "1969"
+year: 1969
 track length: 6m 13s
 genre:
   - Deep Funk

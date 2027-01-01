@@ -5,7 +5,7 @@ artist: The O'Jays
 track: Survival
 album: Survival
 label: Philadelphia International Records
-year: "1975"
+year: 1975
 track length: 3m 42s
 genre:
   - Classic Funk

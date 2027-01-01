@@ -5,7 +5,7 @@ artist: Ohio Players
 track: Funky Worm
 album: Pleasure
 label: Westbound Records
-year: "1973"
+year: 1973
 track length: 2m 41s
 genre:
   - Psychedelic Funk

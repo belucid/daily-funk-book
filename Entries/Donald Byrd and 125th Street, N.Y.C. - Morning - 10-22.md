@@ -5,7 +5,7 @@ artist: Donald Byrd and 125th Street, N.Y.C.
 track: Morning
 album: Donald Byrd and 125th Street, N.Y.C.
 label: Elektra
-year: "1979"
+year: 1979
 track length: 4m 06s
 genre:
   - Jazz-Funk

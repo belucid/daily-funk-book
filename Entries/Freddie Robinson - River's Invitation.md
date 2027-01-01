@@ -8,7 +8,8 @@ label: Enterprise
 year: 1973
 track length: 2m 57s
 genre:
-region: US - California
+region:
+  - US - California
 listening mission: This is a song about a man thinking about walking into a river. Does the relaxed groove clash with the lyric?
 status: review
 writing theme:

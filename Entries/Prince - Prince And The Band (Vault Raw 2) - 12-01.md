@@ -8,7 +8,8 @@ label: NPG Records
 year: 2026
 track length: 7m 11s
 genre:
-region: US - Minnesota
+region:
+  - US - Minnesota
 listening mission: Play "Prince And The Band (Vault Raw 1)", where Prince does everything himself, then this one with the band. What do the other players give him that he couldn't give himself?
 status: review
 writing theme:

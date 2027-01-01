@@ -8,7 +8,8 @@ label: Capitol Records
 year: 1979
 track length: 6m 46s
 genre:
-region: US - California
+region:
+  - US - California
 listening mission:
 status: research-review
 writing theme:

@@ -1,6 +1,6 @@
 ---
 fileClass: funk-entry
-day:
+day: 01-26
 artist: Paul Pena
 track: I’m Gonna Make It Alright
 album: Paul Pena
@@ -8,14 +8,20 @@ label: Capitol Records
 year: 1972
 track length: 4m 7s
 genre:
+  - Deep Funk
 region:
   - US - Northeast
-listening mission:
-status: research-review
+listening mission: This album is shelved as folk-rock, but today's song doesn't behave like it. What makes it funky enough to belong in this book?
+status: review
 writing theme:
 funk.day code:
 cover:
 ---
+Paul Pena's self-titled debut is usually filed under folk rock. He had played the Newport Folk Festival in 1969 and opened for the Grateful Dead. But funk had a far reach in 1972, and the album's second track, "I'm Gonna Make It Alright," hides a dirty, Meters-style groove.
+
+Born on January 26, 1950, in Massachusetts, Pena was nearly blind from birth because of congenital glaucoma. He attended Perkins School for the Blind and Clark University before pursuing a career in folk and blues.
+
+Critics appreciated *Paul Pena*, but it sold poorly. His new record label wouldn't release his second album, *New Train*, seemingly closing the door on his recording career. Ben Sidran, the album's producer and a keyboardist in the Steve Miller Band, slipped Miller a copy. Miller picked out "Jet Airliner" and covered it on his 1977 hit album *Book of Dreams*. The song became a radio staple, and the royalties helped sustain Pena until his death in 2005.
 
 ---
 ## Research Notes

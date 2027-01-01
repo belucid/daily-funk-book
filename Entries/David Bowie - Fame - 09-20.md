@@ -5,7 +5,7 @@ artist: David Bowie
 track: Fame
 album: Young Americans
 label: RCA Records
-year: "1975"
+year: 1975
 track length: 4m 24s
 genre:
   - Avant-Funk

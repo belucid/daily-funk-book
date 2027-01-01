@@ -5,7 +5,7 @@ artist: Prince
 track: Cloreen Bacon Skin
 album: Crystal Ball
 label: NPG Records
-year: "1998"
+year: 1998
 track length: 15m 36s
 genre:
   - Minneapolis Sound

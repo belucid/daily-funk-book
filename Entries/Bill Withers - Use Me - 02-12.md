@@ -5,7 +5,7 @@ artist: Bill Withers
 track: Use Me
 album: Still Bill
 label: Sussex Records
-year: "1972"
+year: 1972
 track length: 3m 45s
 genre:
   - Classic Funk

@@ -5,7 +5,7 @@ artist: The Headhunters
 track: God Make Me Funky
 album: Survival of the Fittest
 label: Arista Records
-year: "1975"
+year: 1975
 track length: 9m 35s
 genre:
   - Jazz-Funk

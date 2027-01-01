@@ -5,7 +5,7 @@ artist: Step By Step
 track: Cash Money
 album: I Always Wanted To Be In The Band
 label: Brunswick Records
-year: "1977"
+year: 1977
 track length: 5m 50s
 genre:
   - Deep Funk

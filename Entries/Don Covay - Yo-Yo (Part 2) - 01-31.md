@@ -5,11 +5,12 @@ artist: Don Covay
 track: Yo-Yo (Part 2)
 album: Funky Yo-Yo
 label: Versatile
-year: "1977"
+year: 1977
 track length: 4m 40s
 genre:
   - Deep Funk
-region: US - New York
+region:
+  - US - New York
 listening mission: What sounds most like the 1960s to you? Listen to the recording itself, the vocal style, the lyrics, the organ and the drums. To my ears, it's the tambourine that sounds most out of place in 1977. What gives it away for you?
 status: review
 writing theme:

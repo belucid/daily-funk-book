@@ -5,7 +5,7 @@ artist: Herbie Hancock
 track: Chameleon
 album: Head Hunters
 label: Columbia Records
-year: "1973"
+year: 1973
 track length: 15m 41s
 genre: Jazz-Funk
 region:
